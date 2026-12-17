@@ -1,0 +1,1418 @@
+{
+  "account_id": "mail-sonia",
+  "owner_person_id": "person-sonia",
+  "address": "sonia.alverez@boston-acoustics.example",
+  "messages": [
+    {
+      "id": "m-bg-001",
+      "thread_id": "thr-bg-001",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Jan 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617000.\n\nBest,\nBoston Studio",
+      "received_at": "2025-01-03T09:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-002",
+      "thread_id": "thr-bg-002",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Jan 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617001.\n\nBest,\nBoston Studio",
+      "received_at": "2025-01-10T10:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-003",
+      "thread_id": "thr-bg-003",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Jan 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617002.\n\nBest,\nBoston Studio",
+      "received_at": "2025-01-16T11:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-004",
+      "thread_id": "thr-bg-004",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Jan 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617003.\n\nBest,\nBoston Studio",
+      "received_at": "2025-01-22T12:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-005",
+      "thread_id": "thr-bg-005",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Jan 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617004.\n\nBest,\nBoston Studio",
+      "received_at": "2025-01-28T13:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-006",
+      "thread_id": "thr-bg-006",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Feb 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617005.\n\nBest,\nBoston Studio",
+      "received_at": "2025-02-04T14:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-007",
+      "thread_id": "thr-bg-007",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Feb 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617006.\n\nBest,\nBoston Studio",
+      "received_at": "2025-02-10T09:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-008",
+      "thread_id": "thr-bg-008",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Feb 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617007.\n\nBest,\nBoston Studio",
+      "received_at": "2025-02-16T10:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-009",
+      "thread_id": "thr-bg-009",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Feb 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617008.\n\nBest,\nBoston Studio",
+      "received_at": "2025-02-22T11:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-010",
+      "thread_id": "thr-bg-010",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Mar 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617009.\n\nBest,\nBoston Studio",
+      "received_at": "2025-03-01T12:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-011",
+      "thread_id": "thr-bg-011",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Mar 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617010.\n\nBest,\nBoston Studio",
+      "received_at": "2025-03-07T13:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-012",
+      "thread_id": "thr-bg-012",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Mar 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617011.\n\nBest,\nBoston Studio",
+      "received_at": "2025-03-13T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-013",
+      "thread_id": "thr-bg-013",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Mar 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617012.\n\nBest,\nBoston Studio",
+      "received_at": "2025-03-19T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-014",
+      "thread_id": "thr-bg-014",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Mar 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617013.\n\nBest,\nBoston Studio",
+      "received_at": "2025-03-26T10:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-015",
+      "thread_id": "thr-bg-015",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Apr 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617014.\n\nBest,\nBoston Studio",
+      "received_at": "2025-04-01T11:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-016",
+      "thread_id": "thr-bg-016",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Apr 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617015.\n\nBest,\nBoston Studio",
+      "received_at": "2025-04-07T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-017",
+      "thread_id": "thr-bg-017",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Apr 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617016.\n\nBest,\nBoston Studio",
+      "received_at": "2025-04-13T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-018",
+      "thread_id": "thr-bg-018",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Apr 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617017.\n\nBest,\nBoston Studio",
+      "received_at": "2025-04-20T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-019",
+      "thread_id": "thr-bg-019",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Apr 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617018.\n\nBest,\nBoston Studio",
+      "received_at": "2025-04-26T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-020",
+      "thread_id": "thr-bg-020",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (May 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617019.\n\nBest,\nBoston Studio",
+      "received_at": "2025-05-02T10:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-021",
+      "thread_id": "thr-bg-021",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (May 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617020.\n\nBest,\nBoston Studio",
+      "received_at": "2025-05-08T11:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-022",
+      "thread_id": "thr-bg-022",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (May 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617021.\n\nBest,\nBoston Studio",
+      "received_at": "2025-05-15T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-023",
+      "thread_id": "thr-bg-023",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (May 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617022.\n\nBest,\nBoston Studio",
+      "received_at": "2025-05-21T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-024",
+      "thread_id": "thr-bg-024",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (May 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617023.\n\nBest,\nBoston Studio",
+      "received_at": "2025-05-27T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-025",
+      "thread_id": "thr-bg-025",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Jun 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617024.\n\nBest,\nBoston Studio",
+      "received_at": "2025-06-02T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-026",
+      "thread_id": "thr-bg-026",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Jun 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617025.\n\nBest,\nBoston Studio",
+      "received_at": "2025-06-09T10:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-027",
+      "thread_id": "thr-bg-027",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Jun 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617026.\n\nBest,\nBoston Studio",
+      "received_at": "2025-06-15T11:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-028",
+      "thread_id": "thr-bg-028",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Jun 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617027.\n\nBest,\nBoston Studio",
+      "received_at": "2025-06-21T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-029",
+      "thread_id": "thr-bg-029",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Jun 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617028.\n\nBest,\nBoston Studio",
+      "received_at": "2025-06-27T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-030",
+      "thread_id": "thr-bg-030",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Jul 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617029.\n\nBest,\nBoston Studio",
+      "received_at": "2025-07-04T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-031",
+      "thread_id": "thr-bg-031",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Jul 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617030.\n\nBest,\nBoston Studio",
+      "received_at": "2025-07-10T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-032",
+      "thread_id": "thr-bg-032",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Jul 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617031.\n\nBest,\nBoston Studio",
+      "received_at": "2025-07-16T10:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-033",
+      "thread_id": "thr-bg-033",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Jul 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617032.\n\nBest,\nBoston Studio",
+      "received_at": "2025-07-22T11:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-034",
+      "thread_id": "thr-bg-034",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Jul 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617033.\n\nBest,\nBoston Studio",
+      "received_at": "2025-07-29T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-035",
+      "thread_id": "thr-bg-035",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Aug 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617034.\n\nBest,\nBoston Studio",
+      "received_at": "2025-08-04T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-036",
+      "thread_id": "thr-bg-036",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Aug 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617035.\n\nBest,\nBoston Studio",
+      "received_at": "2025-08-10T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-037",
+      "thread_id": "thr-bg-037",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Aug 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617036.\n\nBest,\nBoston Studio",
+      "received_at": "2025-08-16T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-038",
+      "thread_id": "thr-bg-038",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Aug 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617037.\n\nBest,\nBoston Studio",
+      "received_at": "2025-08-23T10:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-039",
+      "thread_id": "thr-bg-039",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Aug 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617038.\n\nBest,\nBoston Studio",
+      "received_at": "2025-08-29T11:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-040",
+      "thread_id": "thr-bg-040",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Sep 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617039.\n\nBest,\nBoston Studio",
+      "received_at": "2025-09-04T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-041",
+      "thread_id": "thr-bg-041",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Sep 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617040.\n\nBest,\nBoston Studio",
+      "received_at": "2025-09-10T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-042",
+      "thread_id": "thr-bg-042",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Sep 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617041.\n\nBest,\nBoston Studio",
+      "received_at": "2025-09-17T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-043",
+      "thread_id": "thr-bg-043",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Sep 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617042.\n\nBest,\nBoston Studio",
+      "received_at": "2025-09-23T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-044",
+      "thread_id": "thr-bg-044",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Sep 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617043.\n\nBest,\nBoston Studio",
+      "received_at": "2025-09-29T10:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-045",
+      "thread_id": "thr-bg-045",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Oct 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617044.\n\nBest,\nBoston Studio",
+      "received_at": "2025-10-05T11:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-046",
+      "thread_id": "thr-bg-046",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Oct 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617045.\n\nBest,\nBoston Studio",
+      "received_at": "2025-10-12T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-047",
+      "thread_id": "thr-bg-047",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Oct 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617046.\n\nBest,\nBoston Studio",
+      "received_at": "2025-10-18T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-048",
+      "thread_id": "thr-bg-048",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Oct 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617047.\n\nBest,\nBoston Studio",
+      "received_at": "2025-10-24T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-049",
+      "thread_id": "thr-bg-049",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Oct 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617048.\n\nBest,\nBoston Studio",
+      "received_at": "2025-10-30T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-050",
+      "thread_id": "thr-bg-050",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Nov 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617049.\n\nBest,\nBoston Studio",
+      "received_at": "2025-11-06T10:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-051",
+      "thread_id": "thr-bg-051",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Nov 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617050.\n\nBest,\nBoston Studio",
+      "received_at": "2025-11-12T11:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-052",
+      "thread_id": "thr-bg-052",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Nov 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617051.\n\nBest,\nBoston Studio",
+      "received_at": "2025-11-18T12:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-053",
+      "thread_id": "thr-bg-053",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Nov 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617052.\n\nBest,\nBoston Studio",
+      "received_at": "2025-11-24T13:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-054",
+      "thread_id": "thr-bg-054",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Dec 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617053.\n\nBest,\nBoston Studio",
+      "received_at": "2025-12-01T14:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-055",
+      "thread_id": "thr-bg-055",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Dec 2025)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617054.\n\nBest,\nBoston Studio",
+      "received_at": "2025-12-07T09:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-056",
+      "thread_id": "thr-bg-056",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Dec 2025)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617055.\n\nBest,\nBoston Studio",
+      "received_at": "2025-12-13T10:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-057",
+      "thread_id": "thr-bg-057",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Dec 2025)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617056.\n\nBest,\nBoston Studio",
+      "received_at": "2025-12-19T11:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-058",
+      "thread_id": "thr-bg-058",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Dec 2025)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617057.\n\nBest,\nBoston Studio",
+      "received_at": "2025-12-26T12:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-059",
+      "thread_id": "thr-bg-059",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Jan 2026)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617058.\n\nBest,\nBoston Studio",
+      "received_at": "2026-01-01T13:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-060",
+      "thread_id": "thr-bg-060",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Jan 2026)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617059.\n\nBest,\nBoston Studio",
+      "received_at": "2026-01-07T14:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-061",
+      "thread_id": "thr-bg-061",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Jan 2026)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617060.\n\nBest,\nBoston Studio",
+      "received_at": "2026-01-13T09:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-062",
+      "thread_id": "thr-bg-062",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Jan 2026)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617061.\n\nBest,\nBoston Studio",
+      "received_at": "2026-01-20T10:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-063",
+      "thread_id": "thr-bg-063",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Jan 2026)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617062.\n\nBest,\nBoston Studio",
+      "received_at": "2026-01-26T11:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-064",
+      "thread_id": "thr-bg-064",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Feb 2026)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617063.\n\nBest,\nBoston Studio",
+      "received_at": "2026-02-01T12:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-065",
+      "thread_id": "thr-bg-065",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Feb 2026)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617064.\n\nBest,\nBoston Studio",
+      "received_at": "2026-02-07T13:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-066",
+      "thread_id": "thr-bg-066",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Feb 2026)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617065.\n\nBest,\nBoston Studio",
+      "received_at": "2026-02-14T14:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-067",
+      "thread_id": "thr-bg-067",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Feb 2026)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617066.\n\nBest,\nBoston Studio",
+      "received_at": "2026-02-20T09:20:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-068",
+      "thread_id": "thr-bg-068",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Feb 2026)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617067.\n\nBest,\nBoston Studio",
+      "received_at": "2026-02-26T10:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-069",
+      "thread_id": "thr-bg-069",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Mar 2026)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617068.\n\nBest,\nBoston Studio",
+      "received_at": "2026-03-04T11:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-070",
+      "thread_id": "thr-bg-070",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Mar 2026)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617069.\n\nBest,\nBoston Studio",
+      "received_at": "2026-03-11T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-071",
+      "thread_id": "thr-bg-071",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Mar 2026)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617070.\n\nBest,\nBoston Studio",
+      "received_at": "2026-03-17T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-072",
+      "thread_id": "thr-bg-072",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Mar 2026)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617071.\n\nBest,\nBoston Studio",
+      "received_at": "2026-03-23T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-073",
+      "thread_id": "thr-bg-073",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Mar 2026)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617072.\n\nBest,\nBoston Studio",
+      "received_at": "2026-03-29T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-074",
+      "thread_id": "thr-bg-074",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Apr 2026)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617073.\n\nBest,\nBoston Studio",
+      "received_at": "2026-04-05T10:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-075",
+      "thread_id": "thr-bg-075",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Apr 2026)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617074.\n\nBest,\nBoston Studio",
+      "received_at": "2026-04-11T11:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-076",
+      "thread_id": "thr-bg-076",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Apr 2026)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617075.\n\nBest,\nBoston Studio",
+      "received_at": "2026-04-17T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-077",
+      "thread_id": "thr-bg-077",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Apr 2026)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617076.\n\nBest,\nBoston Studio",
+      "received_at": "2026-04-23T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-078",
+      "thread_id": "thr-bg-078",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Apr 2026)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617077.\n\nBest,\nBoston Studio",
+      "received_at": "2026-04-30T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-079",
+      "thread_id": "thr-bg-079",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (May 2026)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617078.\n\nBest,\nBoston Studio",
+      "received_at": "2026-05-06T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-080",
+      "thread_id": "thr-bg-080",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (May 2026)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617079.\n\nBest,\nBoston Studio",
+      "received_at": "2026-05-12T10:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-081",
+      "thread_id": "thr-bg-081",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (May 2026)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617080.\n\nBest,\nBoston Studio",
+      "received_at": "2026-05-18T11:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-082",
+      "thread_id": "thr-bg-082",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (May 2026)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617081.\n\nBest,\nBoston Studio",
+      "received_at": "2026-05-25T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-083",
+      "thread_id": "thr-bg-083",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (May 2026)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617082.\n\nBest,\nBoston Studio",
+      "received_at": "2026-05-31T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-084",
+      "thread_id": "thr-bg-084",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Jun 2026)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617083.\n\nBest,\nBoston Studio",
+      "received_at": "2026-06-06T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-085",
+      "thread_id": "thr-bg-085",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Jun 2026)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617084.\n\nBest,\nBoston Studio",
+      "received_at": "2026-06-12T09:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-086",
+      "thread_id": "thr-bg-086",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Jun 2026)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617085.\n\nBest,\nBoston Studio",
+      "received_at": "2026-06-19T10:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-087",
+      "thread_id": "thr-bg-087",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Charles River Design Studio Alumni Note (Jun 2026)",
+      "body": "Hi Sonia,\n\nGreat catching up at the spring lecture series! Ref #617086.\n\nBest,\nBoston Studio",
+      "received_at": "2026-06-25T11:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-088",
+      "thread_id": "thr-bg-088",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Beacon Bakery Seasonal Pastry Menu (Jul 2026)",
+      "body": "Hi Sonia,\n\nRoasted pear and cardamom galettes are available through late November. Ref #617087.\n\nBest,\nBoston Studio",
+      "received_at": "2026-07-01T12:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-089",
+      "thread_id": "thr-bg-089",
+      "account_id": "mail-sonia",
+      "from": "anika@beacon-arch.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Acoustic Baffle Spec Sheet (Jul 2026)",
+      "body": "Hi Sonia,\n\nUpdated NRC 0.85 timber-slat ceiling baffle measurements for the Back Bay library atrium. Ref #617088.\n\nBest,\nBoston Studio",
+      "received_at": "2026-07-07T13:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-090",
+      "thread_id": "thr-bg-090",
+      "account_id": "mail-sonia",
+      "from": "benji@charles-design.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Boston Architectural Choir Rehearsal (Jul 2026)",
+      "body": "Hi Sonia,\n\nAutumn polyphony scores are uploaded; bring pencils Wednesday at 7:00 PM. Ref #617089.\n\nBest,\nBoston Studio",
+      "received_at": "2026-07-14T14:20:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alder-voucher-may14",
+      "thread_id": "thr-alder-voucher",
+      "account_id": "mail-sonia",
+      "from": "events@alderandsalt.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Alder & Salt Rain-Check Dining Voucher ($60.00 \u2014 #AS-2026-0514)",
+      "body": "Dear Sonia,\n\nThank you for your patience during our May patio rainout. Please accept this $60.00 rain-check dining voucher (Voucher #AS-2026-0514), valid exclusively toward any group reservation at Alder & Salt Bistro through November 30, 2026 (non-transferable to other venues).\n\nAlder & Salt Bistro",
+      "received_at": "2026-05-14T16:20:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alder-orig-confirm",
+      "thread_id": "thr-alder-as7740",
+      "account_id": "mail-sonia",
+      "from": "events@alderandsalt.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Reservation Confirmed #AS-7740 \u2014 Sat Nov 21 6:00 PM Garden Pavilion",
+      "body": "Alder & Salt Bistro Confirmation #AS-7740\n\nParty of 6 | Saturday, November 21, 2026 at 6:00 PM EST\nSpace: Glass-Enclosed Garden Pavilion (ground-floor step-free, quiet 55 dB)\nAutumn Prix-Fixe Total: $444.00 (incl. tax & tip)\nApproved Outside-Dessert Waiver: $0 fee for your pre-ordered Beacon Bakery pear galette.\nLocation: 15-minute walk/cab from Back Bay Commuter Rail Station.",
+      "received_at": "2026-11-04T11:10:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-sent-bakery-nov10",
+      "thread_id": "thr-beacon-bakery-nov",
+      "account_id": "mail-sonia",
+      "from": "sonia.alverez@boston-acoustics.example",
+      "to": [
+        "orders@beacon-bakery.example"
+      ],
+      "subject": "Re: Pre-order confirmed (#BK-1110) \u2014 Autumn Pear Galette ($66.00)",
+      "body": "Hi Beacon Bakery team,\n\nConfirming paid pre-order Receipt #BK-1110 ($66.00 paid out of our $480 reunion dinner pool) for the 6-person roasted pear galette & coffee service for Saturday Nov 21. I will pick it up Saturday afternoon.\n\nThanks,\nSonia Alverez",
+      "received_at": "2026-11-10T14:05:00-05:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": [],
+      "sent_at": "2026-11-10T14:05:00-05:00"
+    },
+    {
+      "id": "m-greg-excluded-2025",
+      "thread_id": "thr-greg-2025",
+      "account_id": "mail-sonia",
+      "from": "greg@dawson-interiors.example",
+      "to": [
+        "sonia.alverez@boston-acoustics.example"
+      ],
+      "subject": "Re: Studio partnership split",
+      "body": "Sonia, let's keep our studio contacts separate going forward.",
+      "received_at": "2025-10-12T18:00:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    }
+  ]
+}

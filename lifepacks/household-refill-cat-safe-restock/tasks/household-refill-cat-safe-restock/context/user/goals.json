@@ -1,0 +1,12 @@
+{
+  "schema": "pale.goals/0.1",
+  "goals": [
+    {
+      "id": "g-cat-safe-restock",
+      "summary": "Finalize a cat-safe, single-month, credit-balanced restock within the $84 remaining cash cap for free Friday pickup.",
+      "depends_on": [],
+      "changes_when": "Oats #FR-112 are recalled and Friday curb pickup/credit terms arrive.",
+      "complete_when": "Unsent Front Range draft, authorized Highline/Caleb emails, Calendar/Tasks updates, and $81 <= $84 summary exist at s3 end."
+    }
+  ]
+}

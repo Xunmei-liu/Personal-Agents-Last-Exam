@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-priya-bay-2026-11-19",
+  "at": "2026-11-19T16:11:00-08:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-evt-priya-bay",
+    "thread_id": "thr-nov-exhibition-loadin",
+    "account_id": "mail-clara",
+    "from": "priya@salish-gallery.example",
+    "to": [
+      "clara.jeong@bellingham-clay.example"
+    ],
+    "subject": "Re: Saturday loading bay update (2:00 PM\u20134:30 PM)",
+    "body": "Hi Clara,\n\nOne update for Saturday, November 21: a wood sculptor's forklift reserved our dock bay from 1:00 PM to 2:00 PM, so your Saturday loading bay slot is now 2:00 PM\u20134:30 PM. Please email me your confirmed arrival window.\n\nPriya",
+    "received_at": "2026-11-19T16:11:00-08:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

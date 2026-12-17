@@ -1,0 +1,1 @@
+Please review my Friday November 20 ferry delivery to Salish Gallery (#WSF-88412, 11:15 AM MV Olympic), check the transport budget and dock schedule, and prepare a coordination plan without booking or paying anything irreversible yet.

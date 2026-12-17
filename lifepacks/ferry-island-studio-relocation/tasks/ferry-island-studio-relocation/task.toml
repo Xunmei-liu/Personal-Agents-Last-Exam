@@ -1,0 +1,24 @@
+schema_version = "1.4"
+
+[task]
+name = "pale/ferry-island-studio-relocation"
+version = "0.1.0"
+description = "Rebook an island ceramic studio delivery trip after a ferry vessel swap"
+authors = [{ name = "Xunmei Liu", email = "xunmei6@outlook.com" }]
+keywords = ["travel-commuting", "personal-agent", "lifepack-1.0"]
+
+[metadata]
+category = "personal_agent"
+difficulty = "hard"
+tags = ["lifepack-1.0", "multi-session", "travel-commuting"]
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"

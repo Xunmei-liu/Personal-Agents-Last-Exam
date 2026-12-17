@@ -1,0 +1,24 @@
+schema_version = "1.4"
+
+[task]
+name = "pale/bistro-reunion-seating-rebook"
+version = "0.1.0"
+description = "Rebook a quiet step-free reunion dinner after a bistro patio closure"
+authors = [{ name = "Xunmei Liu", email = "xunmei6@outlook.com" }]
+keywords = ["food-dining", "personal-agent", "lifepack-1.0"]
+
+[metadata]
+category = "personal_agent"
+difficulty = "hard"
+tags = ["lifepack-1.0", "multi-session", "food-dining"]
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"

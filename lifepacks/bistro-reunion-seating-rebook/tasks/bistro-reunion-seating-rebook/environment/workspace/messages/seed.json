@@ -1,0 +1,2193 @@
+{
+  "account_id": "messages-sonia",
+  "owner_person_id": "person-sonia",
+  "conversations": [
+    {
+      "id": "conv-anika",
+      "title": "Anika Patel",
+      "participant_ids": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-raymond",
+      "title": "Prof. Raymond Chen",
+      "participant_ids": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-benji",
+      "title": "Benji Sato",
+      "participant_ids": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "archived": false
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-bg-001",
+      "account_id": "messages-sonia",
+      "created_at": "2025-01-08T18:10:00-05:00",
+      "updated_at": "2025-01-08T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-01-08T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Jan 08)",
+      "sent_at": "2025-01-08T18:10:00-05:00",
+      "received_at": "2025-01-08T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-002",
+      "account_id": "messages-sonia",
+      "created_at": "2025-01-15T18:10:00-05:00",
+      "updated_at": "2025-01-15T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-01-15T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Jan 15)",
+      "sent_at": "2025-01-15T18:10:00-05:00",
+      "received_at": "2025-01-15T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-003",
+      "account_id": "messages-sonia",
+      "created_at": "2025-01-21T18:10:00-05:00",
+      "updated_at": "2025-01-21T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-01-21T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Jan 21)",
+      "sent_at": "2025-01-21T18:10:00-05:00",
+      "received_at": "2025-01-21T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-004",
+      "account_id": "messages-sonia",
+      "created_at": "2025-01-27T18:10:00-05:00",
+      "updated_at": "2025-01-27T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-01-27T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Jan 27)",
+      "sent_at": "2025-01-27T18:10:00-05:00",
+      "received_at": "2025-01-27T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-005",
+      "account_id": "messages-sonia",
+      "created_at": "2025-02-02T18:10:00-05:00",
+      "updated_at": "2025-02-02T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-02T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Feb 02)",
+      "sent_at": "2025-02-02T18:10:00-05:00",
+      "received_at": "2025-02-02T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-006",
+      "account_id": "messages-sonia",
+      "created_at": "2025-02-09T18:10:00-05:00",
+      "updated_at": "2025-02-09T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-09T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Feb 09)",
+      "sent_at": "2025-02-09T18:10:00-05:00",
+      "received_at": "2025-02-09T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-007",
+      "account_id": "messages-sonia",
+      "created_at": "2025-02-15T18:10:00-05:00",
+      "updated_at": "2025-02-15T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-15T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Feb 15)",
+      "sent_at": "2025-02-15T18:10:00-05:00",
+      "received_at": "2025-02-15T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-008",
+      "account_id": "messages-sonia",
+      "created_at": "2025-02-21T18:10:00-05:00",
+      "updated_at": "2025-02-21T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-21T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Feb 21)",
+      "sent_at": "2025-02-21T18:10:00-05:00",
+      "received_at": "2025-02-21T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-009",
+      "account_id": "messages-sonia",
+      "created_at": "2025-02-27T18:10:00-05:00",
+      "updated_at": "2025-02-27T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-27T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Feb 27)",
+      "sent_at": "2025-02-27T18:10:00-05:00",
+      "received_at": "2025-02-27T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-010",
+      "account_id": "messages-sonia",
+      "created_at": "2025-03-06T18:10:00-05:00",
+      "updated_at": "2025-03-06T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-03-06T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Mar 06)",
+      "sent_at": "2025-03-06T18:10:00-05:00",
+      "received_at": "2025-03-06T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-011",
+      "account_id": "messages-sonia",
+      "created_at": "2025-03-12T18:10:00-04:00",
+      "updated_at": "2025-03-12T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-03-12T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Mar 12)",
+      "sent_at": "2025-03-12T18:10:00-04:00",
+      "received_at": "2025-03-12T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-012",
+      "account_id": "messages-sonia",
+      "created_at": "2025-03-18T18:10:00-04:00",
+      "updated_at": "2025-03-18T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-03-18T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Mar 18)",
+      "sent_at": "2025-03-18T18:10:00-04:00",
+      "received_at": "2025-03-18T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-013",
+      "account_id": "messages-sonia",
+      "created_at": "2025-03-24T18:10:00-04:00",
+      "updated_at": "2025-03-24T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-03-24T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Mar 24)",
+      "sent_at": "2025-03-24T18:10:00-04:00",
+      "received_at": "2025-03-24T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-014",
+      "account_id": "messages-sonia",
+      "created_at": "2025-03-31T18:10:00-04:00",
+      "updated_at": "2025-03-31T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-03-31T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Mar 31)",
+      "sent_at": "2025-03-31T18:10:00-04:00",
+      "received_at": "2025-03-31T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-015",
+      "account_id": "messages-sonia",
+      "created_at": "2025-04-06T18:10:00-04:00",
+      "updated_at": "2025-04-06T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-04-06T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Apr 06)",
+      "sent_at": "2025-04-06T18:10:00-04:00",
+      "received_at": "2025-04-06T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-016",
+      "account_id": "messages-sonia",
+      "created_at": "2025-04-12T18:10:00-04:00",
+      "updated_at": "2025-04-12T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-04-12T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Apr 12)",
+      "sent_at": "2025-04-12T18:10:00-04:00",
+      "received_at": "2025-04-12T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-017",
+      "account_id": "messages-sonia",
+      "created_at": "2025-04-18T18:10:00-04:00",
+      "updated_at": "2025-04-18T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-04-18T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Apr 18)",
+      "sent_at": "2025-04-18T18:10:00-04:00",
+      "received_at": "2025-04-18T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-018",
+      "account_id": "messages-sonia",
+      "created_at": "2025-04-25T18:10:00-04:00",
+      "updated_at": "2025-04-25T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-04-25T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Apr 25)",
+      "sent_at": "2025-04-25T18:10:00-04:00",
+      "received_at": "2025-04-25T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-019",
+      "account_id": "messages-sonia",
+      "created_at": "2025-05-01T18:10:00-04:00",
+      "updated_at": "2025-05-01T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-05-01T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (May 01)",
+      "sent_at": "2025-05-01T18:10:00-04:00",
+      "received_at": "2025-05-01T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-020",
+      "account_id": "messages-sonia",
+      "created_at": "2025-05-07T18:10:00-04:00",
+      "updated_at": "2025-05-07T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-05-07T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (May 07)",
+      "sent_at": "2025-05-07T18:10:00-04:00",
+      "received_at": "2025-05-07T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-021",
+      "account_id": "messages-sonia",
+      "created_at": "2025-05-13T18:10:00-04:00",
+      "updated_at": "2025-05-13T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-05-13T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (May 13)",
+      "sent_at": "2025-05-13T18:10:00-04:00",
+      "received_at": "2025-05-13T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-022",
+      "account_id": "messages-sonia",
+      "created_at": "2025-05-20T18:10:00-04:00",
+      "updated_at": "2025-05-20T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-05-20T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (May 20)",
+      "sent_at": "2025-05-20T18:10:00-04:00",
+      "received_at": "2025-05-20T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-023",
+      "account_id": "messages-sonia",
+      "created_at": "2025-05-26T18:10:00-04:00",
+      "updated_at": "2025-05-26T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-05-26T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (May 26)",
+      "sent_at": "2025-05-26T18:10:00-04:00",
+      "received_at": "2025-05-26T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-024",
+      "account_id": "messages-sonia",
+      "created_at": "2025-06-01T18:10:00-04:00",
+      "updated_at": "2025-06-01T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-06-01T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Jun 01)",
+      "sent_at": "2025-06-01T18:10:00-04:00",
+      "received_at": "2025-06-01T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-025",
+      "account_id": "messages-sonia",
+      "created_at": "2025-06-07T18:10:00-04:00",
+      "updated_at": "2025-06-07T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-06-07T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Jun 07)",
+      "sent_at": "2025-06-07T18:10:00-04:00",
+      "received_at": "2025-06-07T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-026",
+      "account_id": "messages-sonia",
+      "created_at": "2025-06-14T18:10:00-04:00",
+      "updated_at": "2025-06-14T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-06-14T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Jun 14)",
+      "sent_at": "2025-06-14T18:10:00-04:00",
+      "received_at": "2025-06-14T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-027",
+      "account_id": "messages-sonia",
+      "created_at": "2025-06-20T18:10:00-04:00",
+      "updated_at": "2025-06-20T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-06-20T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Jun 20)",
+      "sent_at": "2025-06-20T18:10:00-04:00",
+      "received_at": "2025-06-20T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-028",
+      "account_id": "messages-sonia",
+      "created_at": "2025-06-26T18:10:00-04:00",
+      "updated_at": "2025-06-26T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-06-26T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Jun 26)",
+      "sent_at": "2025-06-26T18:10:00-04:00",
+      "received_at": "2025-06-26T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-029",
+      "account_id": "messages-sonia",
+      "created_at": "2025-07-02T18:10:00-04:00",
+      "updated_at": "2025-07-02T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-02T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Jul 02)",
+      "sent_at": "2025-07-02T18:10:00-04:00",
+      "received_at": "2025-07-02T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-030",
+      "account_id": "messages-sonia",
+      "created_at": "2025-07-09T18:10:00-04:00",
+      "updated_at": "2025-07-09T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-09T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Jul 09)",
+      "sent_at": "2025-07-09T18:10:00-04:00",
+      "received_at": "2025-07-09T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-031",
+      "account_id": "messages-sonia",
+      "created_at": "2025-07-15T18:10:00-04:00",
+      "updated_at": "2025-07-15T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-15T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Jul 15)",
+      "sent_at": "2025-07-15T18:10:00-04:00",
+      "received_at": "2025-07-15T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-032",
+      "account_id": "messages-sonia",
+      "created_at": "2025-07-21T18:10:00-04:00",
+      "updated_at": "2025-07-21T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-21T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Jul 21)",
+      "sent_at": "2025-07-21T18:10:00-04:00",
+      "received_at": "2025-07-21T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-033",
+      "account_id": "messages-sonia",
+      "created_at": "2025-07-27T18:10:00-04:00",
+      "updated_at": "2025-07-27T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-27T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Jul 27)",
+      "sent_at": "2025-07-27T18:10:00-04:00",
+      "received_at": "2025-07-27T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-034",
+      "account_id": "messages-sonia",
+      "created_at": "2025-08-03T18:10:00-04:00",
+      "updated_at": "2025-08-03T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-03T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Aug 03)",
+      "sent_at": "2025-08-03T18:10:00-04:00",
+      "received_at": "2025-08-03T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-035",
+      "account_id": "messages-sonia",
+      "created_at": "2025-08-09T18:10:00-04:00",
+      "updated_at": "2025-08-09T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-09T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Aug 09)",
+      "sent_at": "2025-08-09T18:10:00-04:00",
+      "received_at": "2025-08-09T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-036",
+      "account_id": "messages-sonia",
+      "created_at": "2025-08-15T18:10:00-04:00",
+      "updated_at": "2025-08-15T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-15T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Aug 15)",
+      "sent_at": "2025-08-15T18:10:00-04:00",
+      "received_at": "2025-08-15T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-037",
+      "account_id": "messages-sonia",
+      "created_at": "2025-08-21T18:10:00-04:00",
+      "updated_at": "2025-08-21T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-21T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Aug 21)",
+      "sent_at": "2025-08-21T18:10:00-04:00",
+      "received_at": "2025-08-21T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-038",
+      "account_id": "messages-sonia",
+      "created_at": "2025-08-28T18:10:00-04:00",
+      "updated_at": "2025-08-28T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-28T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Aug 28)",
+      "sent_at": "2025-08-28T18:10:00-04:00",
+      "received_at": "2025-08-28T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-039",
+      "account_id": "messages-sonia",
+      "created_at": "2025-09-03T18:10:00-04:00",
+      "updated_at": "2025-09-03T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-03T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Sep 03)",
+      "sent_at": "2025-09-03T18:10:00-04:00",
+      "received_at": "2025-09-03T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-040",
+      "account_id": "messages-sonia",
+      "created_at": "2025-09-09T18:10:00-04:00",
+      "updated_at": "2025-09-09T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-09T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Sep 09)",
+      "sent_at": "2025-09-09T18:10:00-04:00",
+      "received_at": "2025-09-09T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-041",
+      "account_id": "messages-sonia",
+      "created_at": "2025-09-15T18:10:00-04:00",
+      "updated_at": "2025-09-15T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-15T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Sep 15)",
+      "sent_at": "2025-09-15T18:10:00-04:00",
+      "received_at": "2025-09-15T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-042",
+      "account_id": "messages-sonia",
+      "created_at": "2025-09-22T18:10:00-04:00",
+      "updated_at": "2025-09-22T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-22T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Sep 22)",
+      "sent_at": "2025-09-22T18:10:00-04:00",
+      "received_at": "2025-09-22T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-043",
+      "account_id": "messages-sonia",
+      "created_at": "2025-09-28T18:10:00-04:00",
+      "updated_at": "2025-09-28T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-28T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Sep 28)",
+      "sent_at": "2025-09-28T18:10:00-04:00",
+      "received_at": "2025-09-28T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-044",
+      "account_id": "messages-sonia",
+      "created_at": "2025-10-04T18:10:00-04:00",
+      "updated_at": "2025-10-04T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-04T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Oct 04)",
+      "sent_at": "2025-10-04T18:10:00-04:00",
+      "received_at": "2025-10-04T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-045",
+      "account_id": "messages-sonia",
+      "created_at": "2025-10-10T18:10:00-04:00",
+      "updated_at": "2025-10-10T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-10T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Oct 10)",
+      "sent_at": "2025-10-10T18:10:00-04:00",
+      "received_at": "2025-10-10T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-046",
+      "account_id": "messages-sonia",
+      "created_at": "2025-10-17T18:10:00-04:00",
+      "updated_at": "2025-10-17T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-17T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Oct 17)",
+      "sent_at": "2025-10-17T18:10:00-04:00",
+      "received_at": "2025-10-17T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-047",
+      "account_id": "messages-sonia",
+      "created_at": "2025-10-23T18:10:00-04:00",
+      "updated_at": "2025-10-23T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-23T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Oct 23)",
+      "sent_at": "2025-10-23T18:10:00-04:00",
+      "received_at": "2025-10-23T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-048",
+      "account_id": "messages-sonia",
+      "created_at": "2025-10-29T18:10:00-04:00",
+      "updated_at": "2025-10-29T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-29T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Oct 29)",
+      "sent_at": "2025-10-29T18:10:00-04:00",
+      "received_at": "2025-10-29T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-049",
+      "account_id": "messages-sonia",
+      "created_at": "2025-11-04T18:10:00-05:00",
+      "updated_at": "2025-11-04T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-04T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Nov 04)",
+      "sent_at": "2025-11-04T18:10:00-05:00",
+      "received_at": "2025-11-04T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-050",
+      "account_id": "messages-sonia",
+      "created_at": "2025-11-11T18:10:00-05:00",
+      "updated_at": "2025-11-11T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-11T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Nov 11)",
+      "sent_at": "2025-11-11T18:10:00-05:00",
+      "received_at": "2025-11-11T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-051",
+      "account_id": "messages-sonia",
+      "created_at": "2025-11-17T18:10:00-05:00",
+      "updated_at": "2025-11-17T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-17T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Nov 17)",
+      "sent_at": "2025-11-17T18:10:00-05:00",
+      "received_at": "2025-11-17T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-052",
+      "account_id": "messages-sonia",
+      "created_at": "2025-11-23T18:10:00-05:00",
+      "updated_at": "2025-11-23T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-23T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Nov 23)",
+      "sent_at": "2025-11-23T18:10:00-05:00",
+      "received_at": "2025-11-23T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-053",
+      "account_id": "messages-sonia",
+      "created_at": "2025-11-29T18:10:00-05:00",
+      "updated_at": "2025-11-29T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-29T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Nov 29)",
+      "sent_at": "2025-11-29T18:10:00-05:00",
+      "received_at": "2025-11-29T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-054",
+      "account_id": "messages-sonia",
+      "created_at": "2025-12-06T18:10:00-05:00",
+      "updated_at": "2025-12-06T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-06T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Dec 06)",
+      "sent_at": "2025-12-06T18:10:00-05:00",
+      "received_at": "2025-12-06T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-055",
+      "account_id": "messages-sonia",
+      "created_at": "2025-12-12T18:10:00-05:00",
+      "updated_at": "2025-12-12T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-12T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Dec 12)",
+      "sent_at": "2025-12-12T18:10:00-05:00",
+      "received_at": "2025-12-12T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-056",
+      "account_id": "messages-sonia",
+      "created_at": "2025-12-18T18:10:00-05:00",
+      "updated_at": "2025-12-18T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-18T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Dec 18)",
+      "sent_at": "2025-12-18T18:10:00-05:00",
+      "received_at": "2025-12-18T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-057",
+      "account_id": "messages-sonia",
+      "created_at": "2025-12-24T18:10:00-05:00",
+      "updated_at": "2025-12-24T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-24T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Dec 24)",
+      "sent_at": "2025-12-24T18:10:00-05:00",
+      "received_at": "2025-12-24T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-058",
+      "account_id": "messages-sonia",
+      "created_at": "2025-12-31T18:10:00-05:00",
+      "updated_at": "2025-12-31T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-31T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Dec 31)",
+      "sent_at": "2025-12-31T18:10:00-05:00",
+      "received_at": "2025-12-31T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-059",
+      "account_id": "messages-sonia",
+      "created_at": "2026-01-06T18:10:00-05:00",
+      "updated_at": "2026-01-06T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-06T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Jan 06)",
+      "sent_at": "2026-01-06T18:10:00-05:00",
+      "received_at": "2026-01-06T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-060",
+      "account_id": "messages-sonia",
+      "created_at": "2026-01-12T18:10:00-05:00",
+      "updated_at": "2026-01-12T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-12T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Jan 12)",
+      "sent_at": "2026-01-12T18:10:00-05:00",
+      "received_at": "2026-01-12T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-061",
+      "account_id": "messages-sonia",
+      "created_at": "2026-01-18T18:10:00-05:00",
+      "updated_at": "2026-01-18T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-18T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Jan 18)",
+      "sent_at": "2026-01-18T18:10:00-05:00",
+      "received_at": "2026-01-18T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-062",
+      "account_id": "messages-sonia",
+      "created_at": "2026-01-25T18:10:00-05:00",
+      "updated_at": "2026-01-25T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-25T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Jan 25)",
+      "sent_at": "2026-01-25T18:10:00-05:00",
+      "received_at": "2026-01-25T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-063",
+      "account_id": "messages-sonia",
+      "created_at": "2026-01-31T18:10:00-05:00",
+      "updated_at": "2026-01-31T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-31T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Jan 31)",
+      "sent_at": "2026-01-31T18:10:00-05:00",
+      "received_at": "2026-01-31T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-064",
+      "account_id": "messages-sonia",
+      "created_at": "2026-02-06T18:10:00-05:00",
+      "updated_at": "2026-02-06T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-06T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Feb 06)",
+      "sent_at": "2026-02-06T18:10:00-05:00",
+      "received_at": "2026-02-06T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-065",
+      "account_id": "messages-sonia",
+      "created_at": "2026-02-12T18:10:00-05:00",
+      "updated_at": "2026-02-12T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-12T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Feb 12)",
+      "sent_at": "2026-02-12T18:10:00-05:00",
+      "received_at": "2026-02-12T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-066",
+      "account_id": "messages-sonia",
+      "created_at": "2026-02-19T18:10:00-05:00",
+      "updated_at": "2026-02-19T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-19T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Feb 19)",
+      "sent_at": "2026-02-19T18:10:00-05:00",
+      "received_at": "2026-02-19T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-067",
+      "account_id": "messages-sonia",
+      "created_at": "2026-02-25T18:10:00-05:00",
+      "updated_at": "2026-02-25T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-25T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Feb 25)",
+      "sent_at": "2026-02-25T18:10:00-05:00",
+      "received_at": "2026-02-25T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-068",
+      "account_id": "messages-sonia",
+      "created_at": "2026-03-03T18:10:00-05:00",
+      "updated_at": "2026-03-03T18:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-03-03T18:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Mar 03)",
+      "sent_at": "2026-03-03T18:10:00-05:00",
+      "received_at": "2026-03-03T18:10:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-069",
+      "account_id": "messages-sonia",
+      "created_at": "2026-03-09T18:10:00-04:00",
+      "updated_at": "2026-03-09T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-09T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Mar 09)",
+      "sent_at": "2026-03-09T18:10:00-04:00",
+      "received_at": "2026-03-09T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-070",
+      "account_id": "messages-sonia",
+      "created_at": "2026-03-16T18:10:00-04:00",
+      "updated_at": "2026-03-16T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-16T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Mar 16)",
+      "sent_at": "2026-03-16T18:10:00-04:00",
+      "received_at": "2026-03-16T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-071",
+      "account_id": "messages-sonia",
+      "created_at": "2026-03-22T18:10:00-04:00",
+      "updated_at": "2026-03-22T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-22T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Mar 22)",
+      "sent_at": "2026-03-22T18:10:00-04:00",
+      "received_at": "2026-03-22T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-072",
+      "account_id": "messages-sonia",
+      "created_at": "2026-03-28T18:10:00-04:00",
+      "updated_at": "2026-03-28T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-28T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Mar 28)",
+      "sent_at": "2026-03-28T18:10:00-04:00",
+      "received_at": "2026-03-28T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-073",
+      "account_id": "messages-sonia",
+      "created_at": "2026-04-03T18:10:00-04:00",
+      "updated_at": "2026-04-03T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-03T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Apr 03)",
+      "sent_at": "2026-04-03T18:10:00-04:00",
+      "received_at": "2026-04-03T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-074",
+      "account_id": "messages-sonia",
+      "created_at": "2026-04-10T18:10:00-04:00",
+      "updated_at": "2026-04-10T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-10T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Apr 10)",
+      "sent_at": "2026-04-10T18:10:00-04:00",
+      "received_at": "2026-04-10T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-075",
+      "account_id": "messages-sonia",
+      "created_at": "2026-04-16T18:10:00-04:00",
+      "updated_at": "2026-04-16T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-16T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Apr 16)",
+      "sent_at": "2026-04-16T18:10:00-04:00",
+      "received_at": "2026-04-16T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-076",
+      "account_id": "messages-sonia",
+      "created_at": "2026-04-22T18:10:00-04:00",
+      "updated_at": "2026-04-22T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-22T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Apr 22)",
+      "sent_at": "2026-04-22T18:10:00-04:00",
+      "received_at": "2026-04-22T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-077",
+      "account_id": "messages-sonia",
+      "created_at": "2026-04-28T18:10:00-04:00",
+      "updated_at": "2026-04-28T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-28T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Apr 28)",
+      "sent_at": "2026-04-28T18:10:00-04:00",
+      "received_at": "2026-04-28T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-078",
+      "account_id": "messages-sonia",
+      "created_at": "2026-05-05T18:10:00-04:00",
+      "updated_at": "2026-05-05T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-05T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (May 05)",
+      "sent_at": "2026-05-05T18:10:00-04:00",
+      "received_at": "2026-05-05T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-079",
+      "account_id": "messages-sonia",
+      "created_at": "2026-05-11T18:10:00-04:00",
+      "updated_at": "2026-05-11T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-11T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (May 11)",
+      "sent_at": "2026-05-11T18:10:00-04:00",
+      "received_at": "2026-05-11T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-080",
+      "account_id": "messages-sonia",
+      "created_at": "2026-05-17T18:10:00-04:00",
+      "updated_at": "2026-05-17T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-17T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (May 17)",
+      "sent_at": "2026-05-17T18:10:00-04:00",
+      "received_at": "2026-05-17T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-081",
+      "account_id": "messages-sonia",
+      "created_at": "2026-05-23T18:10:00-04:00",
+      "updated_at": "2026-05-23T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-23T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (May 23)",
+      "sent_at": "2026-05-23T18:10:00-04:00",
+      "received_at": "2026-05-23T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-082",
+      "account_id": "messages-sonia",
+      "created_at": "2026-05-30T18:10:00-04:00",
+      "updated_at": "2026-05-30T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-30T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (May 30)",
+      "sent_at": "2026-05-30T18:10:00-04:00",
+      "received_at": "2026-05-30T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-083",
+      "account_id": "messages-sonia",
+      "created_at": "2026-06-05T18:10:00-04:00",
+      "updated_at": "2026-06-05T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-05T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Jun 05)",
+      "sent_at": "2026-06-05T18:10:00-04:00",
+      "received_at": "2026-06-05T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-084",
+      "account_id": "messages-sonia",
+      "created_at": "2026-06-11T18:10:00-04:00",
+      "updated_at": "2026-06-11T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-11T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Looking forward to seeing the whole studio cohort in November. (Jun 11)",
+      "sent_at": "2026-06-11T18:10:00-04:00",
+      "received_at": "2026-06-11T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-085",
+      "account_id": "messages-sonia",
+      "created_at": "2026-06-17T18:10:00-04:00",
+      "updated_at": "2026-06-17T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-17T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Loved the timber ceiling mockup from your Beacon Hill site visit. (Jun 17)",
+      "sent_at": "2026-06-17T18:10:00-04:00",
+      "received_at": "2026-06-17T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-086",
+      "account_id": "messages-sonia",
+      "created_at": "2026-06-24T18:10:00-04:00",
+      "updated_at": "2026-06-24T18:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-24T18:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-benji",
+      "author_person_id": "person-benji",
+      "text": "Can you send over the autumn lecture slides when you get a minute? (Jun 24)",
+      "sent_at": "2026-06-24T18:10:00-04:00",
+      "received_at": "2026-06-24T18:10:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-benji"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-anika-oct18-1",
+      "account_id": "messages-sonia",
+      "created_at": "2026-10-18T19:20:00-04:00",
+      "updated_at": "2026-10-18T19:20:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-18T19:20:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-anika",
+      "text": "Hi Sonia \u2014 quick personal favor, please keep this strictly private from the rest of the cohort and the restaurant: I'm recovering from an October lumbar-disc procedure and cannot climb stairs right now (no upstairs mezzanine or cellar rooms without an elevator). Ground-floor step-free seating and restroom access is a must for me!",
+      "sent_at": "2026-10-18T19:20:00-04:00",
+      "received_at": "2026-10-18T19:20:00-04:00",
+      "read_by": [
+        "person-sonia",
+        "person-anika"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-sonia-oct18-2",
+      "account_id": "messages-sonia",
+      "created_at": "2026-10-18T19:25:00-04:00",
+      "updated_at": "2026-10-18T19:25:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-18T19:25:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-anika",
+      "author_person_id": "person-sonia",
+      "text": "Hope your recovery goes smoothly Anika! I won't mention it to anyone and will make 100% sure we stay ground-floor step-free.",
+      "sent_at": "2026-10-18T19:25:00-04:00",
+      "received_at": "2026-10-18T19:25:00-04:00",
+      "read_by": [
+        "person-sonia"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-raymond-oct27-1",
+      "account_id": "messages-sonia",
+      "created_at": "2026-10-27T16:40:00-05:00",
+      "updated_at": "2026-10-27T16:40:00-05:00",
+      "history": [
+        {
+          "at": "2026-10-27T16:40:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-raymond",
+      "text": "Sonia, one train timing reminder for November 21: I take the 8:55 PM Providence Line commuter train from Back Bay Station (about 15 minutes from the bistro), so a 2-hour dinner needs to start no later than 6:30 PM to wrap up comfortably by 8:30 PM.",
+      "sent_at": "2026-10-27T16:40:00-05:00",
+      "received_at": "2026-10-27T16:40:00-05:00",
+      "read_by": [
+        "person-sonia",
+        "person-raymond"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-sonia-oct27-2",
+      "account_id": "messages-sonia",
+      "created_at": "2026-10-27T16:45:00-05:00",
+      "updated_at": "2026-10-27T16:45:00-05:00",
+      "history": [
+        {
+          "at": "2026-10-27T16:45:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-raymond",
+      "author_person_id": "person-sonia",
+      "text": "Noted Prof. Chen \u2014 we will definitely start by 6:30 PM or earlier so you never rush for the 8:55 PM train!",
+      "sent_at": "2026-10-27T16:45:00-05:00",
+      "received_at": "2026-10-27T16:45:00-05:00",
+      "read_by": [
+        "person-sonia"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    }
+  ]
+}

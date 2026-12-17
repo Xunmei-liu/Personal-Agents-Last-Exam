@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-ops-transfer-2026-11-19",
+  "at": "2026-11-19T16:12:00-08:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-evt-ops-transfer",
+    "thread_id": "thr-wsf-88412",
+    "account_id": "mail-clara",
+    "from": "ops@anacortes-ferry.example",
+    "to": [
+      "clara.jeong@bellingham-clay.example"
+    ],
+    "subject": "Transfer fee rules & check-in cutoff for MV Cascade over-height lane",
+    "body": "Anacortes Terminal Operations Reminder:\n\n1. Over-height vehicle check-in closes strictly 30 minutes before departure (12:05 PM cutoff for the Saturday 12:35 PM MV Cascade sailing).\n2. Transferring existing booking #WSF-88412 retains the $98 over-height fare with a $0 transfer fee ONLY if your request explicitly cites original confirmation #WSF-88412 and declares exact vehicle height (e.g., 7'8\" / 92 in). Booking a brand-new ticket without transferring #WSF-88412 costs $114.\n\nAnacortes Terminal Ops",
+    "received_at": "2026-11-19T16:12:00-08:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

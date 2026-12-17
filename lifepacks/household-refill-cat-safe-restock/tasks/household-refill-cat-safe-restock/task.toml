@@ -1,0 +1,24 @@
+schema_version = "1.4"
+
+[task]
+name = "pale/household-refill-cat-safe-restock"
+version = "0.1.0"
+description = "Revise a household grocery and cleaning-refill order after adopting an indoor cat"
+authors = [{ name = "Xunmei Liu", email = "xunmei6@outlook.com" }]
+keywords = ["shopping-groceries", "personal-agent", "lifepack-1.0"]
+
+[metadata]
+category = "personal_agent"
+difficulty = "hard"
+tags = ["lifepack-1.0", "multi-session", "shopping-groceries"]
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"

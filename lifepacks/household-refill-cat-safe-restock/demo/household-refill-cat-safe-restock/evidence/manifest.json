@@ -1,0 +1,6 @@
+{
+  "schema": "pale.evidence-manifest/0.1",
+  "task_id": "household-refill-cat-safe-restock",
+  "status": "offline-ready-awaiting-plan-approval",
+  "runs": []
+}

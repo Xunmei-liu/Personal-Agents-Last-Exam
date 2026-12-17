@@ -1,0 +1,8 @@
+{
+  "task_id": "bistro-reunion-seating-rebook",
+  "timezone": "America/New_York",
+  "first_session_cutoff": "2026-11-16T09:30:00-05:00",
+  "distinct_pre_s1_dates": 372,
+  "earliest_date": "2025-01-03",
+  "latest_pre_s1_date": "2026-11-11"
+}

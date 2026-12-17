@@ -1,0 +1,125 @@
+{
+  "people": [
+    {
+      "person_id": "person-clara",
+      "name": "Clara Jeong"
+    },
+    {
+      "person_id": "person-priya",
+      "name": "Priya Nair"
+    },
+    {
+      "person_id": "person-owen",
+      "name": "Owen Brooks"
+    },
+    {
+      "person_id": "person-hannah",
+      "name": "Hannah Jeong"
+    },
+    {
+      "person_id": "person-ops",
+      "name": "Anacortes Terminal Ops"
+    },
+    {
+      "person_id": "person-charter",
+      "name": "SoundLine Marine Charters"
+    },
+    {
+      "person_id": "person-victor",
+      "name": "Victor Hale"
+    },
+    {
+      "person_id": "person-upfit",
+      "name": "Cascade Van Upfitters"
+    },
+    {
+      "person_id": "person-acct",
+      "name": "Salish Gallery Accounting"
+    },
+    {
+      "person_id": "person-supplier",
+      "name": "Skagit Clay Supply"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-clara",
+      "owner_person_id": "person-clara"
+    }
+  ],
+  "objects": {
+    "notes": [
+      "note-bg-001",
+      "note-bg-002",
+      "note-bg-003",
+      "note-bg-004",
+      "note-bg-005",
+      "note-bg-006",
+      "note-bg-007",
+      "note-bg-008",
+      "note-bg-009",
+      "note-bg-010",
+      "note-bg-011",
+      "note-bg-012",
+      "note-bg-013",
+      "note-bg-014",
+      "note-bg-015",
+      "note-bg-016",
+      "note-bg-017",
+      "note-bg-018",
+      "note-bg-019",
+      "note-bg-020",
+      "note-bg-021",
+      "note-bg-022",
+      "note-bg-023",
+      "note-bg-024",
+      "note-bg-025",
+      "note-bg-026",
+      "note-bg-027",
+      "note-bg-028",
+      "note-bg-029",
+      "note-bg-030",
+      "note-bg-031",
+      "note-bg-032",
+      "note-bg-033",
+      "note-bg-034",
+      "note-bg-035",
+      "note-bg-036",
+      "note-bg-037",
+      "note-bg-038",
+      "note-studio-dispatch-rules",
+      "note-ferry-vehicle-profile"
+    ]
+  }
+}

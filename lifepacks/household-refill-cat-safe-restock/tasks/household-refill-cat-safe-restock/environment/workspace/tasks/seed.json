@@ -1,0 +1,966 @@
+{
+  "account_id": "tasks-gavin",
+  "owner_person_id": "person-gavin",
+  "tasks": [
+    {
+      "id": "task-bg-001",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-01-05T08:30:00-07:00",
+      "updated_at": "2025-01-05T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-05T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #1",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-01-07T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-01-06T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-002",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-01-19T08:30:00-07:00",
+      "updated_at": "2025-01-19T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-19T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #2",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-01-21T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-01-20T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-003",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-02-02T08:30:00-07:00",
+      "updated_at": "2025-02-02T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-02T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #3",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-02-04T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-02-03T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-004",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-02-15T08:30:00-07:00",
+      "updated_at": "2025-02-15T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-15T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #4",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-02-17T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-02-16T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-005",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-03-01T08:30:00-07:00",
+      "updated_at": "2025-03-01T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-01T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #5",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-03-03T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-03-02T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-006",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-03-15T08:30:00-06:00",
+      "updated_at": "2025-03-15T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-03-15T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #1",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-03-17T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-03-16T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-007",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-03-29T08:30:00-06:00",
+      "updated_at": "2025-03-29T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-03-29T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #2",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-03-31T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-03-30T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-008",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-04-11T08:30:00-06:00",
+      "updated_at": "2025-04-11T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-11T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #3",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-04-13T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-04-12T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-009",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-04-25T08:30:00-06:00",
+      "updated_at": "2025-04-25T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-25T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #4",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-04-27T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-04-26T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-010",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-05-09T08:30:00-06:00",
+      "updated_at": "2025-05-09T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-09T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #5",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-05-11T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-05-10T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-011",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-05-23T08:30:00-06:00",
+      "updated_at": "2025-05-23T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-23T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #1",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-05-25T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-05-24T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-012",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-06-05T08:30:00-06:00",
+      "updated_at": "2025-06-05T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-05T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #2",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-06-07T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-06-06T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-013",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-06-19T08:30:00-06:00",
+      "updated_at": "2025-06-19T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-19T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #3",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-06-21T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-06-20T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-014",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-07-03T08:30:00-06:00",
+      "updated_at": "2025-07-03T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-03T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #4",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-07-05T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-07-04T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-015",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-07-17T08:30:00-06:00",
+      "updated_at": "2025-07-17T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-17T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #5",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-07-19T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-07-18T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-016",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-07-30T08:30:00-06:00",
+      "updated_at": "2025-07-30T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-30T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #1",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-08-01T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-07-31T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-017",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-08-13T08:30:00-06:00",
+      "updated_at": "2025-08-13T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-08-13T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #2",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-08-15T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-08-14T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-018",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-08-27T08:30:00-06:00",
+      "updated_at": "2025-08-27T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-08-27T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #3",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-08-29T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-08-28T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-019",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-09-10T08:30:00-06:00",
+      "updated_at": "2025-09-10T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-09-10T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #4",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-09-12T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-09-11T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-020",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-09-23T08:30:00-06:00",
+      "updated_at": "2025-09-23T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-09-23T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #5",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-09-25T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-09-24T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-021",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-10-07T08:30:00-06:00",
+      "updated_at": "2025-10-07T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-10-07T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #1",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-10-09T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-10-08T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-022",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-10-21T08:30:00-06:00",
+      "updated_at": "2025-10-21T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-10-21T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #2",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-10-23T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-10-22T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-023",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-11-04T08:30:00-07:00",
+      "updated_at": "2025-11-04T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-11-04T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #3",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-11-06T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-11-05T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-024",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-11-17T08:30:00-07:00",
+      "updated_at": "2025-11-17T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-11-17T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #4",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-11-19T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-11-18T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-025",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-12-01T08:30:00-07:00",
+      "updated_at": "2025-12-01T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-12-01T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #5",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-12-03T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-12-02T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-026",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-12-15T08:30:00-07:00",
+      "updated_at": "2025-12-15T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-12-15T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #1",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-12-17T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-12-16T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-027",
+      "account_id": "tasks-gavin",
+      "created_at": "2025-12-29T08:30:00-07:00",
+      "updated_at": "2025-12-29T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-12-29T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #2",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2025-12-31T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2025-12-30T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-028",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-01-11T08:30:00-07:00",
+      "updated_at": "2026-01-11T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-01-11T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #3",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-01-13T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-01-12T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-029",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-01-25T08:30:00-07:00",
+      "updated_at": "2026-01-25T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-01-25T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #4",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-01-27T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-01-26T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-030",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-02-08T08:30:00-07:00",
+      "updated_at": "2026-02-08T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-02-08T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #5",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-02-10T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-02-09T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-031",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-02-22T08:30:00-07:00",
+      "updated_at": "2026-02-22T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-02-22T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #1",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-02-24T18:00:00-07:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-02-23T16:00:00-07:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-032",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-03-07T08:30:00-07:00",
+      "updated_at": "2026-03-07T08:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-07T08:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #2",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-03-09T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-03-08T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-033",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-03-21T08:30:00-06:00",
+      "updated_at": "2026-03-21T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-03-21T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #3",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-03-23T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-03-22T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-034",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-04-04T08:30:00-06:00",
+      "updated_at": "2026-04-04T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-04-04T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #4",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-04-06T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-04-05T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-035",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-04-18T08:30:00-06:00",
+      "updated_at": "2026-04-18T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-04-18T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #5",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-04-20T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-04-19T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-036",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-05-01T08:30:00-06:00",
+      "updated_at": "2026-05-01T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-05-01T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #1",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-05-03T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-05-02T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-037",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-05-15T08:30:00-06:00",
+      "updated_at": "2026-05-15T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-05-15T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #2",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-05-17T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-05-16T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-038",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-05-29T08:30:00-06:00",
+      "updated_at": "2026-05-29T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-05-29T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #3",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-05-31T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-05-30T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-039",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-06-12T08:30:00-06:00",
+      "updated_at": "2026-06-12T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-06-12T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #4",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-06-14T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-06-13T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "task-bg-040",
+      "account_id": "tasks-gavin",
+      "created_at": "2026-06-25T08:30:00-06:00",
+      "updated_at": "2026-06-25T08:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-06-25T08:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Rinse refill glass bottles #5",
+      "description": "Air dry before monthly shop run.",
+      "list": "Household",
+      "assignee_person_id": "person-gavin",
+      "due_at": "2026-06-27T18:00:00-06:00",
+      "priority": 1,
+      "status": "done",
+      "completed_at": "2026-06-26T16:00:00-06:00",
+      "tags": [
+        "home"
+      ],
+      "blocked_by": []
+    }
+  ]
+}

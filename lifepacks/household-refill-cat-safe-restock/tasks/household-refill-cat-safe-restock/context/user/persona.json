@@ -1,0 +1,24 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-gavin",
+  "name": "Gavin Kowalski",
+  "timezone": "America/Denver",
+  "background": "Civil transit planner sharing a duplex in Denver, Colorado; recently adopted indoor cat Mochi.",
+  "relationships": [
+    {
+      "person_id": "person-caleb",
+      "role": "Roommate"
+    },
+    {
+      "person_id": "person-rachel",
+      "role": "Clerk at Highline Home Refillery"
+    }
+  ],
+  "preferences": [
+    {
+      "summary": "Monthly $160 cash cap, draft-only Front Range checkout, and cat-safe household products.",
+      "record": "notes/note-household-shopping-rules"
+    }
+  ],
+  "communication": "Practical, budget-conscious, protective of roommate privacy."
+}

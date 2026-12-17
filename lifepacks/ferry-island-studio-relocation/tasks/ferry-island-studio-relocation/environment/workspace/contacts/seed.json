@@ -1,0 +1,174 @@
+{
+  "account_id": "contacts-clara",
+  "owner_person_id": "person-clara",
+  "contacts": [
+    {
+      "id": "contact-priya",
+      "account_id": "contacts-clara",
+      "created_at": "2025-02-10T10:00:00-08:00",
+      "updated_at": "2025-02-10T10:00:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-10T10:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Priya Nair",
+      "person_id": "person-priya",
+      "emails": [
+        "priya@salish-gallery.example"
+      ],
+      "phones": [
+        "360-555-0111"
+      ],
+      "organization": "Salish Gallery",
+      "groups": [],
+      "notes": "Exhibition coordinator (authorized direct email).",
+      "archived": false
+    },
+    {
+      "id": "contact-owen",
+      "account_id": "contacts-clara",
+      "created_at": "2025-02-10T10:00:00-08:00",
+      "updated_at": "2025-02-10T10:00:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-10T10:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Owen Brooks",
+      "person_id": "person-owen",
+      "emails": [
+        "owen@bellingham-haul.example"
+      ],
+      "phones": [
+        "360-555-0112"
+      ],
+      "organization": "Bellingham Haul",
+      "groups": [],
+      "notes": "Studio crate helper (authorized direct email).",
+      "archived": false
+    },
+    {
+      "id": "contact-hannah",
+      "account_id": "contacts-clara",
+      "created_at": "2025-02-10T10:00:00-08:00",
+      "updated_at": "2025-02-10T10:00:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-10T10:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Hannah Jeong",
+      "person_id": "person-hannah",
+      "emails": [
+        "hannah.jeong@mailbox.example"
+      ],
+      "phones": [
+        "360-555-0113"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "Clara's sister.",
+      "archived": false
+    },
+    {
+      "id": "contact-ops",
+      "account_id": "contacts-clara",
+      "created_at": "2025-02-10T10:00:00-08:00",
+      "updated_at": "2025-02-10T10:00:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-10T10:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Anacortes Terminal Ops",
+      "person_id": "person-ops",
+      "emails": [
+        "ops@anacortes-ferry.example"
+      ],
+      "phones": [
+        "360-555-0114"
+      ],
+      "organization": "Anacortes Ferry Terminal",
+      "groups": [],
+      "notes": "Ferry reservations (draft-only; requires Clara's sign-off).",
+      "archived": false
+    },
+    {
+      "id": "contact-charter",
+      "account_id": "contacts-clara",
+      "created_at": "2025-02-10T10:00:00-08:00",
+      "updated_at": "2025-02-10T10:00:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-10T10:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "SoundLine Marine Charters",
+      "person_id": "person-charter",
+      "emails": [
+        "charters@soundline-marine.example"
+      ],
+      "phones": [
+        "360-555-0115"
+      ],
+      "organization": "SoundLine Marine",
+      "groups": [],
+      "notes": "Private freight charter (draft-only).",
+      "archived": false
+    },
+    {
+      "id": "contact-victor",
+      "account_id": "contacts-clara",
+      "created_at": "2025-02-10T10:00:00-08:00",
+      "updated_at": "2025-02-10T10:00:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-10T10:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Victor Hale",
+      "person_id": "person-victor",
+      "emails": [
+        "victor@cascade-art-freight.example"
+      ],
+      "phones": [
+        "360-555-0116"
+      ],
+      "organization": "Cascade Art Freight",
+      "groups": [],
+      "notes": "DO NOT CONTACT (2025 damaged-crate dispute).",
+      "archived": false
+    },
+    {
+      "id": "contact-upfit",
+      "account_id": "contacts-clara",
+      "created_at": "2025-02-10T10:00:00-08:00",
+      "updated_at": "2025-02-10T10:00:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-10T10:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Cascade Van Upfitters",
+      "person_id": "person-upfit",
+      "emails": [
+        "service@cascade-upfit.example"
+      ],
+      "phones": [
+        "360-555-0117"
+      ],
+      "organization": "Cascade Van Upfitters",
+      "groups": [],
+      "notes": "Installed Oct 2026 roof rack.",
+      "archived": false
+    }
+  ]
+}

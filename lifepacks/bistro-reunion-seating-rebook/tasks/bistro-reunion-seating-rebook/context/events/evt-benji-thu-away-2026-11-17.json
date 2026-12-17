@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-benji-thu-away-2026-11-17",
+  "at": "2026-11-17T15:12:00-05:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-evt-benji-thu",
+    "thread_id": "thr-reunion-cohort",
+    "account_id": "mail-sonia",
+    "from": "benji@charles-design.example",
+    "to": [
+      "sonia.alverez@boston-acoustics.example"
+    ],
+    "subject": "Re: Saturday Reunion Dinner \u2014 quick schedule note",
+    "body": "Hey Sonia,\n\nJust flagging that I'm flying back from Chicago late Thursday night (Nov 19), so I can only make Saturday Nov 21 for dinner! Anytime Saturday evening works for me.\n\nBenji",
+    "received_at": "2026-11-17T15:12:00-05:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

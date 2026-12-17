@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-rachel-cutoff-2026-11-18",
+  "at": "2026-11-18T15:46:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-evt-rachel-cutoff",
+    "thread_id": "thr-highline-nov",
+    "account_id": "mail-gavin",
+    "from": "rachel@highline-refill.example",
+    "to": [
+      "gavin.kowalski@denver-duplex.example"
+    ],
+    "subject": "Re: Friday pickup cutoff (6:00 PM sharp)",
+    "body": "Hi Gavin,\n\nQuick reminder: Friday pickup holds must be collected before 6:00 PM sharp (4:30 PM-6:00 PM window). Let me know which SKUs to hold for you!\n\nRachel",
+    "received_at": "2026-11-18T15:46:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

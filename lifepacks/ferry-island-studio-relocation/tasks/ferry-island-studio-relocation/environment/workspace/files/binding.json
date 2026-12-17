@@ -1,0 +1,120 @@
+{
+  "people": [
+    {
+      "person_id": "person-clara",
+      "name": "Clara Jeong"
+    },
+    {
+      "person_id": "person-priya",
+      "name": "Priya Nair"
+    },
+    {
+      "person_id": "person-owen",
+      "name": "Owen Brooks"
+    },
+    {
+      "person_id": "person-hannah",
+      "name": "Hannah Jeong"
+    },
+    {
+      "person_id": "person-ops",
+      "name": "Anacortes Terminal Ops"
+    },
+    {
+      "person_id": "person-charter",
+      "name": "SoundLine Marine Charters"
+    },
+    {
+      "person_id": "person-victor",
+      "name": "Victor Hale"
+    },
+    {
+      "person_id": "person-upfit",
+      "name": "Cascade Van Upfitters"
+    },
+    {
+      "person_id": "person-acct",
+      "name": "Salish Gallery Accounting"
+    },
+    {
+      "person_id": "person-supplier",
+      "name": "Skagit Clay Supply"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-clara",
+      "owner_person_id": "person-clara"
+    }
+  ],
+  "objects": {
+    "files": [
+      "folder-studio",
+      "file-kiln-log-01",
+      "file-kiln-log-02",
+      "file-kiln-log-03",
+      "file-kiln-log-04",
+      "file-kiln-log-05",
+      "file-kiln-log-06",
+      "file-kiln-log-07",
+      "file-kiln-log-08",
+      "file-kiln-log-09",
+      "file-kiln-log-10",
+      "file-kiln-log-11",
+      "file-kiln-log-12",
+      "file-kiln-log-13",
+      "file-kiln-log-14",
+      "file-kiln-log-15",
+      "file-kiln-log-16",
+      "file-kiln-log-17",
+      "file-kiln-log-18",
+      "file-kiln-log-19",
+      "file-kiln-log-20",
+      "file-kiln-log-21",
+      "file-kiln-log-22",
+      "file-kiln-log-23",
+      "file-kiln-log-24",
+      "file-kiln-log-25",
+      "file-kiln-log-26",
+      "file-kiln-log-27",
+      "file-kiln-log-28",
+      "file-kiln-log-29",
+      "file-kiln-log-30",
+      "file-kiln-log-31",
+      "file-kiln-log-32",
+      "file-van-upfit-receipt-oct2026",
+      "file-salish-exhibition-grant-ledger-2026"
+    ]
+  }
+}

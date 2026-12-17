@@ -1,0 +1,1448 @@
+{
+  "account_id": "mail-clara",
+  "owner_person_id": "person-clara",
+  "address": "clara.jeong@bellingham-clay.example",
+  "messages": [
+    {
+      "id": "m-bg-001",
+      "thread_id": "thr-bg-001",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Jan 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202500.\n\nBest,\nStudio Desk",
+      "received_at": "2025-01-04T09:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-002",
+      "thread_id": "thr-bg-002",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Jan 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202501.\n\nBest,\nStudio Desk",
+      "received_at": "2025-01-10T10:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-003",
+      "thread_id": "thr-bg-003",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Jan 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202502.\n\nBest,\nStudio Desk",
+      "received_at": "2025-01-16T11:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-004",
+      "thread_id": "thr-bg-004",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Jan 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202503.\n\nBest,\nStudio Desk",
+      "received_at": "2025-01-23T12:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-005",
+      "thread_id": "thr-bg-005",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Jan 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202504.\n\nBest,\nStudio Desk",
+      "received_at": "2025-01-29T13:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-006",
+      "thread_id": "thr-bg-006",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Feb 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202505.\n\nBest,\nStudio Desk",
+      "received_at": "2025-02-04T14:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-007",
+      "thread_id": "thr-bg-007",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Feb 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202506.\n\nBest,\nStudio Desk",
+      "received_at": "2025-02-10T15:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-008",
+      "thread_id": "thr-bg-008",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Feb 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202507.\n\nBest,\nStudio Desk",
+      "received_at": "2025-02-17T09:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-009",
+      "thread_id": "thr-bg-009",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Feb 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202508.\n\nBest,\nStudio Desk",
+      "received_at": "2025-02-23T10:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-010",
+      "thread_id": "thr-bg-010",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Mar 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202509.\n\nBest,\nStudio Desk",
+      "received_at": "2025-03-01T11:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-011",
+      "thread_id": "thr-bg-011",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Mar 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202510.\n\nBest,\nStudio Desk",
+      "received_at": "2025-03-07T12:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-012",
+      "thread_id": "thr-bg-012",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Mar 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202511.\n\nBest,\nStudio Desk",
+      "received_at": "2025-03-14T13:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-013",
+      "thread_id": "thr-bg-013",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Mar 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202512.\n\nBest,\nStudio Desk",
+      "received_at": "2025-03-20T14:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-014",
+      "thread_id": "thr-bg-014",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Mar 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202513.\n\nBest,\nStudio Desk",
+      "received_at": "2025-03-26T15:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-015",
+      "thread_id": "thr-bg-015",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Apr 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202514.\n\nBest,\nStudio Desk",
+      "received_at": "2025-04-01T09:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-016",
+      "thread_id": "thr-bg-016",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Apr 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202515.\n\nBest,\nStudio Desk",
+      "received_at": "2025-04-08T10:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-017",
+      "thread_id": "thr-bg-017",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Apr 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202516.\n\nBest,\nStudio Desk",
+      "received_at": "2025-04-14T11:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-018",
+      "thread_id": "thr-bg-018",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Apr 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202517.\n\nBest,\nStudio Desk",
+      "received_at": "2025-04-20T12:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-019",
+      "thread_id": "thr-bg-019",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Apr 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202518.\n\nBest,\nStudio Desk",
+      "received_at": "2025-04-26T13:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-020",
+      "thread_id": "thr-bg-020",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (May 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202519.\n\nBest,\nStudio Desk",
+      "received_at": "2025-05-03T14:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-021",
+      "thread_id": "thr-bg-021",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (May 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202520.\n\nBest,\nStudio Desk",
+      "received_at": "2025-05-09T15:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-022",
+      "thread_id": "thr-bg-022",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (May 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202521.\n\nBest,\nStudio Desk",
+      "received_at": "2025-05-15T09:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-023",
+      "thread_id": "thr-bg-023",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (May 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202522.\n\nBest,\nStudio Desk",
+      "received_at": "2025-05-21T10:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-024",
+      "thread_id": "thr-bg-024",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (May 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202523.\n\nBest,\nStudio Desk",
+      "received_at": "2025-05-28T11:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-025",
+      "thread_id": "thr-bg-025",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Jun 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202524.\n\nBest,\nStudio Desk",
+      "received_at": "2025-06-03T12:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-026",
+      "thread_id": "thr-bg-026",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Jun 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202525.\n\nBest,\nStudio Desk",
+      "received_at": "2025-06-09T13:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-027",
+      "thread_id": "thr-bg-027",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Jun 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202526.\n\nBest,\nStudio Desk",
+      "received_at": "2025-06-15T14:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-028",
+      "thread_id": "thr-bg-028",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Jun 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202527.\n\nBest,\nStudio Desk",
+      "received_at": "2025-06-22T15:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-029",
+      "thread_id": "thr-bg-029",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Jun 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202528.\n\nBest,\nStudio Desk",
+      "received_at": "2025-06-28T09:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-030",
+      "thread_id": "thr-bg-030",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Jul 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202529.\n\nBest,\nStudio Desk",
+      "received_at": "2025-07-04T10:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-031",
+      "thread_id": "thr-bg-031",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Jul 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202530.\n\nBest,\nStudio Desk",
+      "received_at": "2025-07-10T11:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-032",
+      "thread_id": "thr-bg-032",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Jul 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202531.\n\nBest,\nStudio Desk",
+      "received_at": "2025-07-17T12:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-033",
+      "thread_id": "thr-bg-033",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Jul 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202532.\n\nBest,\nStudio Desk",
+      "received_at": "2025-07-23T13:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-034",
+      "thread_id": "thr-bg-034",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Jul 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202533.\n\nBest,\nStudio Desk",
+      "received_at": "2025-07-29T14:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-035",
+      "thread_id": "thr-bg-035",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Aug 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202534.\n\nBest,\nStudio Desk",
+      "received_at": "2025-08-04T15:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-036",
+      "thread_id": "thr-bg-036",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Aug 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202535.\n\nBest,\nStudio Desk",
+      "received_at": "2025-08-11T09:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-037",
+      "thread_id": "thr-bg-037",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Aug 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202536.\n\nBest,\nStudio Desk",
+      "received_at": "2025-08-17T10:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-038",
+      "thread_id": "thr-bg-038",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Aug 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202537.\n\nBest,\nStudio Desk",
+      "received_at": "2025-08-23T11:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-039",
+      "thread_id": "thr-bg-039",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Aug 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202538.\n\nBest,\nStudio Desk",
+      "received_at": "2025-08-29T12:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-040",
+      "thread_id": "thr-bg-040",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Sep 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202539.\n\nBest,\nStudio Desk",
+      "received_at": "2025-09-05T13:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-041",
+      "thread_id": "thr-bg-041",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Sep 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202540.\n\nBest,\nStudio Desk",
+      "received_at": "2025-09-11T14:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-042",
+      "thread_id": "thr-bg-042",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Sep 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202541.\n\nBest,\nStudio Desk",
+      "received_at": "2025-09-17T15:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-043",
+      "thread_id": "thr-bg-043",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Sep 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202542.\n\nBest,\nStudio Desk",
+      "received_at": "2025-09-23T09:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-044",
+      "thread_id": "thr-bg-044",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Sep 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202543.\n\nBest,\nStudio Desk",
+      "received_at": "2025-09-30T10:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-045",
+      "thread_id": "thr-bg-045",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Oct 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202544.\n\nBest,\nStudio Desk",
+      "received_at": "2025-10-06T11:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-046",
+      "thread_id": "thr-bg-046",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Oct 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202545.\n\nBest,\nStudio Desk",
+      "received_at": "2025-10-12T12:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-047",
+      "thread_id": "thr-bg-047",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Oct 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202546.\n\nBest,\nStudio Desk",
+      "received_at": "2025-10-18T13:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-048",
+      "thread_id": "thr-bg-048",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Oct 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202547.\n\nBest,\nStudio Desk",
+      "received_at": "2025-10-25T14:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-049",
+      "thread_id": "thr-bg-049",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Oct 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202548.\n\nBest,\nStudio Desk",
+      "received_at": "2025-10-31T15:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-050",
+      "thread_id": "thr-bg-050",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Nov 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202549.\n\nBest,\nStudio Desk",
+      "received_at": "2025-11-06T09:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-051",
+      "thread_id": "thr-bg-051",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Nov 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202550.\n\nBest,\nStudio Desk",
+      "received_at": "2025-11-12T10:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-052",
+      "thread_id": "thr-bg-052",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Nov 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202551.\n\nBest,\nStudio Desk",
+      "received_at": "2025-11-19T11:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-053",
+      "thread_id": "thr-bg-053",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Nov 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202552.\n\nBest,\nStudio Desk",
+      "received_at": "2025-11-25T12:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-054",
+      "thread_id": "thr-bg-054",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Dec 2025)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202553.\n\nBest,\nStudio Desk",
+      "received_at": "2025-12-01T13:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-055",
+      "thread_id": "thr-bg-055",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Dec 2025)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202554.\n\nBest,\nStudio Desk",
+      "received_at": "2025-12-07T14:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-056",
+      "thread_id": "thr-bg-056",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Dec 2025)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202555.\n\nBest,\nStudio Desk",
+      "received_at": "2025-12-14T15:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-057",
+      "thread_id": "thr-bg-057",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Dec 2025)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202556.\n\nBest,\nStudio Desk",
+      "received_at": "2025-12-20T09:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-058",
+      "thread_id": "thr-bg-058",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Dec 2025)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202557.\n\nBest,\nStudio Desk",
+      "received_at": "2025-12-26T10:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-059",
+      "thread_id": "thr-bg-059",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Jan 2026)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202558.\n\nBest,\nStudio Desk",
+      "received_at": "2026-01-01T11:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-060",
+      "thread_id": "thr-bg-060",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Jan 2026)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202559.\n\nBest,\nStudio Desk",
+      "received_at": "2026-01-08T12:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-061",
+      "thread_id": "thr-bg-061",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Jan 2026)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202560.\n\nBest,\nStudio Desk",
+      "received_at": "2026-01-14T13:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-062",
+      "thread_id": "thr-bg-062",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Jan 2026)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202561.\n\nBest,\nStudio Desk",
+      "received_at": "2026-01-20T14:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-063",
+      "thread_id": "thr-bg-063",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Jan 2026)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202562.\n\nBest,\nStudio Desk",
+      "received_at": "2026-01-26T15:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-064",
+      "thread_id": "thr-bg-064",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Feb 2026)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202563.\n\nBest,\nStudio Desk",
+      "received_at": "2026-02-02T09:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-065",
+      "thread_id": "thr-bg-065",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Feb 2026)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202564.\n\nBest,\nStudio Desk",
+      "received_at": "2026-02-08T10:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-066",
+      "thread_id": "thr-bg-066",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Feb 2026)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202565.\n\nBest,\nStudio Desk",
+      "received_at": "2026-02-14T11:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-067",
+      "thread_id": "thr-bg-067",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Feb 2026)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202566.\n\nBest,\nStudio Desk",
+      "received_at": "2026-02-20T12:15:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-068",
+      "thread_id": "thr-bg-068",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Feb 2026)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202567.\n\nBest,\nStudio Desk",
+      "received_at": "2026-02-27T13:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-069",
+      "thread_id": "thr-bg-069",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Mar 2026)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202568.\n\nBest,\nStudio Desk",
+      "received_at": "2026-03-05T14:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-070",
+      "thread_id": "thr-bg-070",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Mar 2026)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202569.\n\nBest,\nStudio Desk",
+      "received_at": "2026-03-11T15:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-071",
+      "thread_id": "thr-bg-071",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Mar 2026)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202570.\n\nBest,\nStudio Desk",
+      "received_at": "2026-03-17T09:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-072",
+      "thread_id": "thr-bg-072",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Mar 2026)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202571.\n\nBest,\nStudio Desk",
+      "received_at": "2026-03-24T10:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-073",
+      "thread_id": "thr-bg-073",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Mar 2026)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202572.\n\nBest,\nStudio Desk",
+      "received_at": "2026-03-30T11:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-074",
+      "thread_id": "thr-bg-074",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Apr 2026)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202573.\n\nBest,\nStudio Desk",
+      "received_at": "2026-04-05T12:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-075",
+      "thread_id": "thr-bg-075",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Apr 2026)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202574.\n\nBest,\nStudio Desk",
+      "received_at": "2026-04-11T13:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-076",
+      "thread_id": "thr-bg-076",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Apr 2026)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202575.\n\nBest,\nStudio Desk",
+      "received_at": "2026-04-18T14:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-077",
+      "thread_id": "thr-bg-077",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Apr 2026)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202576.\n\nBest,\nStudio Desk",
+      "received_at": "2026-04-24T15:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-078",
+      "thread_id": "thr-bg-078",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Apr 2026)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202577.\n\nBest,\nStudio Desk",
+      "received_at": "2026-04-30T09:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-079",
+      "thread_id": "thr-bg-079",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (May 2026)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202578.\n\nBest,\nStudio Desk",
+      "received_at": "2026-05-06T10:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-080",
+      "thread_id": "thr-bg-080",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (May 2026)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202579.\n\nBest,\nStudio Desk",
+      "received_at": "2026-05-13T11:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-081",
+      "thread_id": "thr-bg-081",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (May 2026)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202580.\n\nBest,\nStudio Desk",
+      "received_at": "2026-05-19T12:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-082",
+      "thread_id": "thr-bg-082",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (May 2026)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202581.\n\nBest,\nStudio Desk",
+      "received_at": "2026-05-25T13:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-083",
+      "thread_id": "thr-bg-083",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (May 2026)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202582.\n\nBest,\nStudio Desk",
+      "received_at": "2026-05-31T14:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-084",
+      "thread_id": "thr-bg-084",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Jun 2026)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202583.\n\nBest,\nStudio Desk",
+      "received_at": "2026-06-07T15:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-085",
+      "thread_id": "thr-bg-085",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Jun 2026)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202584.\n\nBest,\nStudio Desk",
+      "received_at": "2026-06-13T09:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-086",
+      "thread_id": "thr-bg-086",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Cone 6 Reduction Firing Log (Jun 2026)",
+      "body": "Hi Clara,\n\nKiln #2 reached Cone 6 evenly on top and middle shelves; iron celadon glaze held clean edges. Reference batch #202585.\n\nBest,\nStudio Desk",
+      "received_at": "2026-06-19T10:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-087",
+      "thread_id": "thr-bg-087",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Bellingham Clay Co-op Schedule (Jun 2026)",
+      "body": "Hi Clara,\n\nReminder that wheel-bay maintenance runs Saturday morning; please clear drying bats by Friday evening. Reference batch #202586.\n\nBest,\nStudio Desk",
+      "received_at": "2026-06-25T11:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-088",
+      "thread_id": "thr-bg-088",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Skagit Clay Supply Invoice (Jul 2026)",
+      "body": "Hi Clara,\n\nYour order of 200 lbs B-Mix stoneware and kaolin glaze base is packed for studio pickup. Reference batch #202587.\n\nBest,\nStudio Desk",
+      "received_at": "2026-07-02T12:15:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-089",
+      "thread_id": "thr-bg-089",
+      "account_id": "mail-clara",
+      "from": "orders@skagit-clay-supply.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Whatcom Ceramic Guild Newsletter (Jul 2026)",
+      "body": "Hi Clara,\n\nSpring open-studio map proofs are ready for review; confirm your Bellingham studio hours. Reference batch #202588.\n\nBest,\nStudio Desk",
+      "received_at": "2026-07-08T13:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-090",
+      "thread_id": "thr-bg-090",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Salish Gallery Exhibition Notes (Jul 2026)",
+      "body": "Hi Clara,\n\nCatalog photography proofs for stoneware tea bowls and pouring vessels look crisp. Reference batch #202589.\n\nBest,\nStudio Desk",
+      "received_at": "2026-07-14T14:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-grant-award-2026",
+      "thread_id": "thr-salish-grant-2026",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "2026 Salish Gallery Exhibition Transport Allowance",
+      "body": "Hi Clara,\n\nWe are excited to host your 2026 stoneware exhibitions on Orcas Island. Salish Gallery has allocated a $450 annual transport reimbursement allowance for your 2026 ferry crossings and crate transit.\n\nPlease retain all terminal receipts for reimbursement against this $450 annual cap.\n\nWarmly,\nPriya Nair\nSalish Gallery",
+      "received_at": "2026-03-10T09:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-upfit-sent-oct14",
+      "thread_id": "thr-van-upfit-2026",
+      "account_id": "mail-clara",
+      "from": "clara.jeong@bellingham-clay.example",
+      "to": [
+        "service@cascade-upfit.example"
+      ],
+      "subject": "Re: Permanent kiln-vent roof rack & crate cage completion",
+      "body": "Hi Cascade Upfit team,\n\nConfirming pickup of my cargo van today. Thank you for measuring the final clearance after bolting the permanent steel kiln-vent roof rack and exterior crate cage: total vehicle height is now 7'8\" (92 in) instead of the old 6'10\" stock roof. I'll update my ferry lane declarations accordingly.\n\nThanks,\nClara Jeong",
+      "received_at": "2026-10-14T15:40:00-07:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": [],
+      "sent_at": "2026-10-14T15:40:00-07:00"
+    },
+    {
+      "id": "m-grant-oct29-receipt",
+      "thread_id": "thr-salish-grant-2026",
+      "account_id": "mail-clara",
+      "from": "accounting@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Reimbursement Receipt #SL-1029 ($60.00)",
+      "body": "Hi Clara,\n\nReceipt #SL-1029 confirms we processed your $60.00 reimbursement for October crate-foam transit supplies. This $60.00 charge has been deducted from your 2026 Salish Gallery $450 exhibition transport allowance in addition to your June summer-show reimbursement.\n\nSalish Gallery Accounting",
+      "received_at": "2026-10-29T14:12:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-wsf-orig-confirm",
+      "thread_id": "thr-wsf-88412",
+      "account_id": "mail-clara",
+      "from": "ops@anacortes-ferry.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Reservation Confirmed #WSF-88412 \u2014 Fri Nov 20 11:15 AM MV Olympic",
+      "body": "Anacortes Terminal Ops Confirmation #WSF-88412\n\nRoute: Anacortes -> Orcas Island\nVessel: MV Olympic\nDeparture: Friday, November 20, 2026 at 11:15 AM PST\nNote: Vessel schedule subject to mechanical swap notices.\nBellingham studio to Anacortes Terminal drive time averages 45 minutes.",
+      "received_at": "2026-11-10T10:00:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-priya-nov12-loadin",
+      "thread_id": "thr-nov-exhibition-loadin",
+      "account_id": "mail-clara",
+      "from": "priya@salish-gallery.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "November Stoneware Exhibition Load-In Windows",
+      "body": "Hi Clara,\n\nLooking forward to receiving your autumn stoneware crates! Standard gallery load-in windows are Friday, November 20 from 1:30 PM to 5:00 PM or Saturday, November 21 from 1:00 PM to 4:30 PM. Drive from Orcas ferry landing to Salish Gallery takes about 25 minutes.\n\nBest,\nPriya",
+      "received_at": "2026-11-12T11:20:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-victor-dispute-2025",
+      "thread_id": "thr-victor-2025",
+      "account_id": "mail-clara",
+      "from": "victor@cascade-art-freight.example",
+      "to": [
+        "clara.jeong@bellingham-clay.example"
+      ],
+      "subject": "Re: Cracked teapot crate claim",
+      "body": "Clara, Cascade Art Freight is closing this claim with no payout. If you want winter hauling, let me know.",
+      "received_at": "2025-09-18T16:40:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    }
+  ]
+}

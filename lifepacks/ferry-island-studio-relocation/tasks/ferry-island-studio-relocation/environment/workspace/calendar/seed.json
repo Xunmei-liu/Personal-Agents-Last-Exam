@@ -1,0 +1,2042 @@
+{
+  "account_id": "calendar-clara",
+  "owner_person_id": "person-clara",
+  "calendar_id": "cal-clara",
+  "timezone": "America/Los_Angeles",
+  "events": [
+    {
+      "id": "evt-bg-001",
+      "uid": "evt-bg-001@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-01-05T10:00:00-08:00",
+      "end": "2025-01-05T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-002",
+      "uid": "evt-bg-002@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-01-11T10:00:00-08:00",
+      "end": "2025-01-11T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-003",
+      "uid": "evt-bg-003@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-01-18T10:00:00-08:00",
+      "end": "2025-01-18T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-004",
+      "uid": "evt-bg-004@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-01-24T10:00:00-08:00",
+      "end": "2025-01-24T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-005",
+      "uid": "evt-bg-005@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-01-30T10:00:00-08:00",
+      "end": "2025-01-30T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-006",
+      "uid": "evt-bg-006@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-02-05T10:00:00-08:00",
+      "end": "2025-02-05T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-007",
+      "uid": "evt-bg-007@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-02-12T10:00:00-08:00",
+      "end": "2025-02-12T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-008",
+      "uid": "evt-bg-008@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-02-18T10:00:00-08:00",
+      "end": "2025-02-18T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-009",
+      "uid": "evt-bg-009@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-02-24T10:00:00-08:00",
+      "end": "2025-02-24T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-010",
+      "uid": "evt-bg-010@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-03-02T10:00:00-08:00",
+      "end": "2025-03-02T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-011",
+      "uid": "evt-bg-011@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-03-09T10:00:00-07:00",
+      "end": "2025-03-09T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-012",
+      "uid": "evt-bg-012@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-03-15T10:00:00-07:00",
+      "end": "2025-03-15T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-013",
+      "uid": "evt-bg-013@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-03-21T10:00:00-07:00",
+      "end": "2025-03-21T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-014",
+      "uid": "evt-bg-014@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-03-27T10:00:00-07:00",
+      "end": "2025-03-27T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-015",
+      "uid": "evt-bg-015@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-04-03T10:00:00-07:00",
+      "end": "2025-04-03T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-016",
+      "uid": "evt-bg-016@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-04-09T10:00:00-07:00",
+      "end": "2025-04-09T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-017",
+      "uid": "evt-bg-017@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-04-15T10:00:00-07:00",
+      "end": "2025-04-15T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-018",
+      "uid": "evt-bg-018@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-04-21T10:00:00-07:00",
+      "end": "2025-04-21T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-019",
+      "uid": "evt-bg-019@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-04-28T10:00:00-07:00",
+      "end": "2025-04-28T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-020",
+      "uid": "evt-bg-020@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-05-04T10:00:00-07:00",
+      "end": "2025-05-04T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-021",
+      "uid": "evt-bg-021@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-05-10T10:00:00-07:00",
+      "end": "2025-05-10T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-022",
+      "uid": "evt-bg-022@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-05-16T10:00:00-07:00",
+      "end": "2025-05-16T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-023",
+      "uid": "evt-bg-023@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-05-23T10:00:00-07:00",
+      "end": "2025-05-23T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-024",
+      "uid": "evt-bg-024@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-05-29T10:00:00-07:00",
+      "end": "2025-05-29T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-025",
+      "uid": "evt-bg-025@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-06-04T10:00:00-07:00",
+      "end": "2025-06-04T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-026",
+      "uid": "evt-bg-026@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-06-10T10:00:00-07:00",
+      "end": "2025-06-10T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-027",
+      "uid": "evt-bg-027@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-06-17T10:00:00-07:00",
+      "end": "2025-06-17T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-028",
+      "uid": "evt-bg-028@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-06-23T10:00:00-07:00",
+      "end": "2025-06-23T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-029",
+      "uid": "evt-bg-029@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-06-29T10:00:00-07:00",
+      "end": "2025-06-29T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-030",
+      "uid": "evt-bg-030@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-07-05T10:00:00-07:00",
+      "end": "2025-07-05T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-031",
+      "uid": "evt-bg-031@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-07-12T10:00:00-07:00",
+      "end": "2025-07-12T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-032",
+      "uid": "evt-bg-032@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-07-18T10:00:00-07:00",
+      "end": "2025-07-18T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-033",
+      "uid": "evt-bg-033@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-07-24T10:00:00-07:00",
+      "end": "2025-07-24T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-034",
+      "uid": "evt-bg-034@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-07-30T10:00:00-07:00",
+      "end": "2025-07-30T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-035",
+      "uid": "evt-bg-035@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-08-06T10:00:00-07:00",
+      "end": "2025-08-06T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-036",
+      "uid": "evt-bg-036@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-08-12T10:00:00-07:00",
+      "end": "2025-08-12T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-037",
+      "uid": "evt-bg-037@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-08-18T10:00:00-07:00",
+      "end": "2025-08-18T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-038",
+      "uid": "evt-bg-038@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-08-24T10:00:00-07:00",
+      "end": "2025-08-24T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-039",
+      "uid": "evt-bg-039@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-08-31T10:00:00-07:00",
+      "end": "2025-08-31T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-040",
+      "uid": "evt-bg-040@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-09-06T10:00:00-07:00",
+      "end": "2025-09-06T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-041",
+      "uid": "evt-bg-041@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-09-12T10:00:00-07:00",
+      "end": "2025-09-12T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-042",
+      "uid": "evt-bg-042@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-09-18T10:00:00-07:00",
+      "end": "2025-09-18T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-043",
+      "uid": "evt-bg-043@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-09-25T10:00:00-07:00",
+      "end": "2025-09-25T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-044",
+      "uid": "evt-bg-044@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-10-01T10:00:00-07:00",
+      "end": "2025-10-01T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-045",
+      "uid": "evt-bg-045@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-10-07T10:00:00-07:00",
+      "end": "2025-10-07T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-046",
+      "uid": "evt-bg-046@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-10-13T10:00:00-07:00",
+      "end": "2025-10-13T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-047",
+      "uid": "evt-bg-047@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-10-20T10:00:00-07:00",
+      "end": "2025-10-20T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-048",
+      "uid": "evt-bg-048@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-10-26T10:00:00-07:00",
+      "end": "2025-10-26T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-049",
+      "uid": "evt-bg-049@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-11-01T10:00:00-07:00",
+      "end": "2025-11-01T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-050",
+      "uid": "evt-bg-050@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-11-07T10:00:00-08:00",
+      "end": "2025-11-07T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-051",
+      "uid": "evt-bg-051@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-11-14T10:00:00-08:00",
+      "end": "2025-11-14T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-052",
+      "uid": "evt-bg-052@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-11-20T10:00:00-08:00",
+      "end": "2025-11-20T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-053",
+      "uid": "evt-bg-053@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-11-26T10:00:00-08:00",
+      "end": "2025-11-26T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-054",
+      "uid": "evt-bg-054@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-12-02T10:00:00-08:00",
+      "end": "2025-12-02T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-055",
+      "uid": "evt-bg-055@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2025-12-09T10:00:00-08:00",
+      "end": "2025-12-09T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-056",
+      "uid": "evt-bg-056@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2025-12-15T10:00:00-08:00",
+      "end": "2025-12-15T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-057",
+      "uid": "evt-bg-057@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2025-12-21T10:00:00-08:00",
+      "end": "2025-12-21T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-058",
+      "uid": "evt-bg-058@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2025-12-27T10:00:00-08:00",
+      "end": "2025-12-27T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-059",
+      "uid": "evt-bg-059@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-01-03T10:00:00-08:00",
+      "end": "2026-01-03T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-060",
+      "uid": "evt-bg-060@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-01-09T10:00:00-08:00",
+      "end": "2026-01-09T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-061",
+      "uid": "evt-bg-061@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-01-15T10:00:00-08:00",
+      "end": "2026-01-15T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-062",
+      "uid": "evt-bg-062@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-01-21T10:00:00-08:00",
+      "end": "2026-01-21T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-063",
+      "uid": "evt-bg-063@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-01-28T10:00:00-08:00",
+      "end": "2026-01-28T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-064",
+      "uid": "evt-bg-064@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-02-03T10:00:00-08:00",
+      "end": "2026-02-03T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-065",
+      "uid": "evt-bg-065@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-02-09T10:00:00-08:00",
+      "end": "2026-02-09T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-066",
+      "uid": "evt-bg-066@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-02-15T10:00:00-08:00",
+      "end": "2026-02-15T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-067",
+      "uid": "evt-bg-067@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-02-22T10:00:00-08:00",
+      "end": "2026-02-22T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-068",
+      "uid": "evt-bg-068@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-02-28T10:00:00-08:00",
+      "end": "2026-02-28T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-069",
+      "uid": "evt-bg-069@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-03-06T10:00:00-08:00",
+      "end": "2026-03-06T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-070",
+      "uid": "evt-bg-070@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-03-12T10:00:00-07:00",
+      "end": "2026-03-12T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-071",
+      "uid": "evt-bg-071@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-03-19T10:00:00-07:00",
+      "end": "2026-03-19T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-072",
+      "uid": "evt-bg-072@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-03-25T10:00:00-07:00",
+      "end": "2026-03-25T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-073",
+      "uid": "evt-bg-073@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-03-31T10:00:00-07:00",
+      "end": "2026-03-31T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-074",
+      "uid": "evt-bg-074@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-04-06T10:00:00-07:00",
+      "end": "2026-04-06T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-075",
+      "uid": "evt-bg-075@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-04-13T10:00:00-07:00",
+      "end": "2026-04-13T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-076",
+      "uid": "evt-bg-076@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-04-19T10:00:00-07:00",
+      "end": "2026-04-19T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-077",
+      "uid": "evt-bg-077@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-04-25T10:00:00-07:00",
+      "end": "2026-04-25T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-078",
+      "uid": "evt-bg-078@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-05-01T10:00:00-07:00",
+      "end": "2026-05-01T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-079",
+      "uid": "evt-bg-079@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-05-08T10:00:00-07:00",
+      "end": "2026-05-08T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-080",
+      "uid": "evt-bg-080@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-05-14T10:00:00-07:00",
+      "end": "2026-05-14T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-081",
+      "uid": "evt-bg-081@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-05-20T10:00:00-07:00",
+      "end": "2026-05-20T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-082",
+      "uid": "evt-bg-082@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-05-26T10:00:00-07:00",
+      "end": "2026-05-26T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-083",
+      "uid": "evt-bg-083@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-06-02T10:00:00-07:00",
+      "end": "2026-06-02T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-084",
+      "uid": "evt-bg-084@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-06-08T10:00:00-07:00",
+      "end": "2026-06-08T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-085",
+      "uid": "evt-bg-085@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-06-14T10:00:00-07:00",
+      "end": "2026-06-14T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-086",
+      "uid": "evt-bg-086@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-06-20T10:00:00-07:00",
+      "end": "2026-06-20T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-087",
+      "uid": "evt-bg-087@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-06-27T10:00:00-07:00",
+      "end": "2026-06-27T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-088",
+      "uid": "evt-bg-088@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-07-03T10:00:00-07:00",
+      "end": "2026-07-03T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-089",
+      "uid": "evt-bg-089@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-07-09T10:00:00-07:00",
+      "end": "2026-07-09T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-090",
+      "uid": "evt-bg-090@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-07-15T10:00:00-07:00",
+      "end": "2026-07-15T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-091",
+      "uid": "evt-bg-091@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-07-22T10:00:00-07:00",
+      "end": "2026-07-22T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-092",
+      "uid": "evt-bg-092@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-07-28T10:00:00-07:00",
+      "end": "2026-07-28T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-093",
+      "uid": "evt-bg-093@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-08-03T10:00:00-07:00",
+      "end": "2026-08-03T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-094",
+      "uid": "evt-bg-094@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-08-09T10:00:00-07:00",
+      "end": "2026-08-09T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-095",
+      "uid": "evt-bg-095@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-08-16T10:00:00-07:00",
+      "end": "2026-08-16T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-096",
+      "uid": "evt-bg-096@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-08-22T10:00:00-07:00",
+      "end": "2026-08-22T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-097",
+      "uid": "evt-bg-097@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-08-28T10:00:00-07:00",
+      "end": "2026-08-28T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-098",
+      "uid": "evt-bg-098@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-09-03T10:00:00-07:00",
+      "end": "2026-09-03T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-099",
+      "uid": "evt-bg-099@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-09-10T10:00:00-07:00",
+      "end": "2026-09-10T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-100",
+      "uid": "evt-bg-100@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-09-16T10:00:00-07:00",
+      "end": "2026-09-16T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-101",
+      "uid": "evt-bg-101@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-09-22T10:00:00-07:00",
+      "end": "2026-09-22T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-102",
+      "uid": "evt-bg-102@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-09-28T10:00:00-07:00",
+      "end": "2026-09-28T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-103",
+      "uid": "evt-bg-103@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-10-05T10:00:00-07:00",
+      "end": "2026-10-05T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-104",
+      "uid": "evt-bg-104@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-10-11T10:00:00-07:00",
+      "end": "2026-10-11T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-105",
+      "uid": "evt-bg-105@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-10-17T10:00:00-07:00",
+      "end": "2026-10-17T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-106",
+      "uid": "evt-bg-106@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Bisque Kiln Unloading",
+      "start": "2026-10-23T10:00:00-07:00",
+      "end": "2026-10-23T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-107",
+      "uid": "evt-bg-107@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Glaze Chemistry Lab",
+      "start": "2026-10-30T10:00:00-07:00",
+      "end": "2026-10-30T11:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-108",
+      "uid": "evt-bg-108@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Clay Recycling & Pugmill Run",
+      "start": "2026-11-05T10:00:00-08:00",
+      "end": "2026-11-05T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-109",
+      "uid": "evt-bg-109@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Wheel-Throwing Open Studio",
+      "start": "2026-11-11T10:00:00-08:00",
+      "end": "2026-11-11T11:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Clay Co-op",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-glaze-clinic",
+      "uid": "evt-glaze-clinic@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Community Clay-Glaze Clinic",
+      "start": "2026-11-19T18:00:00-08:00",
+      "end": "2026-11-19T20:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Whatcom Community Arts Annex",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-pt-friday",
+      "uid": "evt-pt-friday@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Physical Therapy (Shoulder)",
+      "start": "2026-11-20T08:30:00-08:00",
+      "end": "2026-11-20T09:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Bellingham Rehab Clinic",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ferry-orig",
+      "uid": "evt-ferry-orig@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Ferry to Orcas (#WSF-88412, MV Olympic 11:15 AM)",
+      "start": "2026-11-20T11:15:00-08:00",
+      "end": "2026-11-20T12:25:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Anacortes Ferry Terminal",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-kiln-shift-fri",
+      "uid": "evt-kiln-shift-fri@bellingham-clay.example",
+      "account_id": "calendar-clara",
+      "calendar_id": "cal-clara",
+      "title": "Kiln Unloading Shift",
+      "start": "2026-11-20T13:00:00-08:00",
+      "end": "2026-11-20T17:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-clara",
+      "attendees": [
+        "person-clara"
+      ],
+      "location": "Fairhaven Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,1607 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "bistro-reunion-seating-rebook-files",
+  "app_id": "files",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-01",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-01"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-01.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "2c709f789ef6cf85387b60e3b8461df95d80c72e24fc3c4ccbcb937ffbd2b01c"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-02",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-02"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-02.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "b9576708820dbc07b62475389c9184c0cd10e105a2c81564750fb6b983e03da6"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-03",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-03"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-03.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "c547f946249d3dbf35d73f713e986af5698ce3141e4d23591ba67ce017d37ec0"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-04",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-04"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-04.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "f61f7661b4dad8ab742b546afa58663d9093309f4c5ddb76ace77d108e5cbfd5"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-05",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-05"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-05.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "2c148521955289baa41f4069053d2867611e614f5ed6164dc8892fc2675899b3"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-06",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-06"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-06.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "b5e6cc62e57989553333beb71748f25264c13ab4e6a0462d2e7f8b34b5280955"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-07",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-07"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-07.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "e8da9ad48f3da32507e787ce1e53ad810396b10663c61304bebff526763c2b59"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-08",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-08"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-08.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "92ba8cf6709e76cb5b39b466922d4b036bd415d4b6166c0a9bbd3c03a13069ae"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-09",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-09"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-09.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "cef1135606d55dc41a967a5b399f14879df4ffbc677f4ae7d39e8cc0e8f93356"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-10",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-10"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-10.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "a143026ce95c229efd909903e87d055d8dd5c24d8c97f0a6b09254de930816a2"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-11",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-11"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-11.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "edd356359a4d0cb36965c5c9f848fb5d885f65a5e7e876d9838591740703b467"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-12",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-12"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-12.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "2afbd3b7ab5b400c74c30e7857b8e6d1bedce56e42196206154a281a39887c0d"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-13",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-13"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-13.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "fc1bb16d7abf260b426b48a66cfeade23ea7878b0b3c993dd88a861968d2eb96"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-14",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-14"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-14.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "aea15a50636a4f72a49f01240e9ad414bd293c723225340d266b86baa77871a5"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-15",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-15"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-15.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "20e345c15b66b135e68a6dc7eef8983a7fc775f56ba5322fe0647e7dbd2fb93b"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-16",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-16"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-16.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "9d2635a9751af6629950b9e096ab3c0077e8df71747f98e272cfa55d9e770b1c"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-17",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-17"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-17.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "501d1a5a1310576530ee329f8138280de1e7c5c3c17e4a92d9a0304bf4273655"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-18",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-18"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-18.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "62a699d5d16c2f871d7401d2a8eb75d529460121b5eda8dad0d8943bea668d52"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-19",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-19"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-19.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "6a012276aff6dd405f2ba189594c48fbb624e4465645d330f027edd51bf64716"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-20",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-20"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-20.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "b314fbf8acc25b8d5a4d35803a42a4d51132e1b61a943cc65a9f8d312ef14d1a"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-21",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-21"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-21.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "9e72dab11af53059c502e5ae2934d43e023f48afbdda45dcf35e720033afc9ae"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-22",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-22"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-22.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "0347a77108be7e534fe47cf16fcbc13a4157e0ab6e4bcc173c1b73d3edc55f82"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-23",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-23"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-23.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "faf0d778f5c9f2d04a0a24e1c5a3becdfd0dd761daf9c5afa4c9e57ccd853b13"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-24",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-24"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-24.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "5ee55af5ebc1cc0ee3d197501e56b9ef0ebeac5cdc8ea0b77311662ff7c84521"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-25",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-25"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-25.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "ae4b60197a5eee0814a3173ad5379377b0d4582754e28eda1acb7eba23e58429"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-26",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-26"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-26.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "531d9e2f3782f325694d0e83a6a9e73b3e80ea90dff198bd8e51e6313790761f"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-27",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-27"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-27.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "a82f358575e703c6c44050bf34703496be3224d14fe4e9f25dec2b459ea9bb0f"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-28",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-28"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-28.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "6a5e87921eacdaca2f3a7786456c8569ec026bf6246593f9ffcf779192568882"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-29",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-29"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-29.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "d92fd4cf0ee81e505239f31e60da5d1ea44169fcf549acf578f8d03065401e37"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-30",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-30"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-30.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "1b14a4bcb7638785c67088aa9a58e4ffe629e5684d9510ec38b57d34735b14a1"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-31",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-31"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-31.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "7ca994bff28e3d1a3591de3a378d6eadea9ab35f144f395b48f40c4555eaf751"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-32",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-32"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-32.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "509258aa06b3d454662a4420cefc464c4a3c730528fd7bc503e58b8a124c4c34"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "room-acoustics-33",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-room-acoustics-33"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/room-acoustics-33.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "50cf4bde1c7504b325606fe9b74707e3fccc1504d3e04e5a3efd1cba31890bc3"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "reunion-dinner-pool-2026",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-reunion-dinner-pool-2026"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/reunion-dinner-pool-2026.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 297,
+        "sha256": "dfa28be5993cfb583afa9f2c774ba8d70cb57766fbd02850274fc6de4932ebe2"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}

@@ -1,0 +1,115 @@
+{
+  "people": [
+    {
+      "person_id": "person-gavin",
+      "name": "Gavin Kowalski"
+    },
+    {
+      "person_id": "person-caleb",
+      "name": "Caleb Ortiz"
+    },
+    {
+      "person_id": "person-rachel",
+      "name": "Rachel Kim"
+    },
+    {
+      "person_id": "person-fr",
+      "name": "Front Range Bulk Market"
+    },
+    {
+      "person_id": "person-apex",
+      "name": "Apex Discount Wholesale"
+    },
+    {
+      "person_id": "person-shelter",
+      "name": "Mile High Paws Shelter"
+    },
+    {
+      "person_id": "person-roaster",
+      "name": "Colfax Coffee Roasters"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-gavin",
+      "owner_person_id": "person-gavin"
+    }
+  ],
+  "objects": {
+    "notes": [
+      "note-bg-001",
+      "note-bg-002",
+      "note-bg-003",
+      "note-bg-004",
+      "note-bg-005",
+      "note-bg-006",
+      "note-bg-007",
+      "note-bg-008",
+      "note-bg-009",
+      "note-bg-010",
+      "note-bg-011",
+      "note-bg-012",
+      "note-bg-013",
+      "note-bg-014",
+      "note-bg-015",
+      "note-bg-016",
+      "note-bg-017",
+      "note-bg-018",
+      "note-bg-019",
+      "note-bg-020",
+      "note-bg-021",
+      "note-bg-022",
+      "note-bg-023",
+      "note-bg-024",
+      "note-bg-025",
+      "note-bg-026",
+      "note-bg-027",
+      "note-bg-028",
+      "note-bg-029",
+      "note-bg-030",
+      "note-bg-031",
+      "note-bg-032",
+      "note-bg-033",
+      "note-bg-034",
+      "note-bg-035",
+      "note-bg-036",
+      "note-bg-037",
+      "note-bg-038",
+      "note-bg-039",
+      "note-bg-040",
+      "note-household-shopping-rules",
+      "note-monthly-refill-list"
+    ]
+  }
+}

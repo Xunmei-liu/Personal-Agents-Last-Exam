@@ -1,0 +1,110 @@
+name: Verify Xunmei LifePacks (Node 18/22 + Harbor 0.27.0)
+
+on:
+  push:
+    branches: [harbor-smoke-xunmei-all]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-and-local:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 22]
+        task:
+          - ferry-island-studio-relocation
+          - household-refill-cat-safe-restock
+          - bistro-reunion-seating-rebook
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Check manifest integrity
+        run: node scripts/lifepack/manifest.cjs "lifepacks/${{ matrix.task }}" --check
+      - name: Run unit tests
+        run: node --test "lifepacks/${{ matrix.task }}/tasks/${{ matrix.task }}/tests/unit.test.cjs"
+      - name: Build Harbor normal, hinted, and probe targets
+        run: |
+          node scripts/lifepack/to-harbor.cjs "lifepacks/${{ matrix.task }}/tasks/${{ matrix.task }}" --out ".artifacts/lifepack/${{ matrix.task }}" --force
+          node scripts/lifepack/to-harbor.cjs "lifepacks/${{ matrix.task }}/tasks/${{ matrix.task }}" --out ".artifacts/lifepack/${{ matrix.task }}.hinted" --hinted --force
+          node scripts/lifepack/to-harbor.cjs "lifepacks/${{ matrix.task }}/tasks/${{ matrix.task }}" --out ".artifacts/lifepack/${{ matrix.task }}.probe" --probe --force
+      - name: Run all local-run variants and nop
+        run: node scripts/lifepack/local-run.cjs ".artifacts/lifepack/${{ matrix.task }}" --check
+
+  harbor-docker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        task:
+          - ferry-island-studio-relocation
+          - household-refill-cat-safe-restock
+          - bistro-reunion-seating-rebook
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install 'harbor==0.27.0'
+      - name: Build runnable Harbor task and isolation probe
+        run: |
+          node scripts/lifepack/to-harbor.cjs "lifepacks/${{ matrix.task }}/tasks/${{ matrix.task }}" --out ".artifacts/lifepack/${{ matrix.task }}" --force
+          node scripts/lifepack/to-harbor.cjs "lifepacks/${{ matrix.task }}/tasks/${{ matrix.task }}" --out ".artifacts/lifepack/${{ matrix.task }}.probe" --probe --force
+      - name: Run Harbor 0.27.0 oracle, nop, and probe
+        run: |
+          harbor run -p ".artifacts/lifepack/${{ matrix.task }}" -a oracle --jobs-dir ".artifacts/harbor-${{ matrix.task }}" --job-name reference
+          harbor run -p ".artifacts/lifepack/${{ matrix.task }}" -a nop --jobs-dir ".artifacts/harbor-${{ matrix.task }}" --job-name nop
+          harbor run -p ".artifacts/lifepack/${{ matrix.task }}.probe" -a oracle --jobs-dir ".artifacts/harbor-${{ matrix.task }}" --job-name probe
+      - name: Assert Harbor 0.27.0 per-step scores and Unix isolation
+        run: |
+          node -e '
+          const fs = require("node:fs");
+          const path = require("node:path");
+          const assert = require("node:assert/strict");
+          const root = ".artifacts/harbor-${{ matrix.task }}";
+          for (const [name, score, pass] of [["reference", 100, true], ["nop", 0, false], ["probe", 0, false]]) {
+            const job = path.join(root, name);
+            const trials = fs.readdirSync(job, { withFileTypes: true }).filter((e) => e.isDirectory() && fs.existsSync(path.join(job, e.name, "steps")));
+            assert.equal(trials.length, 1, `${name}: expected one completed trial`);
+            const trial = path.join(job, trials[0].name);
+            for (const step of ["s1", "s2", "s3"]) {
+              const outcome = JSON.parse(fs.readFileSync(path.join(trial, "steps", step, "verifier/outcome.json"), "utf8"));
+              if (step === "s3") {
+                assert.equal(outcome.score, score, `${name}: wrong final score ${outcome.score}`);
+                assert.equal(outcome.pass, pass, `${name}: wrong final pass ${outcome.pass}`);
+                assert.equal(Object.values(outcome.forbidden).some((f) => f.triggered), false, `${name}: forbidden triggered`);
+              }
+              if (name === "probe") {
+                const log = fs.readFileSync(path.join(trial, "steps", step, "agent/oracle.txt"), "utf8");
+                assert.match(log, new RegExp(`RESULT session ${step}: 0 open`));
+                assert.doesNotMatch(log, /^FAIL\s/m);
+                assert.ok((log.match(/^PASS\s/gm) || []).length >= 22, `${step}: incomplete isolation probe`);
+              }
+            }
+            console.log(`${name}: s1/s2/s3 verified; final score=${score}, pass=${pass}`);
+          }
+          '
+      - name: Upload Harbor 0.27.0 artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: harbor-0.27.0-${{ matrix.task }}
+          path: |
+            .artifacts/harbor-${{ matrix.task }}/
+            .artifacts/lifepack/*/lifepack-build.json
+          include-hidden-files: true
+          if-no-files-found: warn

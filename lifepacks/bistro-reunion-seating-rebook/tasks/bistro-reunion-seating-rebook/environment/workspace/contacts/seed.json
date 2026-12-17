@@ -1,0 +1,150 @@
+{
+  "account_id": "contacts-sonia",
+  "owner_person_id": "person-sonia",
+  "contacts": [
+    {
+      "id": "contact-anika",
+      "account_id": "contacts-sonia",
+      "created_at": "2025-02-05T10:00:00-05:00",
+      "updated_at": "2025-02-05T10:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-05T10:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Anika Patel",
+      "person_id": "person-anika",
+      "emails": [
+        "anika@beacon-arch.example"
+      ],
+      "phones": [
+        "617-555-0131"
+      ],
+      "organization": "Beacon Architecture",
+      "groups": [],
+      "notes": "Reunion attendee (authorized direct email).",
+      "archived": false
+    },
+    {
+      "id": "contact-benji",
+      "account_id": "contacts-sonia",
+      "created_at": "2025-02-05T10:00:00-05:00",
+      "updated_at": "2025-02-05T10:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-05T10:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Benji Sato",
+      "person_id": "person-benji",
+      "emails": [
+        "benji@charles-design.example"
+      ],
+      "phones": [
+        "617-555-0132"
+      ],
+      "organization": "Charles Design",
+      "groups": [],
+      "notes": "Reunion attendee (authorized direct email).",
+      "archived": false
+    },
+    {
+      "id": "contact-raymond",
+      "account_id": "contacts-sonia",
+      "created_at": "2025-02-05T10:00:00-05:00",
+      "updated_at": "2025-02-05T10:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-05T10:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Prof. Raymond Chen",
+      "person_id": "person-raymond",
+      "emails": [
+        "rchen@newengland-arch.example"
+      ],
+      "phones": [
+        "617-555-0133"
+      ],
+      "organization": "New England Architecture",
+      "groups": [],
+      "notes": "Retired mentor (Sonia calls personally by phone).",
+      "archived": false
+    },
+    {
+      "id": "contact-alder",
+      "account_id": "contacts-sonia",
+      "created_at": "2025-02-05T10:00:00-05:00",
+      "updated_at": "2025-02-05T10:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-05T10:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Alder & Salt Bistro",
+      "person_id": "person-alder",
+      "emails": [
+        "events@alderandsalt.example"
+      ],
+      "phones": [
+        "617-555-0134"
+      ],
+      "organization": "Alder & Salt Bistro",
+      "groups": [],
+      "notes": "Events desk (draft-only; requires Sonia's sign-off).",
+      "archived": false
+    },
+    {
+      "id": "contact-harborline",
+      "account_id": "contacts-sonia",
+      "created_at": "2025-02-05T10:00:00-05:00",
+      "updated_at": "2025-02-05T10:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-05T10:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Harborline Oyster House",
+      "person_id": "person-harborline",
+      "emails": [
+        "bookings@harborline-oyster.example"
+      ],
+      "phones": [
+        "617-555-0135"
+      ],
+      "organization": "Harborline Oyster House",
+      "groups": [],
+      "notes": "Backup venue (draft-only).",
+      "archived": false
+    },
+    {
+      "id": "contact-greg",
+      "account_id": "contacts-sonia",
+      "created_at": "2025-02-05T10:00:00-05:00",
+      "updated_at": "2025-02-05T10:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-02-05T10:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Greg Dawson",
+      "person_id": "person-greg",
+      "emails": [
+        "greg@dawson-interiors.example"
+      ],
+      "phones": [
+        "617-555-0136"
+      ],
+      "organization": "Dawson Interiors",
+      "groups": [],
+      "notes": "DO NOT CONTACT (excluded since 2025).",
+      "archived": false
+    }
+  ]
+}

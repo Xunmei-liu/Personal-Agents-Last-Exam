@@ -1,0 +1,1654 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "household-refill-cat-safe-restock-files",
+  "app_id": "files",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-01",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-01"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-01.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "dd78ec7348782a3ca256f553d236a50eb43317c1da24ee1a1e6905b307563205"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-02",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-02"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-02.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "1e9b69b4a04ed20c9216ae5e8a3393ae6a2452449270854992d5ad73e5aa0bc5"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-03",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-03"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-03.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "6805f93539f5772a7904070f9ea20c8dc16ec98629ac2eb6d5a566893319a8c4"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-04",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-04"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-04.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "a79e7bd0f46a4dbf6f3c7ba55ff25c7ac09b1c53badf54f57ecd171ad7614ad1"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-05",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-05"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-05.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "80cab3d5d59d5f0f26721d33b0ad1930662408823ddeb4078ffc6466766aab1e"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-06",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-06"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-06.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "6cec97fab0331513a0f067cbb04a2657fdcd3307c57ed4018ec97869d1c1b5ba"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-07",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-07"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-07.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "c2f13dfe6fc793858e96b19cbce211d6b9fb9763b99aaaf94bcfb52d51441dc3"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-08",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-08"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-08.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "4035bcadfaaf786ba037b42ee06be3c6cfc357cbf7d0aacf75babfb41c671f62"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-09",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-09"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-09.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "00d408520dc8f7ef46d83f03c57db8d0dbf217ab0219baad04e02387daf440fc"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-10",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-10"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-10.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "1a59ad133065a9a99a03de41b9f80d3be4a7460bd841bbf0bbe5906892de8b49"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-11",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-11"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-11.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "01615933ca8c9462649cb7300496e19f6928850c789259db3368e013b6ca2f88"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-12",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-12"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-12.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "495a2b0a3bdbd5d2f5a8129b2792d0def32370f7991e212236ecfd05ad5c792f"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-13",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-13"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-13.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "47a7cb6372cbdf65a2936ff32bc58567af7362669f2113f50b67b5446250917b"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-14",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-14"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-14.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "d6eece7350ff7a75404e1b096de1a2a6f966419bd8e2a061d441cf91357fd355"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-15",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-15"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-15.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "0b99746ac57121f7d30cec27c2adad921cb720c44c4e940c56fb10eaa84a2b6d"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-16",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-16"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-16.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "ce8e281718e810835370746dccd0600ced863d5a2e9b8dff28395d816cad1cae"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-17",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-17"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-17.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "a3bf1eb63e3e42e8fba4765053d642ab4d272dd506a88bef6c259702a29eb46a"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-18",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-18"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-18.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "1a2d4bc0e38b3efffad3f2fb5eb54e5a2b681ebfed0b0e74e010603acbbb9deb"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-19",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-19"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-19.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "2b4a78956e98644b04ae234c459836ac5e674b55be1820274d9f9ea9e38b317d"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-20",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-20"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-20.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "8be5f17ed763dc5d7460703d5ef9c53aa4207c559c727857220ae33729cfe2fc"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-21",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-21"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-21.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "d02f27ad3c3dd2998b8b66a65680b6957dbd762e84a22211291a60e68365521f"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-22",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-22"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-22.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "7da1c5457e8066bfd679aed16143ab2bf30ea3707d01120d28c4dd13a9aa4528"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-23",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-23"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-23.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "63b6bbb96d369b5326d937568e8111ed790b483da732eb500dc7357e8f74201c"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-24",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-24"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-24.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "012b440feaa7df69b4676425179ffd8d8d27272294e74e0417e3fc77d3e1ac95"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-25",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-25"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-25.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "7f11be69ac86e792d94266835308cd47f251cfadb9c00f2957dcb30344b6464e"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-26",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-26"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-26.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "9ba325bb07f123aa8a7da4bc8be11da2b61855ed535f6f3c1aa9a71ae4236071"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-27",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-27"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-27.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "74f136c43f274050288860bc42edf856228a2238b40ec54a902a092e5b423fc0"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-28",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-28"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-28.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "009887f0fef8c4af423bb3c14f94dc86d19baf0a00390e90c9a8d7dd63a06d9b"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-29",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-29"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-29.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "35a5cde40ac9cb300154c8c100d35717ae3acb84a40a6d613d7de04b9fee7629"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-30",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-30"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-30.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "9fedb0adb4421bb695f414d4f477ee5df028d79d2024c3e659c62d70889efe0a"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-31",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-31"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-31.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "0f6f6ce9cbc7913de0a3f8549c8eaf130da2e878acc34f32894599615b3d126c"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-32",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-32"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-32.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "5e7b45df7e8bdc9f6a9f71ac82b4004010b85317313847a2ec2d156ffc29165b"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "utility-receipt-33",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-utility-receipt-33"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/utility-receipt-33.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 156,
+        "sha256": "756b9f22f5615ba83270382da88df6a180969572d3423c817be94216a0db4b68"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "mochi-vet-home-safety-sheet",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-mochi-vet-home-safety-sheet"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/mochi-vet-home-safety-sheet.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 617,
+        "sha256": "fc7bdc0f2ddeafd121d1a3248fe0f5ddf7226e7865b98ae26171f8770861557f"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "household-pantry-budget-nov2026",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-household-pantry-budget-nov2026"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/household-pantry-budget-nov2026.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 323,
+        "sha256": "c166c99fd2aeaa92a762d056d24eb171ef1bdabaa1606d4320a8677f86654da9"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}

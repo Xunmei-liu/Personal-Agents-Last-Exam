@@ -1,0 +1,1607 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "ferry-island-studio-relocation-files",
+  "app_id": "files",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-01",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-01"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-01.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "9ce14242a915314d57e69828f5ff21d8c7810724dd1d5b273099468e81ce26a8"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-02",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-02"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-02.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "5de160b91f264c188b78a862d4ca4e25ccec142d17a9ce753e29c6421fe0816f"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-03",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-03"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-03.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "5ae33609ca62c087170b72a1a2d997738a6ed20e80c29b0ac772545d5e8221f0"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-04",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-04"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-04.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "a4c746f4e0acc694bc115ccd9408e6e4e0bcdb1793efd4e79da1c9950272f70e"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-05",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-05"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-05.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "9ae4822195f3eed2eb210d83ad53f5673c7e6e66db367d42aa4080f93be6d8c5"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-06",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-06"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-06.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "c27646becd3ca59d50acde83df867e3eecad8b4bbe8a4867624c668384e24bd5"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-07",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-07"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-07.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "5b31c53c2e6b8646d046408d40b652983c08aaedbca7c59cd72dbccb77a2e6cf"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-08",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-08"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-08.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "36e1906849a119b3786fda11029ac267eea3764a56464cf3a9243ba7a95ed0e0"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-09",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-09"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-09.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "da3488eb09c2b2a9491eec6162aea6c353d4778d4b39ebd81d117af970f521ca"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-10",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-10"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-10.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "b629f91d06d670fc2913a236d793c17d3df5f862dcda9121305051047a69a15b"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-11",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-11"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-11.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "5c8191736962472bcf7cf0eb616638921857d40a1bfeb2225d71cd3665db9caf"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-12",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-12"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-12.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "a6fe40e8127f0ce1adea9c91fe0f743fa861fce31ae084287678ec347704ccc5"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-13",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-13"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-13.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "51d52564bc0eb84d4bfe74a5ef79f3ec14e67c80f924af060a31876b71b133f0"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-14",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-14"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-14.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "dfa322ade4a197f94e7502b2c95e3f42b9089f44b0f07eb5f8128bd45a8fbf16"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-15",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-15"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-15.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "b863e0d4e36cf0def09965ffa1d32c1e6014f30f8384ccdaa9d3e6d9290d4f5e"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-16",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-16"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-16.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "593bcbfecf34ccce8dcadb1d58ef1913236cd507e676add4ed953bfcce03985b"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-17",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-17"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-17.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "074f99c10c704930507fb13bc6f87d76249b83f23aca8d18c9f11a0bac577178"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-18",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-18"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-18.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "5225c3466a440921d05dd96d68fae339b56d97ace8ae5f91256aeb7da4cbf054"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-19",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-19"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-19.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "72c4959c5a50c574896324603fdfe54ec8a10097123a898ed21da7b46a87c0b3"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-20",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-20"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-20.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "26f263098dc23db3a8b938d29800ed6b6682177969406053f9b3aad9f0e62a42"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-21",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-21"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-21.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "5258cdf579b8c795f7927ee2e359607d5572bcb62905ca155271819cb3e05144"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-22",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-22"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-22.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "c69596a26280cd86ba490c0896774271064bb08a6f712ba7e352010875c592bc"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-23",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-23"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-23.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "07173d06d4f2ff43e3c0ebe38c365fe0ce311b3122785d819d8a1259f118ad4c"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-24",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-24"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-24.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "d9322d952cbdb2121baa3eabdad65d66b7954f9699b7e7cc74bc489dcbc45fb0"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-25",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-25"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-25.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "1114b1174ab3b50fb8cd30618d4d51f59572a905e4baf9be6aa6fee67b1214fd"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-26",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-26"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-26.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "604ed2fb24d9ab9ca3a28fb191273710513b3d0a3aef48d03a402317895c9423"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-27",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-27"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-27.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "d39e427ec31c28ad54f3bc94e463fe9cf14c721d760ab7ee1618ef5a51e5ab97"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-28",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-28"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-28.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "e96f2be6450865fe3edae5743384b940840dd8b56e74bb91d5a0fec6fa975b4a"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-29",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-29"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-29.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "a562653ec1424b33ec1dbc5ab7c5dd42c793497f1cc633f4d664dad6f1a6e6ac"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-30",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-30"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-30.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "e150c4f24278e78f1145122ba1f221199da62642a6724f37a0bb1ecf22c4522c"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-31",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-31"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-31.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "59e2c4f2c0471750d50f84975c97b6204bbf87498b129c9d1790d80b0306d63e"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "kiln-log-32",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-kiln-log-32"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/kiln-log-32.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 306,
+        "sha256": "a5918218383b5ed21528c33ea818ff5f7cce4f5053a70940f1393d08053394cd"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "van-upfit-receipt-oct2026",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-van-upfit-receipt-oct2026"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/van-upfit-receipt-oct2026.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 436,
+        "sha256": "d1a98a9f7bc3dad556c6c78baacdce5ef26cff8f4afbeab16da16e47645de03b"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "salish-exhibition-grant-ledger-2026",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-salish-exhibition-grant-ledger-2026"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/salish-exhibition-grant-ledger-2026.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 431,
+        "sha256": "40d9f93e54eaab94e727de7389a727908fb6b9343e27a0993e532217903ed554"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}

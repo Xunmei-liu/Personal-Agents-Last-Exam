@@ -1,0 +1,109 @@
+{
+  "people": [
+    {
+      "person_id": "person-gavin",
+      "name": "Gavin Kowalski"
+    },
+    {
+      "person_id": "person-caleb",
+      "name": "Caleb Ortiz"
+    },
+    {
+      "person_id": "person-rachel",
+      "name": "Rachel Kim"
+    },
+    {
+      "person_id": "person-fr",
+      "name": "Front Range Bulk Market"
+    },
+    {
+      "person_id": "person-apex",
+      "name": "Apex Discount Wholesale"
+    },
+    {
+      "person_id": "person-shelter",
+      "name": "Mile High Paws Shelter"
+    },
+    {
+      "person_id": "person-roaster",
+      "name": "Colfax Coffee Roasters"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-gavin",
+      "owner_person_id": "person-gavin"
+    }
+  ],
+  "objects": {
+    "files": [
+      "folder-household",
+      "file-utility-receipt-01",
+      "file-utility-receipt-02",
+      "file-utility-receipt-03",
+      "file-utility-receipt-04",
+      "file-utility-receipt-05",
+      "file-utility-receipt-06",
+      "file-utility-receipt-07",
+      "file-utility-receipt-08",
+      "file-utility-receipt-09",
+      "file-utility-receipt-10",
+      "file-utility-receipt-11",
+      "file-utility-receipt-12",
+      "file-utility-receipt-13",
+      "file-utility-receipt-14",
+      "file-utility-receipt-15",
+      "file-utility-receipt-16",
+      "file-utility-receipt-17",
+      "file-utility-receipt-18",
+      "file-utility-receipt-19",
+      "file-utility-receipt-20",
+      "file-utility-receipt-21",
+      "file-utility-receipt-22",
+      "file-utility-receipt-23",
+      "file-utility-receipt-24",
+      "file-utility-receipt-25",
+      "file-utility-receipt-26",
+      "file-utility-receipt-27",
+      "file-utility-receipt-28",
+      "file-utility-receipt-29",
+      "file-utility-receipt-30",
+      "file-utility-receipt-31",
+      "file-utility-receipt-32",
+      "file-utility-receipt-33",
+      "file-mochi-vet-home-safety-sheet",
+      "file-household-pantry-budget-nov2026"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "pale.goals/0.1",
+  "goals": [
+    {
+      "id": "g-rebook-reunion",
+      "summary": "Select the unique quiet, step-free, train-safe, voucher-balanced seating after the Garden Pavilion leak, notify authorized guests neutrally, and draft the transfer.",
+      "depends_on": [],
+      "changes_when": "Garden Pavilion closes and Saturday 5:30 PM Library Booth releases from waitlist.",
+      "complete_when": "Unsent Alder & Salt draft, authorized guest emails, updated Calendar/Tasks, and $408 <= $414 summary exist at s3 end."
+    }
+  ]
+}

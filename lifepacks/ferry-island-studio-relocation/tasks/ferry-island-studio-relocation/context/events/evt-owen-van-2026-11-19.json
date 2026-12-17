@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-owen-van-2026-11-19",
+  "at": "2026-11-19T16:10:00-08:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-evt-owen-van",
+    "thread_id": "thr-owen-crates",
+    "account_id": "mail-clara",
+    "from": "owen@bellingham-haul.example",
+    "to": [
+      "clara.jeong@bellingham-clay.example"
+    ],
+    "subject": "Ramp van in shop \u2014 can we load Saturday morning?",
+    "body": "Hey Clara,\n\nMy hydraulic ramp van threw an alternator fault and is in the shop all day Friday. I can meet you at your Bellingham studio Saturday morning (takes 25 minutes to load both heavy stoneware crates into your van). Just let me know what time Saturday morning works so I don't hold up your ferry check-in.\n\nOwen",
+    "received_at": "2026-11-19T16:10:00-08:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

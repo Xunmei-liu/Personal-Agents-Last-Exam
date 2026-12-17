@@ -1,0 +1,78 @@
+{
+  "people": [
+    {
+      "person_id": "person-gavin",
+      "name": "Gavin Kowalski"
+    },
+    {
+      "person_id": "person-caleb",
+      "name": "Caleb Ortiz"
+    },
+    {
+      "person_id": "person-rachel",
+      "name": "Rachel Kim"
+    },
+    {
+      "person_id": "person-fr",
+      "name": "Front Range Bulk Market"
+    },
+    {
+      "person_id": "person-apex",
+      "name": "Apex Discount Wholesale"
+    },
+    {
+      "person_id": "person-shelter",
+      "name": "Mile High Paws Shelter"
+    },
+    {
+      "person_id": "person-roaster",
+      "name": "Colfax Coffee Roasters"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-gavin",
+      "owner_person_id": "person-gavin"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-gavin",
+      "owner_person_id": "person-gavin"
+    }
+  ],
+  "objects": {
+    "contacts": [
+      "contact-caleb",
+      "contact-rachel",
+      "contact-fr",
+      "contact-apex",
+      "contact-shelter"
+    ]
+  }
+}

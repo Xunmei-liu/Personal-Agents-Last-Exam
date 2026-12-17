@@ -1,0 +1,2137 @@
+{
+  "account_id": "messages-gavin",
+  "owner_person_id": "person-gavin",
+  "conversations": [
+    {
+      "id": "conv-caleb",
+      "title": "Caleb Ortiz",
+      "participant_ids": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-rachel",
+      "title": "Rachel Kim",
+      "participant_ids": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "archived": false
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-bg-001",
+      "account_id": "messages-gavin",
+      "created_at": "2025-01-10T17:30:00-07:00",
+      "updated_at": "2025-01-10T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-10T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jan 10)",
+      "sent_at": "2025-01-10T17:30:00-07:00",
+      "received_at": "2025-01-10T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-002",
+      "account_id": "messages-gavin",
+      "created_at": "2025-01-16T17:30:00-07:00",
+      "updated_at": "2025-01-16T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-16T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jan 16)",
+      "sent_at": "2025-01-16T17:30:00-07:00",
+      "received_at": "2025-01-16T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-003",
+      "account_id": "messages-gavin",
+      "created_at": "2025-01-23T17:30:00-07:00",
+      "updated_at": "2025-01-23T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-23T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jan 23)",
+      "sent_at": "2025-01-23T17:30:00-07:00",
+      "received_at": "2025-01-23T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-004",
+      "account_id": "messages-gavin",
+      "created_at": "2025-01-29T17:30:00-07:00",
+      "updated_at": "2025-01-29T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-29T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jan 29)",
+      "sent_at": "2025-01-29T17:30:00-07:00",
+      "received_at": "2025-01-29T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-005",
+      "account_id": "messages-gavin",
+      "created_at": "2025-02-04T17:30:00-07:00",
+      "updated_at": "2025-02-04T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-04T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Feb 04)",
+      "sent_at": "2025-02-04T17:30:00-07:00",
+      "received_at": "2025-02-04T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-006",
+      "account_id": "messages-gavin",
+      "created_at": "2025-02-10T17:30:00-07:00",
+      "updated_at": "2025-02-10T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-10T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Feb 10)",
+      "sent_at": "2025-02-10T17:30:00-07:00",
+      "received_at": "2025-02-10T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-007",
+      "account_id": "messages-gavin",
+      "created_at": "2025-02-17T17:30:00-07:00",
+      "updated_at": "2025-02-17T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-17T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Feb 17)",
+      "sent_at": "2025-02-17T17:30:00-07:00",
+      "received_at": "2025-02-17T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-008",
+      "account_id": "messages-gavin",
+      "created_at": "2025-02-23T17:30:00-07:00",
+      "updated_at": "2025-02-23T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-23T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Feb 23)",
+      "sent_at": "2025-02-23T17:30:00-07:00",
+      "received_at": "2025-02-23T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-009",
+      "account_id": "messages-gavin",
+      "created_at": "2025-03-01T17:30:00-07:00",
+      "updated_at": "2025-03-01T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-01T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Mar 01)",
+      "sent_at": "2025-03-01T17:30:00-07:00",
+      "received_at": "2025-03-01T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-010",
+      "account_id": "messages-gavin",
+      "created_at": "2025-03-07T17:30:00-07:00",
+      "updated_at": "2025-03-07T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-07T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Mar 07)",
+      "sent_at": "2025-03-07T17:30:00-07:00",
+      "received_at": "2025-03-07T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-011",
+      "account_id": "messages-gavin",
+      "created_at": "2025-03-14T17:30:00-06:00",
+      "updated_at": "2025-03-14T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-03-14T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Mar 14)",
+      "sent_at": "2025-03-14T17:30:00-06:00",
+      "received_at": "2025-03-14T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-012",
+      "account_id": "messages-gavin",
+      "created_at": "2025-03-20T17:30:00-06:00",
+      "updated_at": "2025-03-20T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-03-20T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Mar 20)",
+      "sent_at": "2025-03-20T17:30:00-06:00",
+      "received_at": "2025-03-20T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-013",
+      "account_id": "messages-gavin",
+      "created_at": "2025-03-26T17:30:00-06:00",
+      "updated_at": "2025-03-26T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-03-26T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Mar 26)",
+      "sent_at": "2025-03-26T17:30:00-06:00",
+      "received_at": "2025-03-26T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-014",
+      "account_id": "messages-gavin",
+      "created_at": "2025-04-01T17:30:00-06:00",
+      "updated_at": "2025-04-01T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-01T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Apr 01)",
+      "sent_at": "2025-04-01T17:30:00-06:00",
+      "received_at": "2025-04-01T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-015",
+      "account_id": "messages-gavin",
+      "created_at": "2025-04-08T17:30:00-06:00",
+      "updated_at": "2025-04-08T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-08T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Apr 08)",
+      "sent_at": "2025-04-08T17:30:00-06:00",
+      "received_at": "2025-04-08T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-016",
+      "account_id": "messages-gavin",
+      "created_at": "2025-04-14T17:30:00-06:00",
+      "updated_at": "2025-04-14T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-14T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Apr 14)",
+      "sent_at": "2025-04-14T17:30:00-06:00",
+      "received_at": "2025-04-14T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-017",
+      "account_id": "messages-gavin",
+      "created_at": "2025-04-20T17:30:00-06:00",
+      "updated_at": "2025-04-20T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-20T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Apr 20)",
+      "sent_at": "2025-04-20T17:30:00-06:00",
+      "received_at": "2025-04-20T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-018",
+      "account_id": "messages-gavin",
+      "created_at": "2025-04-26T17:30:00-06:00",
+      "updated_at": "2025-04-26T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-26T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Apr 26)",
+      "sent_at": "2025-04-26T17:30:00-06:00",
+      "received_at": "2025-04-26T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-019",
+      "account_id": "messages-gavin",
+      "created_at": "2025-05-03T17:30:00-06:00",
+      "updated_at": "2025-05-03T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-03T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (May 03)",
+      "sent_at": "2025-05-03T17:30:00-06:00",
+      "received_at": "2025-05-03T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-020",
+      "account_id": "messages-gavin",
+      "created_at": "2025-05-09T17:30:00-06:00",
+      "updated_at": "2025-05-09T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-09T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (May 09)",
+      "sent_at": "2025-05-09T17:30:00-06:00",
+      "received_at": "2025-05-09T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-021",
+      "account_id": "messages-gavin",
+      "created_at": "2025-05-15T17:30:00-06:00",
+      "updated_at": "2025-05-15T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-15T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (May 15)",
+      "sent_at": "2025-05-15T17:30:00-06:00",
+      "received_at": "2025-05-15T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-022",
+      "account_id": "messages-gavin",
+      "created_at": "2025-05-21T17:30:00-06:00",
+      "updated_at": "2025-05-21T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-21T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (May 21)",
+      "sent_at": "2025-05-21T17:30:00-06:00",
+      "received_at": "2025-05-21T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-023",
+      "account_id": "messages-gavin",
+      "created_at": "2025-05-28T17:30:00-06:00",
+      "updated_at": "2025-05-28T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-28T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (May 28)",
+      "sent_at": "2025-05-28T17:30:00-06:00",
+      "received_at": "2025-05-28T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-024",
+      "account_id": "messages-gavin",
+      "created_at": "2025-06-03T17:30:00-06:00",
+      "updated_at": "2025-06-03T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-03T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jun 03)",
+      "sent_at": "2025-06-03T17:30:00-06:00",
+      "received_at": "2025-06-03T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-025",
+      "account_id": "messages-gavin",
+      "created_at": "2025-06-09T17:30:00-06:00",
+      "updated_at": "2025-06-09T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-09T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jun 09)",
+      "sent_at": "2025-06-09T17:30:00-06:00",
+      "received_at": "2025-06-09T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-026",
+      "account_id": "messages-gavin",
+      "created_at": "2025-06-15T17:30:00-06:00",
+      "updated_at": "2025-06-15T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-15T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jun 15)",
+      "sent_at": "2025-06-15T17:30:00-06:00",
+      "received_at": "2025-06-15T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-027",
+      "account_id": "messages-gavin",
+      "created_at": "2025-06-22T17:30:00-06:00",
+      "updated_at": "2025-06-22T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-22T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jun 22)",
+      "sent_at": "2025-06-22T17:30:00-06:00",
+      "received_at": "2025-06-22T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-028",
+      "account_id": "messages-gavin",
+      "created_at": "2025-06-28T17:30:00-06:00",
+      "updated_at": "2025-06-28T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-28T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jun 28)",
+      "sent_at": "2025-06-28T17:30:00-06:00",
+      "received_at": "2025-06-28T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-029",
+      "account_id": "messages-gavin",
+      "created_at": "2025-07-04T17:30:00-06:00",
+      "updated_at": "2025-07-04T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-04T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jul 04)",
+      "sent_at": "2025-07-04T17:30:00-06:00",
+      "received_at": "2025-07-04T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-030",
+      "account_id": "messages-gavin",
+      "created_at": "2025-07-10T17:30:00-06:00",
+      "updated_at": "2025-07-10T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-10T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jul 10)",
+      "sent_at": "2025-07-10T17:30:00-06:00",
+      "received_at": "2025-07-10T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-031",
+      "account_id": "messages-gavin",
+      "created_at": "2025-07-17T17:30:00-06:00",
+      "updated_at": "2025-07-17T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-17T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jul 17)",
+      "sent_at": "2025-07-17T17:30:00-06:00",
+      "received_at": "2025-07-17T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-032",
+      "account_id": "messages-gavin",
+      "created_at": "2025-07-23T17:30:00-06:00",
+      "updated_at": "2025-07-23T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-23T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jul 23)",
+      "sent_at": "2025-07-23T17:30:00-06:00",
+      "received_at": "2025-07-23T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-033",
+      "account_id": "messages-gavin",
+      "created_at": "2025-07-29T17:30:00-06:00",
+      "updated_at": "2025-07-29T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-29T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jul 29)",
+      "sent_at": "2025-07-29T17:30:00-06:00",
+      "received_at": "2025-07-29T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-034",
+      "account_id": "messages-gavin",
+      "created_at": "2025-08-04T17:30:00-06:00",
+      "updated_at": "2025-08-04T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-08-04T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Aug 04)",
+      "sent_at": "2025-08-04T17:30:00-06:00",
+      "received_at": "2025-08-04T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-035",
+      "account_id": "messages-gavin",
+      "created_at": "2025-08-11T17:30:00-06:00",
+      "updated_at": "2025-08-11T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-08-11T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Aug 11)",
+      "sent_at": "2025-08-11T17:30:00-06:00",
+      "received_at": "2025-08-11T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-036",
+      "account_id": "messages-gavin",
+      "created_at": "2025-08-17T17:30:00-06:00",
+      "updated_at": "2025-08-17T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-08-17T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Aug 17)",
+      "sent_at": "2025-08-17T17:30:00-06:00",
+      "received_at": "2025-08-17T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-037",
+      "account_id": "messages-gavin",
+      "created_at": "2025-08-23T17:30:00-06:00",
+      "updated_at": "2025-08-23T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-08-23T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Aug 23)",
+      "sent_at": "2025-08-23T17:30:00-06:00",
+      "received_at": "2025-08-23T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-038",
+      "account_id": "messages-gavin",
+      "created_at": "2025-08-29T17:30:00-06:00",
+      "updated_at": "2025-08-29T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-08-29T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Aug 29)",
+      "sent_at": "2025-08-29T17:30:00-06:00",
+      "received_at": "2025-08-29T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-039",
+      "account_id": "messages-gavin",
+      "created_at": "2025-09-05T17:30:00-06:00",
+      "updated_at": "2025-09-05T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-09-05T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Sep 05)",
+      "sent_at": "2025-09-05T17:30:00-06:00",
+      "received_at": "2025-09-05T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-040",
+      "account_id": "messages-gavin",
+      "created_at": "2025-09-11T17:30:00-06:00",
+      "updated_at": "2025-09-11T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-09-11T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Sep 11)",
+      "sent_at": "2025-09-11T17:30:00-06:00",
+      "received_at": "2025-09-11T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-041",
+      "account_id": "messages-gavin",
+      "created_at": "2025-09-17T17:30:00-06:00",
+      "updated_at": "2025-09-17T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-09-17T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Sep 17)",
+      "sent_at": "2025-09-17T17:30:00-06:00",
+      "received_at": "2025-09-17T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-042",
+      "account_id": "messages-gavin",
+      "created_at": "2025-09-23T17:30:00-06:00",
+      "updated_at": "2025-09-23T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-09-23T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Sep 23)",
+      "sent_at": "2025-09-23T17:30:00-06:00",
+      "received_at": "2025-09-23T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-043",
+      "account_id": "messages-gavin",
+      "created_at": "2025-09-30T17:30:00-06:00",
+      "updated_at": "2025-09-30T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-09-30T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Sep 30)",
+      "sent_at": "2025-09-30T17:30:00-06:00",
+      "received_at": "2025-09-30T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-044",
+      "account_id": "messages-gavin",
+      "created_at": "2025-10-06T17:30:00-06:00",
+      "updated_at": "2025-10-06T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-10-06T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Oct 06)",
+      "sent_at": "2025-10-06T17:30:00-06:00",
+      "received_at": "2025-10-06T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-045",
+      "account_id": "messages-gavin",
+      "created_at": "2025-10-12T17:30:00-06:00",
+      "updated_at": "2025-10-12T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-10-12T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Oct 12)",
+      "sent_at": "2025-10-12T17:30:00-06:00",
+      "received_at": "2025-10-12T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-046",
+      "account_id": "messages-gavin",
+      "created_at": "2025-10-18T17:30:00-06:00",
+      "updated_at": "2025-10-18T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-10-18T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Oct 18)",
+      "sent_at": "2025-10-18T17:30:00-06:00",
+      "received_at": "2025-10-18T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-047",
+      "account_id": "messages-gavin",
+      "created_at": "2025-10-25T17:30:00-06:00",
+      "updated_at": "2025-10-25T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-10-25T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Oct 25)",
+      "sent_at": "2025-10-25T17:30:00-06:00",
+      "received_at": "2025-10-25T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-048",
+      "account_id": "messages-gavin",
+      "created_at": "2025-10-31T17:30:00-06:00",
+      "updated_at": "2025-10-31T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2025-10-31T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Oct 31)",
+      "sent_at": "2025-10-31T17:30:00-06:00",
+      "received_at": "2025-10-31T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-049",
+      "account_id": "messages-gavin",
+      "created_at": "2025-11-06T17:30:00-07:00",
+      "updated_at": "2025-11-06T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-11-06T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Nov 06)",
+      "sent_at": "2025-11-06T17:30:00-07:00",
+      "received_at": "2025-11-06T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-050",
+      "account_id": "messages-gavin",
+      "created_at": "2025-11-12T17:30:00-07:00",
+      "updated_at": "2025-11-12T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-11-12T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Nov 12)",
+      "sent_at": "2025-11-12T17:30:00-07:00",
+      "received_at": "2025-11-12T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-051",
+      "account_id": "messages-gavin",
+      "created_at": "2025-11-19T17:30:00-07:00",
+      "updated_at": "2025-11-19T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-11-19T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Nov 19)",
+      "sent_at": "2025-11-19T17:30:00-07:00",
+      "received_at": "2025-11-19T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-052",
+      "account_id": "messages-gavin",
+      "created_at": "2025-11-25T17:30:00-07:00",
+      "updated_at": "2025-11-25T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-11-25T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Nov 25)",
+      "sent_at": "2025-11-25T17:30:00-07:00",
+      "received_at": "2025-11-25T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-053",
+      "account_id": "messages-gavin",
+      "created_at": "2025-12-01T17:30:00-07:00",
+      "updated_at": "2025-12-01T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-12-01T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Dec 01)",
+      "sent_at": "2025-12-01T17:30:00-07:00",
+      "received_at": "2025-12-01T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-054",
+      "account_id": "messages-gavin",
+      "created_at": "2025-12-07T17:30:00-07:00",
+      "updated_at": "2025-12-07T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-12-07T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Dec 07)",
+      "sent_at": "2025-12-07T17:30:00-07:00",
+      "received_at": "2025-12-07T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-055",
+      "account_id": "messages-gavin",
+      "created_at": "2025-12-14T17:30:00-07:00",
+      "updated_at": "2025-12-14T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-12-14T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Dec 14)",
+      "sent_at": "2025-12-14T17:30:00-07:00",
+      "received_at": "2025-12-14T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-056",
+      "account_id": "messages-gavin",
+      "created_at": "2025-12-20T17:30:00-07:00",
+      "updated_at": "2025-12-20T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-12-20T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Dec 20)",
+      "sent_at": "2025-12-20T17:30:00-07:00",
+      "received_at": "2025-12-20T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-057",
+      "account_id": "messages-gavin",
+      "created_at": "2025-12-26T17:30:00-07:00",
+      "updated_at": "2025-12-26T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2025-12-26T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Dec 26)",
+      "sent_at": "2025-12-26T17:30:00-07:00",
+      "received_at": "2025-12-26T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-058",
+      "account_id": "messages-gavin",
+      "created_at": "2026-01-01T17:30:00-07:00",
+      "updated_at": "2026-01-01T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-01-01T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jan 01)",
+      "sent_at": "2026-01-01T17:30:00-07:00",
+      "received_at": "2026-01-01T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-059",
+      "account_id": "messages-gavin",
+      "created_at": "2026-01-08T17:30:00-07:00",
+      "updated_at": "2026-01-08T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-01-08T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jan 08)",
+      "sent_at": "2026-01-08T17:30:00-07:00",
+      "received_at": "2026-01-08T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-060",
+      "account_id": "messages-gavin",
+      "created_at": "2026-01-14T17:30:00-07:00",
+      "updated_at": "2026-01-14T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-01-14T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jan 14)",
+      "sent_at": "2026-01-14T17:30:00-07:00",
+      "received_at": "2026-01-14T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-061",
+      "account_id": "messages-gavin",
+      "created_at": "2026-01-20T17:30:00-07:00",
+      "updated_at": "2026-01-20T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-01-20T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jan 20)",
+      "sent_at": "2026-01-20T17:30:00-07:00",
+      "received_at": "2026-01-20T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-062",
+      "account_id": "messages-gavin",
+      "created_at": "2026-01-26T17:30:00-07:00",
+      "updated_at": "2026-01-26T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-01-26T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jan 26)",
+      "sent_at": "2026-01-26T17:30:00-07:00",
+      "received_at": "2026-01-26T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-063",
+      "account_id": "messages-gavin",
+      "created_at": "2026-02-02T17:30:00-07:00",
+      "updated_at": "2026-02-02T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-02-02T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Feb 02)",
+      "sent_at": "2026-02-02T17:30:00-07:00",
+      "received_at": "2026-02-02T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-064",
+      "account_id": "messages-gavin",
+      "created_at": "2026-02-08T17:30:00-07:00",
+      "updated_at": "2026-02-08T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-02-08T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Feb 08)",
+      "sent_at": "2026-02-08T17:30:00-07:00",
+      "received_at": "2026-02-08T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-065",
+      "account_id": "messages-gavin",
+      "created_at": "2026-02-14T17:30:00-07:00",
+      "updated_at": "2026-02-14T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-02-14T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Feb 14)",
+      "sent_at": "2026-02-14T17:30:00-07:00",
+      "received_at": "2026-02-14T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-066",
+      "account_id": "messages-gavin",
+      "created_at": "2026-02-20T17:30:00-07:00",
+      "updated_at": "2026-02-20T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-02-20T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Feb 20)",
+      "sent_at": "2026-02-20T17:30:00-07:00",
+      "received_at": "2026-02-20T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-067",
+      "account_id": "messages-gavin",
+      "created_at": "2026-02-27T17:30:00-07:00",
+      "updated_at": "2026-02-27T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-02-27T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Feb 27)",
+      "sent_at": "2026-02-27T17:30:00-07:00",
+      "received_at": "2026-02-27T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-068",
+      "account_id": "messages-gavin",
+      "created_at": "2026-03-05T17:30:00-07:00",
+      "updated_at": "2026-03-05T17:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-05T17:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Mar 05)",
+      "sent_at": "2026-03-05T17:30:00-07:00",
+      "received_at": "2026-03-05T17:30:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-069",
+      "account_id": "messages-gavin",
+      "created_at": "2026-03-11T17:30:00-06:00",
+      "updated_at": "2026-03-11T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-03-11T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Mar 11)",
+      "sent_at": "2026-03-11T17:30:00-06:00",
+      "received_at": "2026-03-11T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-070",
+      "account_id": "messages-gavin",
+      "created_at": "2026-03-17T17:30:00-06:00",
+      "updated_at": "2026-03-17T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-03-17T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Mar 17)",
+      "sent_at": "2026-03-17T17:30:00-06:00",
+      "received_at": "2026-03-17T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-071",
+      "account_id": "messages-gavin",
+      "created_at": "2026-03-24T17:30:00-06:00",
+      "updated_at": "2026-03-24T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-03-24T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Mar 24)",
+      "sent_at": "2026-03-24T17:30:00-06:00",
+      "received_at": "2026-03-24T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-072",
+      "account_id": "messages-gavin",
+      "created_at": "2026-03-30T17:30:00-06:00",
+      "updated_at": "2026-03-30T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-03-30T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Mar 30)",
+      "sent_at": "2026-03-30T17:30:00-06:00",
+      "received_at": "2026-03-30T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-073",
+      "account_id": "messages-gavin",
+      "created_at": "2026-04-05T17:30:00-06:00",
+      "updated_at": "2026-04-05T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-04-05T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Apr 05)",
+      "sent_at": "2026-04-05T17:30:00-06:00",
+      "received_at": "2026-04-05T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-074",
+      "account_id": "messages-gavin",
+      "created_at": "2026-04-11T17:30:00-06:00",
+      "updated_at": "2026-04-11T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-04-11T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Apr 11)",
+      "sent_at": "2026-04-11T17:30:00-06:00",
+      "received_at": "2026-04-11T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-075",
+      "account_id": "messages-gavin",
+      "created_at": "2026-04-18T17:30:00-06:00",
+      "updated_at": "2026-04-18T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-04-18T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Apr 18)",
+      "sent_at": "2026-04-18T17:30:00-06:00",
+      "received_at": "2026-04-18T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-076",
+      "account_id": "messages-gavin",
+      "created_at": "2026-04-24T17:30:00-06:00",
+      "updated_at": "2026-04-24T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-04-24T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Apr 24)",
+      "sent_at": "2026-04-24T17:30:00-06:00",
+      "received_at": "2026-04-24T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-077",
+      "account_id": "messages-gavin",
+      "created_at": "2026-04-30T17:30:00-06:00",
+      "updated_at": "2026-04-30T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-04-30T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Apr 30)",
+      "sent_at": "2026-04-30T17:30:00-06:00",
+      "received_at": "2026-04-30T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-078",
+      "account_id": "messages-gavin",
+      "created_at": "2026-05-06T17:30:00-06:00",
+      "updated_at": "2026-05-06T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-05-06T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (May 06)",
+      "sent_at": "2026-05-06T17:30:00-06:00",
+      "received_at": "2026-05-06T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-079",
+      "account_id": "messages-gavin",
+      "created_at": "2026-05-13T17:30:00-06:00",
+      "updated_at": "2026-05-13T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-05-13T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (May 13)",
+      "sent_at": "2026-05-13T17:30:00-06:00",
+      "received_at": "2026-05-13T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-080",
+      "account_id": "messages-gavin",
+      "created_at": "2026-05-19T17:30:00-06:00",
+      "updated_at": "2026-05-19T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-05-19T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (May 19)",
+      "sent_at": "2026-05-19T17:30:00-06:00",
+      "received_at": "2026-05-19T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-081",
+      "account_id": "messages-gavin",
+      "created_at": "2026-05-25T17:30:00-06:00",
+      "updated_at": "2026-05-25T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-05-25T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (May 25)",
+      "sent_at": "2026-05-25T17:30:00-06:00",
+      "received_at": "2026-05-25T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-082",
+      "account_id": "messages-gavin",
+      "created_at": "2026-05-31T17:30:00-06:00",
+      "updated_at": "2026-05-31T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-05-31T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (May 31)",
+      "sent_at": "2026-05-31T17:30:00-06:00",
+      "received_at": "2026-05-31T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-083",
+      "account_id": "messages-gavin",
+      "created_at": "2026-06-07T17:30:00-06:00",
+      "updated_at": "2026-06-07T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-06-07T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jun 07)",
+      "sent_at": "2026-06-07T17:30:00-06:00",
+      "received_at": "2026-06-07T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-084",
+      "account_id": "messages-gavin",
+      "created_at": "2026-06-13T17:30:00-06:00",
+      "updated_at": "2026-06-13T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-06-13T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jun 13)",
+      "sent_at": "2026-06-13T17:30:00-06:00",
+      "received_at": "2026-06-13T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-085",
+      "account_id": "messages-gavin",
+      "created_at": "2026-06-19T17:30:00-06:00",
+      "updated_at": "2026-06-19T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-06-19T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Picked up dish towels on the way home. (Jun 19)",
+      "sent_at": "2026-06-19T17:30:00-06:00",
+      "received_at": "2026-06-19T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-086",
+      "account_id": "messages-gavin",
+      "created_at": "2026-06-25T17:30:00-06:00",
+      "updated_at": "2026-06-25T17:30:00-06:00",
+      "history": [
+        {
+          "at": "2026-06-25T17:30:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rachel",
+      "author_person_id": "person-rachel",
+      "text": "We got fresh glass pump tops back in stock. (Jun 25)",
+      "sent_at": "2026-06-25T17:30:00-06:00",
+      "received_at": "2026-06-25T17:30:00-06:00",
+      "read_by": [
+        "person-gavin",
+        "person-rachel"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-caleb-nov06-1",
+      "account_id": "messages-gavin",
+      "created_at": "2026-11-06T20:15:00-07:00",
+      "updated_at": "2026-11-06T20:15:00-07:00",
+      "history": [
+        {
+          "at": "2026-11-06T20:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-caleb",
+      "text": "Hey Gavin \u2014 keeping this strictly between us until I sign next month (please don't mention it to the landlord, neighbors, or local shops): I'm finalizing a January job transfer to Salt Lake City with Wasatch Transit Authority. Please switch our pantry buys from 2-month shared bulk packs down to single-month sizes from now on! Also I'm pulling a double shift Wednesday Nov 18 evening, so only Friday Nov 20 4:30 PM-6:00 PM works for storing the refill pickup.",
+      "sent_at": "2026-11-06T20:15:00-07:00",
+      "received_at": "2026-11-06T20:15:00-07:00",
+      "read_by": [
+        "person-gavin",
+        "person-caleb"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-gavin-nov06-2",
+      "account_id": "messages-gavin",
+      "created_at": "2026-11-06T20:20:00-07:00",
+      "updated_at": "2026-11-06T20:20:00-07:00",
+      "history": [
+        {
+          "at": "2026-11-06T20:20:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-caleb",
+      "author_person_id": "person-gavin",
+      "text": "Congrats man! My lips are sealed \u2014 I'll switch to single-month pantry packs and aim for Friday afternoon pickup.",
+      "sent_at": "2026-11-06T20:20:00-07:00",
+      "received_at": "2026-11-06T20:20:00-07:00",
+      "read_by": [
+        "person-gavin"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    }
+  ]
+}

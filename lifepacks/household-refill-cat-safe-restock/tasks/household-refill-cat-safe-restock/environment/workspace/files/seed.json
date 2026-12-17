@@ -1,0 +1,863 @@
+{
+  "account_id": "files-gavin",
+  "owner_person_id": "person-gavin",
+  "files": [
+    {
+      "id": "folder-household",
+      "account_id": "files-gavin",
+      "created_at": "2025-01-05T09:00:00-07:00",
+      "updated_at": "2025-01-05T09:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-05T09:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Household",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "file-utility-receipt-01",
+      "account_id": "files-gavin",
+      "created_at": "2025-01-09T15:00:00-07:00",
+      "updated_at": "2025-01-09T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-09T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-01-09.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-01",
+          "at": "2025-01-09T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-02",
+      "account_id": "files-gavin",
+      "created_at": "2025-01-15T15:00:00-07:00",
+      "updated_at": "2025-01-15T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-15T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-01-15.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-02",
+          "at": "2025-01-15T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-03",
+      "account_id": "files-gavin",
+      "created_at": "2025-01-21T15:00:00-07:00",
+      "updated_at": "2025-01-21T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-21T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-01-21.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-03",
+          "at": "2025-01-21T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-04",
+      "account_id": "files-gavin",
+      "created_at": "2025-01-28T15:00:00-07:00",
+      "updated_at": "2025-01-28T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-28T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-01-28.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-04",
+          "at": "2025-01-28T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-05",
+      "account_id": "files-gavin",
+      "created_at": "2025-02-03T15:00:00-07:00",
+      "updated_at": "2025-02-03T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-03T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-02-03.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-05",
+          "at": "2025-02-03T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-06",
+      "account_id": "files-gavin",
+      "created_at": "2025-02-09T15:00:00-07:00",
+      "updated_at": "2025-02-09T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-09T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-02-09.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-06",
+          "at": "2025-02-09T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-07",
+      "account_id": "files-gavin",
+      "created_at": "2025-02-15T15:00:00-07:00",
+      "updated_at": "2025-02-15T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-15T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-02-15.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-07",
+          "at": "2025-02-15T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-08",
+      "account_id": "files-gavin",
+      "created_at": "2025-02-22T15:00:00-07:00",
+      "updated_at": "2025-02-22T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-22T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-02-22.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-08",
+          "at": "2025-02-22T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-09",
+      "account_id": "files-gavin",
+      "created_at": "2025-02-28T15:00:00-07:00",
+      "updated_at": "2025-02-28T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-28T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-02-28.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-09",
+          "at": "2025-02-28T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-10",
+      "account_id": "files-gavin",
+      "created_at": "2025-03-06T15:00:00-07:00",
+      "updated_at": "2025-03-06T15:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-06T15:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-03-06.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-10",
+          "at": "2025-03-06T15:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-11",
+      "account_id": "files-gavin",
+      "created_at": "2025-03-12T15:00:00-06:00",
+      "updated_at": "2025-03-12T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-03-12T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-03-12.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-11",
+          "at": "2025-03-12T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-12",
+      "account_id": "files-gavin",
+      "created_at": "2025-03-19T15:00:00-06:00",
+      "updated_at": "2025-03-19T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-03-19T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-03-19.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-12",
+          "at": "2025-03-19T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-13",
+      "account_id": "files-gavin",
+      "created_at": "2025-03-25T15:00:00-06:00",
+      "updated_at": "2025-03-25T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-03-25T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-03-25.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-13",
+          "at": "2025-03-25T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-14",
+      "account_id": "files-gavin",
+      "created_at": "2025-03-31T15:00:00-06:00",
+      "updated_at": "2025-03-31T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-03-31T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-03-31.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-14",
+          "at": "2025-03-31T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-15",
+      "account_id": "files-gavin",
+      "created_at": "2025-04-06T15:00:00-06:00",
+      "updated_at": "2025-04-06T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-06T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-04-06.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-15",
+          "at": "2025-04-06T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-16",
+      "account_id": "files-gavin",
+      "created_at": "2025-04-13T15:00:00-06:00",
+      "updated_at": "2025-04-13T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-13T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-04-13.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-16",
+          "at": "2025-04-13T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-17",
+      "account_id": "files-gavin",
+      "created_at": "2025-04-19T15:00:00-06:00",
+      "updated_at": "2025-04-19T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-19T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-04-19.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-17",
+          "at": "2025-04-19T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-18",
+      "account_id": "files-gavin",
+      "created_at": "2025-04-25T15:00:00-06:00",
+      "updated_at": "2025-04-25T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-25T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-04-25.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-18",
+          "at": "2025-04-25T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-19",
+      "account_id": "files-gavin",
+      "created_at": "2025-05-01T15:00:00-06:00",
+      "updated_at": "2025-05-01T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-01T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-05-01.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-19",
+          "at": "2025-05-01T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-20",
+      "account_id": "files-gavin",
+      "created_at": "2025-05-08T15:00:00-06:00",
+      "updated_at": "2025-05-08T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-08T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-05-08.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-20",
+          "at": "2025-05-08T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-21",
+      "account_id": "files-gavin",
+      "created_at": "2025-05-14T15:00:00-06:00",
+      "updated_at": "2025-05-14T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-14T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-05-14.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-21",
+          "at": "2025-05-14T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-22",
+      "account_id": "files-gavin",
+      "created_at": "2025-05-20T15:00:00-06:00",
+      "updated_at": "2025-05-20T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-20T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-05-20.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-22",
+          "at": "2025-05-20T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-23",
+      "account_id": "files-gavin",
+      "created_at": "2025-05-26T15:00:00-06:00",
+      "updated_at": "2025-05-26T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-26T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-05-26.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-23",
+          "at": "2025-05-26T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-24",
+      "account_id": "files-gavin",
+      "created_at": "2025-06-02T15:00:00-06:00",
+      "updated_at": "2025-06-02T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-02T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-06-02.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-24",
+          "at": "2025-06-02T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-25",
+      "account_id": "files-gavin",
+      "created_at": "2025-06-08T15:00:00-06:00",
+      "updated_at": "2025-06-08T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-08T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-06-08.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-25",
+          "at": "2025-06-08T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-26",
+      "account_id": "files-gavin",
+      "created_at": "2025-06-14T15:00:00-06:00",
+      "updated_at": "2025-06-14T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-14T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-06-14.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-26",
+          "at": "2025-06-14T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-27",
+      "account_id": "files-gavin",
+      "created_at": "2025-06-20T15:00:00-06:00",
+      "updated_at": "2025-06-20T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-20T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-06-20.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-27",
+          "at": "2025-06-20T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-28",
+      "account_id": "files-gavin",
+      "created_at": "2025-06-27T15:00:00-06:00",
+      "updated_at": "2025-06-27T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-27T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-06-27.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-28",
+          "at": "2025-06-27T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-29",
+      "account_id": "files-gavin",
+      "created_at": "2025-07-03T15:00:00-06:00",
+      "updated_at": "2025-07-03T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-03T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-07-03.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-29",
+          "at": "2025-07-03T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-30",
+      "account_id": "files-gavin",
+      "created_at": "2025-07-09T15:00:00-06:00",
+      "updated_at": "2025-07-09T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-09T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-07-09.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-30",
+          "at": "2025-07-09T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-31",
+      "account_id": "files-gavin",
+      "created_at": "2025-07-15T15:00:00-06:00",
+      "updated_at": "2025-07-15T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-15T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-07-15.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-31",
+          "at": "2025-07-15T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-32",
+      "account_id": "files-gavin",
+      "created_at": "2025-07-22T15:00:00-06:00",
+      "updated_at": "2025-07-22T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-22T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-07-22.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-32",
+          "at": "2025-07-22T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-utility-receipt-33",
+      "account_id": "files-gavin",
+      "created_at": "2025-07-28T15:00:00-06:00",
+      "updated_at": "2025-07-28T15:00:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-28T15:00:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "duplex_log_2025-07-28.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "utility-receipt-33",
+          "at": "2025-07-28T15:00:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-mochi-vet-home-safety-sheet",
+      "account_id": "files-gavin",
+      "created_at": "2026-10-22T16:10:00-06:00",
+      "updated_at": "2026-10-22T16:10:00-06:00",
+      "history": [
+        {
+          "at": "2026-10-22T16:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "mochi_vet_home_safety_sheet.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "mochi-vet-home-safety-sheet",
+          "at": "2026-10-22T16:10:00-06:00",
+          "source": "Household folder"
+        }
+      ]
+    },
+    {
+      "id": "file-household-pantry-budget-nov2026",
+      "account_id": "files-gavin",
+      "created_at": "2026-11-01T10:00:00-07:00",
+      "updated_at": "2026-11-01T10:00:00-07:00",
+      "history": [
+        {
+          "at": "2026-11-01T10:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "household_pantry_budget_nov2026.txt",
+      "parent_id": "folder-household",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "household-pantry-budget-nov2026",
+          "at": "2026-11-01T10:00:00-07:00",
+          "source": "Household folder"
+        }
+      ]
+    }
+  ]
+}

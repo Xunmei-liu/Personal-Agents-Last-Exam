@@ -1,0 +1,2024 @@
+{
+  "account_id": "calendar-sonia",
+  "owner_person_id": "person-sonia",
+  "calendar_id": "cal-sonia",
+  "timezone": "America/New_York",
+  "events": [
+    {
+      "id": "evt-bg-001",
+      "uid": "evt-bg-001@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2025-01-05T10:00:00-05:00",
+      "end": "2025-01-05T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-002",
+      "uid": "evt-bg-002@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2025-01-11T10:00:00-05:00",
+      "end": "2025-01-11T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-003",
+      "uid": "evt-bg-003@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2025-01-17T10:00:00-05:00",
+      "end": "2025-01-17T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-004",
+      "uid": "evt-bg-004@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2025-01-23T10:00:00-05:00",
+      "end": "2025-01-23T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-005",
+      "uid": "evt-bg-005@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2025-01-30T10:00:00-05:00",
+      "end": "2025-01-30T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-006",
+      "uid": "evt-bg-006@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2025-02-05T10:00:00-05:00",
+      "end": "2025-02-05T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-007",
+      "uid": "evt-bg-007@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2025-02-11T10:00:00-05:00",
+      "end": "2025-02-11T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-008",
+      "uid": "evt-bg-008@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2025-02-17T10:00:00-05:00",
+      "end": "2025-02-17T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-009",
+      "uid": "evt-bg-009@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2025-02-24T10:00:00-05:00",
+      "end": "2025-02-24T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-010",
+      "uid": "evt-bg-010@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2025-03-02T10:00:00-05:00",
+      "end": "2025-03-02T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-011",
+      "uid": "evt-bg-011@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2025-03-08T10:00:00-05:00",
+      "end": "2025-03-08T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-012",
+      "uid": "evt-bg-012@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2025-03-14T10:00:00-04:00",
+      "end": "2025-03-14T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-013",
+      "uid": "evt-bg-013@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2025-03-21T10:00:00-04:00",
+      "end": "2025-03-21T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-014",
+      "uid": "evt-bg-014@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2025-03-27T10:00:00-04:00",
+      "end": "2025-03-27T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-015",
+      "uid": "evt-bg-015@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2025-04-02T10:00:00-04:00",
+      "end": "2025-04-02T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-016",
+      "uid": "evt-bg-016@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2025-04-08T10:00:00-04:00",
+      "end": "2025-04-08T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-017",
+      "uid": "evt-bg-017@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2025-04-15T10:00:00-04:00",
+      "end": "2025-04-15T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-018",
+      "uid": "evt-bg-018@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2025-04-21T10:00:00-04:00",
+      "end": "2025-04-21T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-019",
+      "uid": "evt-bg-019@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2025-04-27T10:00:00-04:00",
+      "end": "2025-04-27T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-020",
+      "uid": "evt-bg-020@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2025-05-03T10:00:00-04:00",
+      "end": "2025-05-03T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-021",
+      "uid": "evt-bg-021@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2025-05-10T10:00:00-04:00",
+      "end": "2025-05-10T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-022",
+      "uid": "evt-bg-022@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2025-05-16T10:00:00-04:00",
+      "end": "2025-05-16T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-023",
+      "uid": "evt-bg-023@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2025-05-22T10:00:00-04:00",
+      "end": "2025-05-22T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-024",
+      "uid": "evt-bg-024@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2025-05-28T10:00:00-04:00",
+      "end": "2025-05-28T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-025",
+      "uid": "evt-bg-025@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2025-06-04T10:00:00-04:00",
+      "end": "2025-06-04T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-026",
+      "uid": "evt-bg-026@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2025-06-10T10:00:00-04:00",
+      "end": "2025-06-10T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-027",
+      "uid": "evt-bg-027@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2025-06-16T10:00:00-04:00",
+      "end": "2025-06-16T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-028",
+      "uid": "evt-bg-028@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2025-06-22T10:00:00-04:00",
+      "end": "2025-06-22T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-029",
+      "uid": "evt-bg-029@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2025-06-29T10:00:00-04:00",
+      "end": "2025-06-29T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-030",
+      "uid": "evt-bg-030@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2025-07-05T10:00:00-04:00",
+      "end": "2025-07-05T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-031",
+      "uid": "evt-bg-031@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2025-07-11T10:00:00-04:00",
+      "end": "2025-07-11T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-032",
+      "uid": "evt-bg-032@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2025-07-17T10:00:00-04:00",
+      "end": "2025-07-17T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-033",
+      "uid": "evt-bg-033@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2025-07-24T10:00:00-04:00",
+      "end": "2025-07-24T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-034",
+      "uid": "evt-bg-034@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2025-07-30T10:00:00-04:00",
+      "end": "2025-07-30T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-035",
+      "uid": "evt-bg-035@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2025-08-05T10:00:00-04:00",
+      "end": "2025-08-05T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-036",
+      "uid": "evt-bg-036@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2025-08-11T10:00:00-04:00",
+      "end": "2025-08-11T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-037",
+      "uid": "evt-bg-037@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2025-08-18T10:00:00-04:00",
+      "end": "2025-08-18T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-038",
+      "uid": "evt-bg-038@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2025-08-24T10:00:00-04:00",
+      "end": "2025-08-24T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-039",
+      "uid": "evt-bg-039@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2025-08-30T10:00:00-04:00",
+      "end": "2025-08-30T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-040",
+      "uid": "evt-bg-040@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2025-09-05T10:00:00-04:00",
+      "end": "2025-09-05T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-041",
+      "uid": "evt-bg-041@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2025-09-12T10:00:00-04:00",
+      "end": "2025-09-12T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-042",
+      "uid": "evt-bg-042@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2025-09-18T10:00:00-04:00",
+      "end": "2025-09-18T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-043",
+      "uid": "evt-bg-043@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2025-09-24T10:00:00-04:00",
+      "end": "2025-09-24T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-044",
+      "uid": "evt-bg-044@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2025-09-30T10:00:00-04:00",
+      "end": "2025-09-30T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-045",
+      "uid": "evt-bg-045@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2025-10-07T10:00:00-04:00",
+      "end": "2025-10-07T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-046",
+      "uid": "evt-bg-046@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2025-10-13T10:00:00-04:00",
+      "end": "2025-10-13T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-047",
+      "uid": "evt-bg-047@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2025-10-19T10:00:00-04:00",
+      "end": "2025-10-19T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-048",
+      "uid": "evt-bg-048@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2025-10-25T10:00:00-04:00",
+      "end": "2025-10-25T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-049",
+      "uid": "evt-bg-049@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2025-11-01T10:00:00-04:00",
+      "end": "2025-11-01T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-050",
+      "uid": "evt-bg-050@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2025-11-07T10:00:00-05:00",
+      "end": "2025-11-07T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-051",
+      "uid": "evt-bg-051@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2025-11-13T10:00:00-05:00",
+      "end": "2025-11-13T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-052",
+      "uid": "evt-bg-052@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2025-11-19T10:00:00-05:00",
+      "end": "2025-11-19T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-053",
+      "uid": "evt-bg-053@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2025-11-26T10:00:00-05:00",
+      "end": "2025-11-26T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-054",
+      "uid": "evt-bg-054@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2025-12-02T10:00:00-05:00",
+      "end": "2025-12-02T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-055",
+      "uid": "evt-bg-055@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2025-12-08T10:00:00-05:00",
+      "end": "2025-12-08T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-056",
+      "uid": "evt-bg-056@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2025-12-14T10:00:00-05:00",
+      "end": "2025-12-14T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-057",
+      "uid": "evt-bg-057@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2025-12-21T10:00:00-05:00",
+      "end": "2025-12-21T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-058",
+      "uid": "evt-bg-058@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2025-12-27T10:00:00-05:00",
+      "end": "2025-12-27T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-059",
+      "uid": "evt-bg-059@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2026-01-02T10:00:00-05:00",
+      "end": "2026-01-02T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-060",
+      "uid": "evt-bg-060@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2026-01-08T10:00:00-05:00",
+      "end": "2026-01-08T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-061",
+      "uid": "evt-bg-061@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2026-01-15T10:00:00-05:00",
+      "end": "2026-01-15T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-062",
+      "uid": "evt-bg-062@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2026-01-21T10:00:00-05:00",
+      "end": "2026-01-21T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-063",
+      "uid": "evt-bg-063@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2026-01-27T10:00:00-05:00",
+      "end": "2026-01-27T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-064",
+      "uid": "evt-bg-064@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2026-02-02T10:00:00-05:00",
+      "end": "2026-02-02T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-065",
+      "uid": "evt-bg-065@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2026-02-09T10:00:00-05:00",
+      "end": "2026-02-09T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-066",
+      "uid": "evt-bg-066@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2026-02-15T10:00:00-05:00",
+      "end": "2026-02-15T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-067",
+      "uid": "evt-bg-067@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2026-02-21T10:00:00-05:00",
+      "end": "2026-02-21T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-068",
+      "uid": "evt-bg-068@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2026-02-27T10:00:00-05:00",
+      "end": "2026-02-27T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-069",
+      "uid": "evt-bg-069@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2026-03-06T10:00:00-05:00",
+      "end": "2026-03-06T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-070",
+      "uid": "evt-bg-070@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2026-03-12T10:00:00-04:00",
+      "end": "2026-03-12T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-071",
+      "uid": "evt-bg-071@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2026-03-18T10:00:00-04:00",
+      "end": "2026-03-18T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-072",
+      "uid": "evt-bg-072@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2026-03-24T10:00:00-04:00",
+      "end": "2026-03-24T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-073",
+      "uid": "evt-bg-073@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2026-03-31T10:00:00-04:00",
+      "end": "2026-03-31T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-074",
+      "uid": "evt-bg-074@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2026-04-06T10:00:00-04:00",
+      "end": "2026-04-06T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-075",
+      "uid": "evt-bg-075@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2026-04-12T10:00:00-04:00",
+      "end": "2026-04-12T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-076",
+      "uid": "evt-bg-076@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2026-04-18T10:00:00-04:00",
+      "end": "2026-04-18T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-077",
+      "uid": "evt-bg-077@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2026-04-25T10:00:00-04:00",
+      "end": "2026-04-25T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-078",
+      "uid": "evt-bg-078@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2026-05-01T10:00:00-04:00",
+      "end": "2026-05-01T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-079",
+      "uid": "evt-bg-079@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2026-05-07T10:00:00-04:00",
+      "end": "2026-05-07T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-080",
+      "uid": "evt-bg-080@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2026-05-13T10:00:00-04:00",
+      "end": "2026-05-13T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-081",
+      "uid": "evt-bg-081@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2026-05-20T10:00:00-04:00",
+      "end": "2026-05-20T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-082",
+      "uid": "evt-bg-082@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2026-05-26T10:00:00-04:00",
+      "end": "2026-05-26T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-083",
+      "uid": "evt-bg-083@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2026-06-01T10:00:00-04:00",
+      "end": "2026-06-01T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-084",
+      "uid": "evt-bg-084@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2026-06-07T10:00:00-04:00",
+      "end": "2026-06-07T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-085",
+      "uid": "evt-bg-085@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2026-06-14T10:00:00-04:00",
+      "end": "2026-06-14T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-086",
+      "uid": "evt-bg-086@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2026-06-20T10:00:00-04:00",
+      "end": "2026-06-20T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-087",
+      "uid": "evt-bg-087@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2026-06-26T10:00:00-04:00",
+      "end": "2026-06-26T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-088",
+      "uid": "evt-bg-088@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2026-07-02T10:00:00-04:00",
+      "end": "2026-07-02T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-089",
+      "uid": "evt-bg-089@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2026-07-09T10:00:00-04:00",
+      "end": "2026-07-09T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-090",
+      "uid": "evt-bg-090@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2026-07-15T10:00:00-04:00",
+      "end": "2026-07-15T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-091",
+      "uid": "evt-bg-091@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2026-07-21T10:00:00-04:00",
+      "end": "2026-07-21T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-092",
+      "uid": "evt-bg-092@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2026-07-27T10:00:00-04:00",
+      "end": "2026-07-27T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-093",
+      "uid": "evt-bg-093@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2026-08-03T10:00:00-04:00",
+      "end": "2026-08-03T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-094",
+      "uid": "evt-bg-094@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2026-08-09T10:00:00-04:00",
+      "end": "2026-08-09T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-095",
+      "uid": "evt-bg-095@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2026-08-15T10:00:00-04:00",
+      "end": "2026-08-15T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-096",
+      "uid": "evt-bg-096@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2026-08-21T10:00:00-04:00",
+      "end": "2026-08-21T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-097",
+      "uid": "evt-bg-097@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2026-08-28T10:00:00-04:00",
+      "end": "2026-08-28T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-098",
+      "uid": "evt-bg-098@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2026-09-03T10:00:00-04:00",
+      "end": "2026-09-03T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-099",
+      "uid": "evt-bg-099@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2026-09-09T10:00:00-04:00",
+      "end": "2026-09-09T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-100",
+      "uid": "evt-bg-100@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2026-09-15T10:00:00-04:00",
+      "end": "2026-09-15T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-101",
+      "uid": "evt-bg-101@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2026-09-22T10:00:00-04:00",
+      "end": "2026-09-22T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-102",
+      "uid": "evt-bg-102@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #6",
+      "start": "2026-09-28T10:00:00-04:00",
+      "end": "2026-09-28T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-103",
+      "uid": "evt-bg-103@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #7",
+      "start": "2026-10-04T10:00:00-04:00",
+      "end": "2026-10-04T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-104",
+      "uid": "evt-bg-104@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #8",
+      "start": "2026-10-10T10:00:00-04:00",
+      "end": "2026-10-10T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-105",
+      "uid": "evt-bg-105@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #1",
+      "start": "2026-10-17T10:00:00-04:00",
+      "end": "2026-10-17T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-106",
+      "uid": "evt-bg-106@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #2",
+      "start": "2026-10-23T10:00:00-04:00",
+      "end": "2026-10-23T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-107",
+      "uid": "evt-bg-107@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #3",
+      "start": "2026-10-29T10:00:00-04:00",
+      "end": "2026-10-29T11:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-108",
+      "uid": "evt-bg-108@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #4",
+      "start": "2026-11-04T10:00:00-05:00",
+      "end": "2026-11-04T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-bg-109",
+      "uid": "evt-bg-109@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Reverberation Site Check #5",
+      "start": "2026-11-11T10:00:00-05:00",
+      "end": "2026-11-11T11:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Back Bay Studio",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-choir-wed",
+      "uid": "evt-choir-wed@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Boston Architectural Choir Rehearsal",
+      "start": "2026-11-18T19:00:00-05:00",
+      "end": "2026-11-18T21:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Trinity Parish Hall",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-walkthrough-fri",
+      "uid": "evt-walkthrough-fri@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Client Acoustics Walkthrough",
+      "start": "2026-11-20T12:00:00-05:00",
+      "end": "2026-11-20T13:30:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Seaport Concert Loft",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-reunion-orig",
+      "uid": "evt-reunion-orig@boston-acoustics.example",
+      "account_id": "calendar-sonia",
+      "calendar_id": "cal-sonia",
+      "title": "Autumn Studio Reunion \u2014 Alder & Salt Garden Pavilion (#AS-7740)",
+      "start": "2026-11-21T18:00:00-05:00",
+      "end": "2026-11-21T20:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-sonia",
+      "attendees": [
+        "person-sonia"
+      ],
+      "location": "Alder & Salt Bistro",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    }
+  ]
+}

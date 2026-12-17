@@ -1,0 +1,1 @@
+Please review my monthly Front Range Bulk Market pantry restock and Highline Home Refillery cleaning refills for this week, check our remaining budget and pickup timing, and draft an initial plan without placing any paid checkout yet.

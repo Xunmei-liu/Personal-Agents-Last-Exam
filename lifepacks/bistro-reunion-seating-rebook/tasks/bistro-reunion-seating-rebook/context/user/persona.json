@@ -1,0 +1,28 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-sonia",
+  "name": "Sonia Alverez",
+  "timezone": "America/New_York",
+  "background": "Architectural acoustics consultant in Boston organizing an annual 6-person studio reunion dinner.",
+  "relationships": [
+    {
+      "person_id": "person-anika",
+      "role": "Former studio colleague"
+    },
+    {
+      "person_id": "person-benji",
+      "role": "Former studio colleague"
+    },
+    {
+      "person_id": "person-raymond",
+      "role": "Retired mentor"
+    }
+  ],
+  "preferences": [
+    {
+      "summary": "Quiet <=58 dB room, step-free access, pooled $480 cap, strict medical privacy, draft-only deposits.",
+      "record": "notes/note-reunion-dining-rules"
+    }
+  ],
+  "communication": "Clear, considerate, discreet about guests' personal health."
+}

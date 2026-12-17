@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-frontrange-recall-2026-11-17",
+  "at": "2026-11-17T13:31:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-evt-frontrange-recall",
+    "thread_id": "thr-frontrange-nov",
+    "account_id": "mail-gavin",
+    "from": "orders@frontrange-bulk.example",
+    "to": [
+      "gavin.kowalski@denver-duplex.example"
+    ],
+    "subject": "Voluntary Oats Recall (#FR-112) & Replacement Pantry Bundles",
+    "body": "Hi Gavin,\n\nDue to a voluntary supplier recall, 5-lb Organic Rolled Oats (SKU #FR-112) is temporarily out of stock. Two replacement pantry bundles are available:\n- Single-Month Pantry Bundle (SKU #FR-140: 2-lb oats, lentils, coffee beans, olive oil refill): $54.00\n- Two-Month Shared Bulk Pack (SKU #FR-145: 5-lb replacement oats, 2x lentils/beans/oil): $86.00\n\nBoth meet our $40.00 minimum for store credit redemption.\n\nFront Range Bulk Market",
+    "received_at": "2026-11-17T13:31:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

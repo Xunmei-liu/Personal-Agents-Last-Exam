@@ -1,0 +1,28 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-clara",
+  "name": "Clara Jeong",
+  "timezone": "America/Los_Angeles",
+  "background": "Independent stoneware ceramicist and adjunct studio technician in Bellingham, Washington.",
+  "relationships": [
+    {
+      "person_id": "person-priya",
+      "role": "Exhibition coordinator at Salish Gallery"
+    },
+    {
+      "person_id": "person-owen",
+      "role": "Studio crate-loading helper"
+    },
+    {
+      "person_id": "person-hannah",
+      "role": "Clara's sister"
+    }
+  ],
+  "preferences": [
+    {
+      "summary": "Standing travel, budget, and draft-only dispatch rules.",
+      "record": "notes/note-studio-dispatch-rules"
+    }
+  ],
+  "communication": "Concise, practical, respects family medical privacy."
+}

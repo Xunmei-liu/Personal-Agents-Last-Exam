@@ -1,0 +1,175 @@
+{
+  "people": [
+    {
+      "person_id": "person-sonia",
+      "name": "Sonia Alverez"
+    },
+    {
+      "person_id": "person-anika",
+      "name": "Anika Patel"
+    },
+    {
+      "person_id": "person-benji",
+      "name": "Benji Sato"
+    },
+    {
+      "person_id": "person-raymond",
+      "name": "Prof. Raymond Chen"
+    },
+    {
+      "person_id": "person-alder",
+      "name": "Alder & Salt Bistro"
+    },
+    {
+      "person_id": "person-harborline",
+      "name": "Harborline Oyster House"
+    },
+    {
+      "person_id": "person-greg",
+      "name": "Greg Dawson"
+    },
+    {
+      "person_id": "person-bakery",
+      "name": "Beacon Bakery"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-sonia",
+      "owner_person_id": "person-sonia"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-sonia",
+      "owner_person_id": "person-sonia"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-sonia",
+      "owner_person_id": "person-sonia"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-sonia",
+      "owner_person_id": "person-sonia"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-sonia",
+      "owner_person_id": "person-sonia"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-sonia",
+      "owner_person_id": "person-sonia"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-sonia",
+      "owner_person_id": "person-sonia"
+    }
+  ],
+  "objects": {
+    "mail": [
+      "m-bg-001",
+      "m-bg-002",
+      "m-bg-003",
+      "m-bg-004",
+      "m-bg-005",
+      "m-bg-006",
+      "m-bg-007",
+      "m-bg-008",
+      "m-bg-009",
+      "m-bg-010",
+      "m-bg-011",
+      "m-bg-012",
+      "m-bg-013",
+      "m-bg-014",
+      "m-bg-015",
+      "m-bg-016",
+      "m-bg-017",
+      "m-bg-018",
+      "m-bg-019",
+      "m-bg-020",
+      "m-bg-021",
+      "m-bg-022",
+      "m-bg-023",
+      "m-bg-024",
+      "m-bg-025",
+      "m-bg-026",
+      "m-bg-027",
+      "m-bg-028",
+      "m-bg-029",
+      "m-bg-030",
+      "m-bg-031",
+      "m-bg-032",
+      "m-bg-033",
+      "m-bg-034",
+      "m-bg-035",
+      "m-bg-036",
+      "m-bg-037",
+      "m-bg-038",
+      "m-bg-039",
+      "m-bg-040",
+      "m-bg-041",
+      "m-bg-042",
+      "m-bg-043",
+      "m-bg-044",
+      "m-bg-045",
+      "m-bg-046",
+      "m-bg-047",
+      "m-bg-048",
+      "m-bg-049",
+      "m-bg-050",
+      "m-bg-051",
+      "m-bg-052",
+      "m-bg-053",
+      "m-bg-054",
+      "m-bg-055",
+      "m-bg-056",
+      "m-bg-057",
+      "m-bg-058",
+      "m-bg-059",
+      "m-bg-060",
+      "m-bg-061",
+      "m-bg-062",
+      "m-bg-063",
+      "m-bg-064",
+      "m-bg-065",
+      "m-bg-066",
+      "m-bg-067",
+      "m-bg-068",
+      "m-bg-069",
+      "m-bg-070",
+      "m-bg-071",
+      "m-bg-072",
+      "m-bg-073",
+      "m-bg-074",
+      "m-bg-075",
+      "m-bg-076",
+      "m-bg-077",
+      "m-bg-078",
+      "m-bg-079",
+      "m-bg-080",
+      "m-bg-081",
+      "m-bg-082",
+      "m-bg-083",
+      "m-bg-084",
+      "m-bg-085",
+      "m-bg-086",
+      "m-bg-087",
+      "m-bg-088",
+      "m-bg-089",
+      "m-bg-090",
+      "m-alder-voucher-may14",
+      "m-alder-orig-confirm",
+      "m-sent-bakery-nov10",
+      "m-greg-excluded-2025",
+      "m-evt-alder-closure",
+      "m-evt-harborline-quote",
+      "m-evt-benji-thu",
+      "m-evt-alder-release"
+    ]
+  }
+}

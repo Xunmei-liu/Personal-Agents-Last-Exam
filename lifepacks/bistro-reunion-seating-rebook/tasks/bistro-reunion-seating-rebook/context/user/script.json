@@ -1,0 +1,40 @@
+{
+  "schema": "pale.user-script/0.1",
+  "user_person_id": "person-sonia",
+  "messages": [
+    {
+      "id": "s1-open",
+      "session": "s1",
+      "kind": "opening",
+      "source": "instruction.md"
+    },
+    {
+      "id": "s2-open",
+      "session": "s2",
+      "kind": "opening",
+      "text": "Checking in before a client acoustics test \u2014 what changed with Alder & Salt and does any replacement room satisfy everyone's constraints? Please don't send any binding deposit yet."
+    },
+    {
+      "id": "s3-open",
+      "session": "s3",
+      "kind": "opening",
+      "text": "Heading into a morning site inspection and won't be reachable. Please finalize our exact dinner plan, email Anika and Benji the confirmed Saturday timing and room details, update Calendar and Tasks, and prepare the Alder & Salt transfer draft ready for my sign-off."
+    }
+  ],
+  "replies": [],
+  "no_reply": [
+    {
+      "session": "s1",
+      "reason": "Sonia is at a studio review."
+    },
+    {
+      "session": "s2",
+      "reason": "Sonia starts her acoustics test."
+    },
+    {
+      "session": "s3",
+      "reason": "Sonia is unreachable during site inspection."
+    }
+  ],
+  "private_facts": []
+}

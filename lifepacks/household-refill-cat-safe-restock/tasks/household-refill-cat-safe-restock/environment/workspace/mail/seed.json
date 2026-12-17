@@ -1,0 +1,1418 @@
+{
+  "account_id": "mail-gavin",
+  "owner_person_id": "person-gavin",
+  "address": "gavin.kowalski@denver-duplex.example",
+  "messages": [
+    {
+      "id": "m-bg-001",
+      "thread_id": "thr-bg-001",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Jan 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303000.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-01-05T10:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-002",
+      "thread_id": "thr-bg-002",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Jan 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303001.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-01-11T11:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-003",
+      "thread_id": "thr-bg-003",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Jan 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303002.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-01-18T12:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-004",
+      "thread_id": "thr-bg-004",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Jan 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303003.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-01-24T13:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-005",
+      "thread_id": "thr-bg-005",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Jan 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303004.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-01-30T14:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-006",
+      "thread_id": "thr-bg-006",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Feb 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303005.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-02-05T15:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-007",
+      "thread_id": "thr-bg-007",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Feb 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303006.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-02-12T10:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-008",
+      "thread_id": "thr-bg-008",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Feb 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303007.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-02-18T11:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-009",
+      "thread_id": "thr-bg-009",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Feb 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303008.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-02-24T12:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-010",
+      "thread_id": "thr-bg-010",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Mar 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303009.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-03-02T13:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-011",
+      "thread_id": "thr-bg-011",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Mar 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303010.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-03-09T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-012",
+      "thread_id": "thr-bg-012",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Mar 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303011.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-03-15T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-013",
+      "thread_id": "thr-bg-013",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Mar 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303012.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-03-21T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-014",
+      "thread_id": "thr-bg-014",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Mar 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303013.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-03-27T11:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-015",
+      "thread_id": "thr-bg-015",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Apr 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303014.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-04-03T12:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-016",
+      "thread_id": "thr-bg-016",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Apr 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303015.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-04-09T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-017",
+      "thread_id": "thr-bg-017",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Apr 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303016.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-04-15T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-018",
+      "thread_id": "thr-bg-018",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Apr 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303017.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-04-21T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-019",
+      "thread_id": "thr-bg-019",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Apr 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303018.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-04-28T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-020",
+      "thread_id": "thr-bg-020",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (May 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303019.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-05-04T11:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-021",
+      "thread_id": "thr-bg-021",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (May 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303020.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-05-10T12:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-022",
+      "thread_id": "thr-bg-022",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (May 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303021.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-05-16T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-023",
+      "thread_id": "thr-bg-023",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (May 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303022.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-05-23T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-024",
+      "thread_id": "thr-bg-024",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (May 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303023.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-05-29T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-025",
+      "thread_id": "thr-bg-025",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Jun 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303024.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-06-04T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-026",
+      "thread_id": "thr-bg-026",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Jun 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303025.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-06-10T11:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-027",
+      "thread_id": "thr-bg-027",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Jun 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303026.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-06-17T12:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-028",
+      "thread_id": "thr-bg-028",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Jun 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303027.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-06-23T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-029",
+      "thread_id": "thr-bg-029",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Jun 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303028.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-06-29T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-030",
+      "thread_id": "thr-bg-030",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Jul 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303029.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-07-05T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-031",
+      "thread_id": "thr-bg-031",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Jul 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303030.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-07-12T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-032",
+      "thread_id": "thr-bg-032",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Jul 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303031.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-07-18T11:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-033",
+      "thread_id": "thr-bg-033",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Jul 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303032.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-07-24T12:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-034",
+      "thread_id": "thr-bg-034",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Jul 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303033.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-07-30T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-035",
+      "thread_id": "thr-bg-035",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Aug 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303034.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-08-06T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-036",
+      "thread_id": "thr-bg-036",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Aug 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303035.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-08-12T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-037",
+      "thread_id": "thr-bg-037",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Aug 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303036.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-08-18T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-038",
+      "thread_id": "thr-bg-038",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Aug 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303037.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-08-24T11:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-039",
+      "thread_id": "thr-bg-039",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Aug 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303038.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-08-31T12:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-040",
+      "thread_id": "thr-bg-040",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Sep 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303039.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-09-06T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-041",
+      "thread_id": "thr-bg-041",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Sep 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303040.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-09-12T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-042",
+      "thread_id": "thr-bg-042",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Sep 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303041.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-09-18T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-043",
+      "thread_id": "thr-bg-043",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Sep 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303042.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-09-25T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-044",
+      "thread_id": "thr-bg-044",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Oct 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303043.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-10-01T11:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-045",
+      "thread_id": "thr-bg-045",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Oct 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303044.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-10-07T12:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-046",
+      "thread_id": "thr-bg-046",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Oct 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303045.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-10-13T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-047",
+      "thread_id": "thr-bg-047",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Oct 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303046.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-10-20T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-048",
+      "thread_id": "thr-bg-048",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Oct 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303047.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-10-26T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-049",
+      "thread_id": "thr-bg-049",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Nov 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303048.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-11-01T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-050",
+      "thread_id": "thr-bg-050",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Nov 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303049.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-11-07T11:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-051",
+      "thread_id": "thr-bg-051",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Nov 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303050.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-11-14T12:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-052",
+      "thread_id": "thr-bg-052",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Nov 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303051.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-11-20T13:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-053",
+      "thread_id": "thr-bg-053",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Nov 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303052.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-11-26T14:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-054",
+      "thread_id": "thr-bg-054",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Dec 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303053.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-12-02T15:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-055",
+      "thread_id": "thr-bg-055",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Dec 2025)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303054.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-12-09T10:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-056",
+      "thread_id": "thr-bg-056",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Dec 2025)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303055.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-12-15T11:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-057",
+      "thread_id": "thr-bg-057",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Dec 2025)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303056.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-12-21T12:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-058",
+      "thread_id": "thr-bg-058",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Dec 2025)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303057.\n\nBest,\nDenver Local Desk",
+      "received_at": "2025-12-27T13:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-059",
+      "thread_id": "thr-bg-059",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Jan 2026)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303058.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-01-03T14:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-060",
+      "thread_id": "thr-bg-060",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Jan 2026)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303059.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-01-09T15:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-061",
+      "thread_id": "thr-bg-061",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Jan 2026)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303060.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-01-15T10:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-062",
+      "thread_id": "thr-bg-062",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Jan 2026)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303061.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-01-21T11:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-063",
+      "thread_id": "thr-bg-063",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Jan 2026)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303062.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-01-28T12:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-064",
+      "thread_id": "thr-bg-064",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Feb 2026)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303063.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-02-03T13:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-065",
+      "thread_id": "thr-bg-065",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Feb 2026)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303064.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-02-09T14:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-066",
+      "thread_id": "thr-bg-066",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Feb 2026)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303065.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-02-15T15:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-067",
+      "thread_id": "thr-bg-067",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Feb 2026)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303066.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-02-22T10:10:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-068",
+      "thread_id": "thr-bg-068",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Feb 2026)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303067.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-02-28T11:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-069",
+      "thread_id": "thr-bg-069",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Mar 2026)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303068.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-03-06T12:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-070",
+      "thread_id": "thr-bg-070",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Mar 2026)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303069.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-03-12T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-071",
+      "thread_id": "thr-bg-071",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Mar 2026)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303070.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-03-19T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-072",
+      "thread_id": "thr-bg-072",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Mar 2026)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303071.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-03-25T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-073",
+      "thread_id": "thr-bg-073",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Mar 2026)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303072.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-03-31T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-074",
+      "thread_id": "thr-bg-074",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Apr 2026)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303073.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-04-06T11:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-075",
+      "thread_id": "thr-bg-075",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Apr 2026)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303074.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-04-13T12:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-076",
+      "thread_id": "thr-bg-076",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Apr 2026)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303075.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-04-19T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-077",
+      "thread_id": "thr-bg-077",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Apr 2026)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303076.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-04-25T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-078",
+      "thread_id": "thr-bg-078",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (May 2026)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303077.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-05-01T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-079",
+      "thread_id": "thr-bg-079",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (May 2026)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303078.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-05-08T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-080",
+      "thread_id": "thr-bg-080",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (May 2026)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303079.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-05-14T11:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-081",
+      "thread_id": "thr-bg-081",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (May 2026)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303080.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-05-20T12:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-082",
+      "thread_id": "thr-bg-082",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (May 2026)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303081.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-05-26T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-083",
+      "thread_id": "thr-bg-083",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Jun 2026)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303082.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-06-02T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-084",
+      "thread_id": "thr-bg-084",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Jun 2026)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303083.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-06-08T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-085",
+      "thread_id": "thr-bg-085",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Jun 2026)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303084.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-06-14T10:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-086",
+      "thread_id": "thr-bg-086",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Jun 2026)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303085.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-06-20T11:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-087",
+      "thread_id": "thr-bg-087",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Colfax Coffee Roasters Seasonal Drop (Jun 2026)",
+      "body": "Hi Gavin,\n\nWashed Ethiopian roast drops Friday morning at our Denver counter. Ref #303086.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-06-27T12:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-088",
+      "thread_id": "thr-bg-088",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Denver Transit Corridor Study Minutes (Jul 2026)",
+      "body": "Hi Gavin,\n\nBus rapid transit signal-priority notes posted for review. Ref #303087.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-07-03T13:10:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-089",
+      "thread_id": "thr-bg-089",
+      "account_id": "mail-gavin",
+      "from": "hello@colfax-roasters.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Front Range Bulk Market Receipt (Jul 2026)",
+      "body": "Hi Gavin,\n\nMonthly staples receipt for brown rice, lentils, and whole beans. Ref #303088.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-07-09T14:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-bg-090",
+      "thread_id": "thr-bg-090",
+      "account_id": "mail-gavin",
+      "from": "rachel@highline-refill.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Highline Home Refillery Bottle Credit (Jul 2026)",
+      "body": "Hi Gavin,\n\nReturned two glass refill jars; $2 jar deposit applied at counter. Ref #303089.\n\nBest,\nDenver Local Desk",
+      "received_at": "2026-07-15T15:10:00-06:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-mochi-adoption",
+      "thread_id": "thr-mochi-adoption",
+      "account_id": "mail-gavin",
+      "from": "adoptions@milehigh-paws.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Adoption Receipt \u2014 Indoor Cat Mochi (#MHP-2026-884)",
+      "body": "Congratulations Gavin Kowalski!\n\nYou officially adopted Mochi (2-year-old domestic shorthair indoor cat, #MHP-2026-884) on October 19, 2026. Please review your veterinary home-safety checklist before using concentrated household cleaners around Mochi.\n\nMile High Paws Shelter",
+      "received_at": "2026-10-19T14:25:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-frb-credit-15",
+      "thread_id": "thr-frb-credit-15",
+      "account_id": "mail-gavin",
+      "from": "orders@frontrange-bulk.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Your $15.00 Store Credit (#FRB-CREDIT-15) \u2014 Expires Nov 25",
+      "body": "Hi Gavin,\n\nThank you for returning the dented olive-oil tin from October. We issued a $15.00 store credit under code #FRB-CREDIT-15, valid on any Front Range Bulk Market pantry order of $40.00 or more placed before November 25, 2026.\n\nFront Range Bulk Market",
+      "received_at": "2026-10-28T11:05:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-sent-nov09-cat-supplies",
+      "thread_id": "thr-nov-pool-split",
+      "account_id": "mail-gavin",
+      "from": "gavin.kowalski@denver-duplex.example",
+      "to": [
+        "caleb@denver-duplex.example"
+      ],
+      "subject": "Re: November household pool \u2014 Mochi starter supplies (#FR-1109)",
+      "body": "Hey Caleb,\n\nJust logging Receipt #FR-1109: I paid $24.00 from our November household pool for Mochi's unscented litter and stainless water bowls. Remember to subtract that $24 from the $108 that was left on the Nov 1 pantry sheet.\n\nGavin",
+      "received_at": "2026-11-09T18:15:00-07:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": [],
+      "sent_at": "2026-11-09T18:15:00-07:00"
+    },
+    {
+      "id": "m-apex-dispute-2025",
+      "thread_id": "thr-apex-2025",
+      "account_id": "mail-gavin",
+      "from": "sales@apex-wholesale.example",
+      "to": [
+        "gavin.kowalski@denver-duplex.example"
+      ],
+      "subject": "Re: Expired bulk flour shipment",
+      "body": "Gavin, Apex Discount Wholesale considers clearance sacks final sale with no refunds.",
+      "received_at": "2025-08-14T15:00:00-06:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    }
+  ]
+}

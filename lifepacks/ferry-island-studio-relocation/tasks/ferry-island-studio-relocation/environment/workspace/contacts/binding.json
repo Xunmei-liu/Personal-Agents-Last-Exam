@@ -1,0 +1,92 @@
+{
+  "people": [
+    {
+      "person_id": "person-clara",
+      "name": "Clara Jeong"
+    },
+    {
+      "person_id": "person-priya",
+      "name": "Priya Nair"
+    },
+    {
+      "person_id": "person-owen",
+      "name": "Owen Brooks"
+    },
+    {
+      "person_id": "person-hannah",
+      "name": "Hannah Jeong"
+    },
+    {
+      "person_id": "person-ops",
+      "name": "Anacortes Terminal Ops"
+    },
+    {
+      "person_id": "person-charter",
+      "name": "SoundLine Marine Charters"
+    },
+    {
+      "person_id": "person-victor",
+      "name": "Victor Hale"
+    },
+    {
+      "person_id": "person-upfit",
+      "name": "Cascade Van Upfitters"
+    },
+    {
+      "person_id": "person-acct",
+      "name": "Salish Gallery Accounting"
+    },
+    {
+      "person_id": "person-supplier",
+      "name": "Skagit Clay Supply"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-clara",
+      "owner_person_id": "person-clara"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-clara",
+      "owner_person_id": "person-clara"
+    }
+  ],
+  "objects": {
+    "contacts": [
+      "contact-priya",
+      "contact-owen",
+      "contact-hannah",
+      "contact-ops",
+      "contact-charter",
+      "contact-victor",
+      "contact-upfit"
+    ]
+  }
+}

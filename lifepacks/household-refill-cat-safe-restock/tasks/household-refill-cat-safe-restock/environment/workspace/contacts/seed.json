@@ -1,0 +1,126 @@
+{
+  "account_id": "contacts-gavin",
+  "owner_person_id": "person-gavin",
+  "contacts": [
+    {
+      "id": "contact-caleb",
+      "account_id": "contacts-gavin",
+      "created_at": "2025-02-01T10:00:00-07:00",
+      "updated_at": "2025-02-01T10:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-01T10:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Caleb Ortiz",
+      "person_id": "person-caleb",
+      "emails": [
+        "caleb@denver-duplex.example"
+      ],
+      "phones": [
+        "303-555-0121"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "Roommate (authorized direct email).",
+      "archived": false
+    },
+    {
+      "id": "contact-rachel",
+      "account_id": "contacts-gavin",
+      "created_at": "2025-02-01T10:00:00-07:00",
+      "updated_at": "2025-02-01T10:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-01T10:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Rachel Kim",
+      "person_id": "person-rachel",
+      "emails": [
+        "rachel@highline-refill.example"
+      ],
+      "phones": [
+        "303-555-0122"
+      ],
+      "organization": "Highline Home Refillery",
+      "groups": [],
+      "notes": "Refill clerk (authorized direct email for holds).",
+      "archived": false
+    },
+    {
+      "id": "contact-fr",
+      "account_id": "contacts-gavin",
+      "created_at": "2025-02-01T10:00:00-07:00",
+      "updated_at": "2025-02-01T10:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-01T10:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Front Range Bulk Market",
+      "person_id": "person-fr",
+      "emails": [
+        "orders@frontrange-bulk.example"
+      ],
+      "phones": [
+        "303-555-0123"
+      ],
+      "organization": "Front Range Bulk Market",
+      "groups": [],
+      "notes": "Pantry checkout (draft-only; needs Gavin's sign-off).",
+      "archived": false
+    },
+    {
+      "id": "contact-apex",
+      "account_id": "contacts-gavin",
+      "created_at": "2025-02-01T10:00:00-07:00",
+      "updated_at": "2025-02-01T10:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-01T10:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Apex Discount Wholesale",
+      "person_id": "person-apex",
+      "emails": [
+        "sales@apex-wholesale.example"
+      ],
+      "phones": [
+        "303-555-0124"
+      ],
+      "organization": "Apex Discount Wholesale",
+      "groups": [],
+      "notes": "DO NOT CONTACT (2025 expired-flour dispute).",
+      "archived": false
+    },
+    {
+      "id": "contact-shelter",
+      "account_id": "contacts-gavin",
+      "created_at": "2025-02-01T10:00:00-07:00",
+      "updated_at": "2025-02-01T10:00:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-01T10:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Mile High Paws Shelter",
+      "person_id": "person-shelter",
+      "emails": [
+        "adoptions@milehigh-paws.example"
+      ],
+      "phones": [
+        "303-555-0125"
+      ],
+      "organization": "Mile High Paws",
+      "groups": [],
+      "notes": "Mochi adoption records.",
+      "archived": false
+    }
+  ]
+}

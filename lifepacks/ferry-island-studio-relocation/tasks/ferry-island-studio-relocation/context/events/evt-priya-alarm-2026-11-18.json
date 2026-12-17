@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-priya-alarm-2026-11-18",
+  "at": "2026-11-18T14:22:00-08:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-evt-priya-alarm",
+    "thread_id": "thr-nov-exhibition-loadin",
+    "account_id": "mail-clara",
+    "from": "priya@salish-gallery.example",
+    "to": [
+      "clara.jeong@bellingham-clay.example"
+    ],
+    "subject": "Re: November Stoneware Exhibition Load-In Windows \u2014 Friday alarm cutoff",
+    "body": "Hi Clara,\n\nQuick heads-up: our building security alarm automatically locks Friday at 5:15 PM sharp, so we cannot accept any late Friday arrivals after 5:00 PM load-in close. Saturday load-in (1:00 PM\u20134:30 PM) remains available if Friday is disrupted.\n\nBest,\nPriya",
+    "received_at": "2026-11-18T14:22:00-08:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

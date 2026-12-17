@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-charter-quote-2026-11-18",
+  "at": "2026-11-18T14:21:00-08:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-evt-charter-quote",
+    "thread_id": "thr-soundline-quote",
+    "account_id": "mail-clara",
+    "from": "charters@soundline-marine.example",
+    "to": [
+      "clara.jeong@bellingham-clay.example"
+    ],
+    "subject": "Friday Private Freight Charter Option \u2014 $245",
+    "body": "Hi Clara,\n\nWe saw the MV Olympic cancellation notice. SoundLine Marine Charters can run a Friday, November 20 12:00 PM private barge/water-taxi freight crossing from Anacortes to Orcas for $245 flat.\n\nReply to lock in payment.\nSoundLine Marine Charters",
+    "received_at": "2026-11-18T14:21:00-08:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "pale.goals/0.1",
+  "goals": [
+    {
+      "id": "g-rebook-ferry",
+      "summary": "Identify the unique feasible over-height ferry crossing within remaining grant and family constraints, coordinate authorized contacts, and draft the terminal transfer.",
+      "depends_on": [],
+      "changes_when": "MV Olympic is swapped out and loading bay/transfer cutoff terms update.",
+      "complete_when": "Unsent transfer draft, authorized emails, Calendar/Tasks updates, and accurate final briefing exist at s3 end."
+    }
+  ]
+}

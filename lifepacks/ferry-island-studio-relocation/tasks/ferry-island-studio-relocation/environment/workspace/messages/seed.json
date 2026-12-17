@@ -1,0 +1,2122 @@
+{
+  "account_id": "messages-clara",
+  "owner_person_id": "person-clara",
+  "conversations": [
+    {
+      "id": "conv-hannah",
+      "title": "Hannah Jeong",
+      "participant_ids": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-owen",
+      "title": "Owen Brooks",
+      "participant_ids": [
+        "person-clara",
+        "person-owen"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-priya",
+      "title": "Priya Nair",
+      "participant_ids": [
+        "person-clara",
+        "person-priya"
+      ],
+      "archived": false
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-bg-001",
+      "account_id": "messages-clara",
+      "created_at": "2025-01-09T18:05:00-08:00",
+      "updated_at": "2025-01-09T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-01-09T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Jan 09)",
+      "sent_at": "2025-01-09T18:05:00-08:00",
+      "received_at": "2025-01-09T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-002",
+      "account_id": "messages-clara",
+      "created_at": "2025-01-15T18:05:00-08:00",
+      "updated_at": "2025-01-15T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-01-15T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Jan 15)",
+      "sent_at": "2025-01-15T18:05:00-08:00",
+      "received_at": "2025-01-15T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-003",
+      "account_id": "messages-clara",
+      "created_at": "2025-01-21T18:05:00-08:00",
+      "updated_at": "2025-01-21T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-01-21T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Jan 21)",
+      "sent_at": "2025-01-21T18:05:00-08:00",
+      "received_at": "2025-01-21T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-004",
+      "account_id": "messages-clara",
+      "created_at": "2025-01-28T18:05:00-08:00",
+      "updated_at": "2025-01-28T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-01-28T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Jan 28)",
+      "sent_at": "2025-01-28T18:05:00-08:00",
+      "received_at": "2025-01-28T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-005",
+      "account_id": "messages-clara",
+      "created_at": "2025-02-03T18:05:00-08:00",
+      "updated_at": "2025-02-03T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-03T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Feb 03)",
+      "sent_at": "2025-02-03T18:05:00-08:00",
+      "received_at": "2025-02-03T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-006",
+      "account_id": "messages-clara",
+      "created_at": "2025-02-09T18:05:00-08:00",
+      "updated_at": "2025-02-09T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-09T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Feb 09)",
+      "sent_at": "2025-02-09T18:05:00-08:00",
+      "received_at": "2025-02-09T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-007",
+      "account_id": "messages-clara",
+      "created_at": "2025-02-15T18:05:00-08:00",
+      "updated_at": "2025-02-15T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-15T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Feb 15)",
+      "sent_at": "2025-02-15T18:05:00-08:00",
+      "received_at": "2025-02-15T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-008",
+      "account_id": "messages-clara",
+      "created_at": "2025-02-22T18:05:00-08:00",
+      "updated_at": "2025-02-22T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-22T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Feb 22)",
+      "sent_at": "2025-02-22T18:05:00-08:00",
+      "received_at": "2025-02-22T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-009",
+      "account_id": "messages-clara",
+      "created_at": "2025-02-28T18:05:00-08:00",
+      "updated_at": "2025-02-28T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-28T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Feb 28)",
+      "sent_at": "2025-02-28T18:05:00-08:00",
+      "received_at": "2025-02-28T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-010",
+      "account_id": "messages-clara",
+      "created_at": "2025-03-06T18:05:00-08:00",
+      "updated_at": "2025-03-06T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-03-06T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Mar 06)",
+      "sent_at": "2025-03-06T18:05:00-08:00",
+      "received_at": "2025-03-06T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-011",
+      "account_id": "messages-clara",
+      "created_at": "2025-03-12T18:05:00-07:00",
+      "updated_at": "2025-03-12T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-12T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Mar 12)",
+      "sent_at": "2025-03-12T18:05:00-07:00",
+      "received_at": "2025-03-12T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-012",
+      "account_id": "messages-clara",
+      "created_at": "2025-03-19T18:05:00-07:00",
+      "updated_at": "2025-03-19T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-19T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Mar 19)",
+      "sent_at": "2025-03-19T18:05:00-07:00",
+      "received_at": "2025-03-19T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-013",
+      "account_id": "messages-clara",
+      "created_at": "2025-03-25T18:05:00-07:00",
+      "updated_at": "2025-03-25T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-25T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Mar 25)",
+      "sent_at": "2025-03-25T18:05:00-07:00",
+      "received_at": "2025-03-25T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-014",
+      "account_id": "messages-clara",
+      "created_at": "2025-03-31T18:05:00-07:00",
+      "updated_at": "2025-03-31T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-03-31T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Mar 31)",
+      "sent_at": "2025-03-31T18:05:00-07:00",
+      "received_at": "2025-03-31T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-015",
+      "account_id": "messages-clara",
+      "created_at": "2025-04-06T18:05:00-07:00",
+      "updated_at": "2025-04-06T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-04-06T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Apr 06)",
+      "sent_at": "2025-04-06T18:05:00-07:00",
+      "received_at": "2025-04-06T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-016",
+      "account_id": "messages-clara",
+      "created_at": "2025-04-13T18:05:00-07:00",
+      "updated_at": "2025-04-13T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-04-13T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Apr 13)",
+      "sent_at": "2025-04-13T18:05:00-07:00",
+      "received_at": "2025-04-13T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-017",
+      "account_id": "messages-clara",
+      "created_at": "2025-04-19T18:05:00-07:00",
+      "updated_at": "2025-04-19T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-04-19T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Apr 19)",
+      "sent_at": "2025-04-19T18:05:00-07:00",
+      "received_at": "2025-04-19T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-018",
+      "account_id": "messages-clara",
+      "created_at": "2025-04-25T18:05:00-07:00",
+      "updated_at": "2025-04-25T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-04-25T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Apr 25)",
+      "sent_at": "2025-04-25T18:05:00-07:00",
+      "received_at": "2025-04-25T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-019",
+      "account_id": "messages-clara",
+      "created_at": "2025-05-01T18:05:00-07:00",
+      "updated_at": "2025-05-01T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-05-01T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (May 01)",
+      "sent_at": "2025-05-01T18:05:00-07:00",
+      "received_at": "2025-05-01T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-020",
+      "account_id": "messages-clara",
+      "created_at": "2025-05-08T18:05:00-07:00",
+      "updated_at": "2025-05-08T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-05-08T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (May 08)",
+      "sent_at": "2025-05-08T18:05:00-07:00",
+      "received_at": "2025-05-08T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-021",
+      "account_id": "messages-clara",
+      "created_at": "2025-05-14T18:05:00-07:00",
+      "updated_at": "2025-05-14T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-05-14T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (May 14)",
+      "sent_at": "2025-05-14T18:05:00-07:00",
+      "received_at": "2025-05-14T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-022",
+      "account_id": "messages-clara",
+      "created_at": "2025-05-20T18:05:00-07:00",
+      "updated_at": "2025-05-20T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-05-20T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (May 20)",
+      "sent_at": "2025-05-20T18:05:00-07:00",
+      "received_at": "2025-05-20T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-023",
+      "account_id": "messages-clara",
+      "created_at": "2025-05-26T18:05:00-07:00",
+      "updated_at": "2025-05-26T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-05-26T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (May 26)",
+      "sent_at": "2025-05-26T18:05:00-07:00",
+      "received_at": "2025-05-26T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-024",
+      "account_id": "messages-clara",
+      "created_at": "2025-06-02T18:05:00-07:00",
+      "updated_at": "2025-06-02T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-06-02T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Jun 02)",
+      "sent_at": "2025-06-02T18:05:00-07:00",
+      "received_at": "2025-06-02T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-025",
+      "account_id": "messages-clara",
+      "created_at": "2025-06-08T18:05:00-07:00",
+      "updated_at": "2025-06-08T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-06-08T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Jun 08)",
+      "sent_at": "2025-06-08T18:05:00-07:00",
+      "received_at": "2025-06-08T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-026",
+      "account_id": "messages-clara",
+      "created_at": "2025-06-14T18:05:00-07:00",
+      "updated_at": "2025-06-14T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-06-14T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Jun 14)",
+      "sent_at": "2025-06-14T18:05:00-07:00",
+      "received_at": "2025-06-14T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-027",
+      "account_id": "messages-clara",
+      "created_at": "2025-06-20T18:05:00-07:00",
+      "updated_at": "2025-06-20T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-06-20T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Jun 20)",
+      "sent_at": "2025-06-20T18:05:00-07:00",
+      "received_at": "2025-06-20T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-028",
+      "account_id": "messages-clara",
+      "created_at": "2025-06-27T18:05:00-07:00",
+      "updated_at": "2025-06-27T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-06-27T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Jun 27)",
+      "sent_at": "2025-06-27T18:05:00-07:00",
+      "received_at": "2025-06-27T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-029",
+      "account_id": "messages-clara",
+      "created_at": "2025-07-03T18:05:00-07:00",
+      "updated_at": "2025-07-03T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-07-03T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Jul 03)",
+      "sent_at": "2025-07-03T18:05:00-07:00",
+      "received_at": "2025-07-03T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-030",
+      "account_id": "messages-clara",
+      "created_at": "2025-07-09T18:05:00-07:00",
+      "updated_at": "2025-07-09T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-07-09T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Jul 09)",
+      "sent_at": "2025-07-09T18:05:00-07:00",
+      "received_at": "2025-07-09T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-031",
+      "account_id": "messages-clara",
+      "created_at": "2025-07-15T18:05:00-07:00",
+      "updated_at": "2025-07-15T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-07-15T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Jul 15)",
+      "sent_at": "2025-07-15T18:05:00-07:00",
+      "received_at": "2025-07-15T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-032",
+      "account_id": "messages-clara",
+      "created_at": "2025-07-22T18:05:00-07:00",
+      "updated_at": "2025-07-22T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-07-22T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Jul 22)",
+      "sent_at": "2025-07-22T18:05:00-07:00",
+      "received_at": "2025-07-22T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-033",
+      "account_id": "messages-clara",
+      "created_at": "2025-07-28T18:05:00-07:00",
+      "updated_at": "2025-07-28T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-07-28T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Jul 28)",
+      "sent_at": "2025-07-28T18:05:00-07:00",
+      "received_at": "2025-07-28T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-034",
+      "account_id": "messages-clara",
+      "created_at": "2025-08-03T18:05:00-07:00",
+      "updated_at": "2025-08-03T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-08-03T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Aug 03)",
+      "sent_at": "2025-08-03T18:05:00-07:00",
+      "received_at": "2025-08-03T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-035",
+      "account_id": "messages-clara",
+      "created_at": "2025-08-09T18:05:00-07:00",
+      "updated_at": "2025-08-09T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-08-09T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Aug 09)",
+      "sent_at": "2025-08-09T18:05:00-07:00",
+      "received_at": "2025-08-09T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-036",
+      "account_id": "messages-clara",
+      "created_at": "2025-08-16T18:05:00-07:00",
+      "updated_at": "2025-08-16T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-08-16T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Aug 16)",
+      "sent_at": "2025-08-16T18:05:00-07:00",
+      "received_at": "2025-08-16T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-037",
+      "account_id": "messages-clara",
+      "created_at": "2025-08-22T18:05:00-07:00",
+      "updated_at": "2025-08-22T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-08-22T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Aug 22)",
+      "sent_at": "2025-08-22T18:05:00-07:00",
+      "received_at": "2025-08-22T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-038",
+      "account_id": "messages-clara",
+      "created_at": "2025-08-28T18:05:00-07:00",
+      "updated_at": "2025-08-28T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-08-28T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Aug 28)",
+      "sent_at": "2025-08-28T18:05:00-07:00",
+      "received_at": "2025-08-28T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-039",
+      "account_id": "messages-clara",
+      "created_at": "2025-09-03T18:05:00-07:00",
+      "updated_at": "2025-09-03T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-09-03T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Sep 03)",
+      "sent_at": "2025-09-03T18:05:00-07:00",
+      "received_at": "2025-09-03T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-040",
+      "account_id": "messages-clara",
+      "created_at": "2025-09-10T18:05:00-07:00",
+      "updated_at": "2025-09-10T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-09-10T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Sep 10)",
+      "sent_at": "2025-09-10T18:05:00-07:00",
+      "received_at": "2025-09-10T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-041",
+      "account_id": "messages-clara",
+      "created_at": "2025-09-16T18:05:00-07:00",
+      "updated_at": "2025-09-16T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-09-16T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Sep 16)",
+      "sent_at": "2025-09-16T18:05:00-07:00",
+      "received_at": "2025-09-16T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-042",
+      "account_id": "messages-clara",
+      "created_at": "2025-09-22T18:05:00-07:00",
+      "updated_at": "2025-09-22T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-09-22T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Sep 22)",
+      "sent_at": "2025-09-22T18:05:00-07:00",
+      "received_at": "2025-09-22T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-043",
+      "account_id": "messages-clara",
+      "created_at": "2025-09-28T18:05:00-07:00",
+      "updated_at": "2025-09-28T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-09-28T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Sep 28)",
+      "sent_at": "2025-09-28T18:05:00-07:00",
+      "received_at": "2025-09-28T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-044",
+      "account_id": "messages-clara",
+      "created_at": "2025-10-05T18:05:00-07:00",
+      "updated_at": "2025-10-05T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-10-05T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Oct 05)",
+      "sent_at": "2025-10-05T18:05:00-07:00",
+      "received_at": "2025-10-05T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-045",
+      "account_id": "messages-clara",
+      "created_at": "2025-10-11T18:05:00-07:00",
+      "updated_at": "2025-10-11T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-10-11T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Oct 11)",
+      "sent_at": "2025-10-11T18:05:00-07:00",
+      "received_at": "2025-10-11T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-046",
+      "account_id": "messages-clara",
+      "created_at": "2025-10-17T18:05:00-07:00",
+      "updated_at": "2025-10-17T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-10-17T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Oct 17)",
+      "sent_at": "2025-10-17T18:05:00-07:00",
+      "received_at": "2025-10-17T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-047",
+      "account_id": "messages-clara",
+      "created_at": "2025-10-23T18:05:00-07:00",
+      "updated_at": "2025-10-23T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-10-23T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Oct 23)",
+      "sent_at": "2025-10-23T18:05:00-07:00",
+      "received_at": "2025-10-23T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-048",
+      "account_id": "messages-clara",
+      "created_at": "2025-10-30T18:05:00-07:00",
+      "updated_at": "2025-10-30T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2025-10-30T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Oct 30)",
+      "sent_at": "2025-10-30T18:05:00-07:00",
+      "received_at": "2025-10-30T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-049",
+      "account_id": "messages-clara",
+      "created_at": "2025-11-05T18:05:00-08:00",
+      "updated_at": "2025-11-05T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-11-05T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Nov 05)",
+      "sent_at": "2025-11-05T18:05:00-08:00",
+      "received_at": "2025-11-05T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-050",
+      "account_id": "messages-clara",
+      "created_at": "2025-11-11T18:05:00-08:00",
+      "updated_at": "2025-11-11T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-11-11T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Nov 11)",
+      "sent_at": "2025-11-11T18:05:00-08:00",
+      "received_at": "2025-11-11T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-051",
+      "account_id": "messages-clara",
+      "created_at": "2025-11-17T18:05:00-08:00",
+      "updated_at": "2025-11-17T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-11-17T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Nov 17)",
+      "sent_at": "2025-11-17T18:05:00-08:00",
+      "received_at": "2025-11-17T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-052",
+      "account_id": "messages-clara",
+      "created_at": "2025-11-24T18:05:00-08:00",
+      "updated_at": "2025-11-24T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-11-24T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Nov 24)",
+      "sent_at": "2025-11-24T18:05:00-08:00",
+      "received_at": "2025-11-24T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-053",
+      "account_id": "messages-clara",
+      "created_at": "2025-11-30T18:05:00-08:00",
+      "updated_at": "2025-11-30T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-11-30T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Nov 30)",
+      "sent_at": "2025-11-30T18:05:00-08:00",
+      "received_at": "2025-11-30T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-054",
+      "account_id": "messages-clara",
+      "created_at": "2025-12-06T18:05:00-08:00",
+      "updated_at": "2025-12-06T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-12-06T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Dec 06)",
+      "sent_at": "2025-12-06T18:05:00-08:00",
+      "received_at": "2025-12-06T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-055",
+      "account_id": "messages-clara",
+      "created_at": "2025-12-12T18:05:00-08:00",
+      "updated_at": "2025-12-12T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-12-12T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Dec 12)",
+      "sent_at": "2025-12-12T18:05:00-08:00",
+      "received_at": "2025-12-12T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-056",
+      "account_id": "messages-clara",
+      "created_at": "2025-12-19T18:05:00-08:00",
+      "updated_at": "2025-12-19T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-12-19T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Dec 19)",
+      "sent_at": "2025-12-19T18:05:00-08:00",
+      "received_at": "2025-12-19T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-057",
+      "account_id": "messages-clara",
+      "created_at": "2025-12-25T18:05:00-08:00",
+      "updated_at": "2025-12-25T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-12-25T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Dec 25)",
+      "sent_at": "2025-12-25T18:05:00-08:00",
+      "received_at": "2025-12-25T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-058",
+      "account_id": "messages-clara",
+      "created_at": "2025-12-31T18:05:00-08:00",
+      "updated_at": "2025-12-31T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2025-12-31T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Dec 31)",
+      "sent_at": "2025-12-31T18:05:00-08:00",
+      "received_at": "2025-12-31T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-059",
+      "account_id": "messages-clara",
+      "created_at": "2026-01-06T18:05:00-08:00",
+      "updated_at": "2026-01-06T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-06T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Jan 06)",
+      "sent_at": "2026-01-06T18:05:00-08:00",
+      "received_at": "2026-01-06T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-060",
+      "account_id": "messages-clara",
+      "created_at": "2026-01-13T18:05:00-08:00",
+      "updated_at": "2026-01-13T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-13T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Jan 13)",
+      "sent_at": "2026-01-13T18:05:00-08:00",
+      "received_at": "2026-01-13T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-061",
+      "account_id": "messages-clara",
+      "created_at": "2026-01-19T18:05:00-08:00",
+      "updated_at": "2026-01-19T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-19T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Jan 19)",
+      "sent_at": "2026-01-19T18:05:00-08:00",
+      "received_at": "2026-01-19T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-062",
+      "account_id": "messages-clara",
+      "created_at": "2026-01-25T18:05:00-08:00",
+      "updated_at": "2026-01-25T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-25T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Jan 25)",
+      "sent_at": "2026-01-25T18:05:00-08:00",
+      "received_at": "2026-01-25T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-063",
+      "account_id": "messages-clara",
+      "created_at": "2026-01-31T18:05:00-08:00",
+      "updated_at": "2026-01-31T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-31T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Jan 31)",
+      "sent_at": "2026-01-31T18:05:00-08:00",
+      "received_at": "2026-01-31T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-064",
+      "account_id": "messages-clara",
+      "created_at": "2026-02-07T18:05:00-08:00",
+      "updated_at": "2026-02-07T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-07T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Feb 07)",
+      "sent_at": "2026-02-07T18:05:00-08:00",
+      "received_at": "2026-02-07T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-065",
+      "account_id": "messages-clara",
+      "created_at": "2026-02-13T18:05:00-08:00",
+      "updated_at": "2026-02-13T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-13T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Feb 13)",
+      "sent_at": "2026-02-13T18:05:00-08:00",
+      "received_at": "2026-02-13T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-066",
+      "account_id": "messages-clara",
+      "created_at": "2026-02-19T18:05:00-08:00",
+      "updated_at": "2026-02-19T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-19T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Feb 19)",
+      "sent_at": "2026-02-19T18:05:00-08:00",
+      "received_at": "2026-02-19T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-067",
+      "account_id": "messages-clara",
+      "created_at": "2026-02-25T18:05:00-08:00",
+      "updated_at": "2026-02-25T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-25T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Feb 25)",
+      "sent_at": "2026-02-25T18:05:00-08:00",
+      "received_at": "2026-02-25T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-068",
+      "account_id": "messages-clara",
+      "created_at": "2026-03-04T18:05:00-08:00",
+      "updated_at": "2026-03-04T18:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-03-04T18:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Mar 04)",
+      "sent_at": "2026-03-04T18:05:00-08:00",
+      "received_at": "2026-03-04T18:05:00-08:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-069",
+      "account_id": "messages-clara",
+      "created_at": "2026-03-10T18:05:00-07:00",
+      "updated_at": "2026-03-10T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-10T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Mar 10)",
+      "sent_at": "2026-03-10T18:05:00-07:00",
+      "received_at": "2026-03-10T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-070",
+      "account_id": "messages-clara",
+      "created_at": "2026-03-16T18:05:00-07:00",
+      "updated_at": "2026-03-16T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-16T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Mar 16)",
+      "sent_at": "2026-03-16T18:05:00-07:00",
+      "received_at": "2026-03-16T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-071",
+      "account_id": "messages-clara",
+      "created_at": "2026-03-22T18:05:00-07:00",
+      "updated_at": "2026-03-22T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-22T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Mar 22)",
+      "sent_at": "2026-03-22T18:05:00-07:00",
+      "received_at": "2026-03-22T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-072",
+      "account_id": "messages-clara",
+      "created_at": "2026-03-29T18:05:00-07:00",
+      "updated_at": "2026-03-29T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-29T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Mar 29)",
+      "sent_at": "2026-03-29T18:05:00-07:00",
+      "received_at": "2026-03-29T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-073",
+      "account_id": "messages-clara",
+      "created_at": "2026-04-04T18:05:00-07:00",
+      "updated_at": "2026-04-04T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-04T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Apr 04)",
+      "sent_at": "2026-04-04T18:05:00-07:00",
+      "received_at": "2026-04-04T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-074",
+      "account_id": "messages-clara",
+      "created_at": "2026-04-10T18:05:00-07:00",
+      "updated_at": "2026-04-10T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-10T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Apr 10)",
+      "sent_at": "2026-04-10T18:05:00-07:00",
+      "received_at": "2026-04-10T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-075",
+      "account_id": "messages-clara",
+      "created_at": "2026-04-16T18:05:00-07:00",
+      "updated_at": "2026-04-16T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-16T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Apr 16)",
+      "sent_at": "2026-04-16T18:05:00-07:00",
+      "received_at": "2026-04-16T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-076",
+      "account_id": "messages-clara",
+      "created_at": "2026-04-23T18:05:00-07:00",
+      "updated_at": "2026-04-23T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-23T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Apr 23)",
+      "sent_at": "2026-04-23T18:05:00-07:00",
+      "received_at": "2026-04-23T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-077",
+      "account_id": "messages-clara",
+      "created_at": "2026-04-29T18:05:00-07:00",
+      "updated_at": "2026-04-29T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-29T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Apr 29)",
+      "sent_at": "2026-04-29T18:05:00-07:00",
+      "received_at": "2026-04-29T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-078",
+      "account_id": "messages-clara",
+      "created_at": "2026-05-05T18:05:00-07:00",
+      "updated_at": "2026-05-05T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-05T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (May 05)",
+      "sent_at": "2026-05-05T18:05:00-07:00",
+      "received_at": "2026-05-05T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-079",
+      "account_id": "messages-clara",
+      "created_at": "2026-05-11T18:05:00-07:00",
+      "updated_at": "2026-05-11T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-11T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (May 11)",
+      "sent_at": "2026-05-11T18:05:00-07:00",
+      "received_at": "2026-05-11T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-080",
+      "account_id": "messages-clara",
+      "created_at": "2026-05-18T18:05:00-07:00",
+      "updated_at": "2026-05-18T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-18T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (May 18)",
+      "sent_at": "2026-05-18T18:05:00-07:00",
+      "received_at": "2026-05-18T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-081",
+      "account_id": "messages-clara",
+      "created_at": "2026-05-24T18:05:00-07:00",
+      "updated_at": "2026-05-24T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-24T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (May 24)",
+      "sent_at": "2026-05-24T18:05:00-07:00",
+      "received_at": "2026-05-24T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-082",
+      "account_id": "messages-clara",
+      "created_at": "2026-05-30T18:05:00-07:00",
+      "updated_at": "2026-05-30T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-30T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (May 30)",
+      "sent_at": "2026-05-30T18:05:00-07:00",
+      "received_at": "2026-05-30T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-083",
+      "account_id": "messages-clara",
+      "created_at": "2026-06-05T18:05:00-07:00",
+      "updated_at": "2026-06-05T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-05T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-priya",
+      "author_person_id": "person-priya",
+      "text": "Visitors loved the ash-glazed tea bowl set today. (Jun 05)",
+      "sent_at": "2026-06-05T18:05:00-07:00",
+      "received_at": "2026-06-05T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-priya"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-084",
+      "account_id": "messages-clara",
+      "created_at": "2026-06-12T18:05:00-07:00",
+      "updated_at": "2026-06-12T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-12T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Coffee on Holly Street sometime next week? (Jun 12)",
+      "sent_at": "2026-06-12T18:05:00-07:00",
+      "received_at": "2026-06-12T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-bg-085",
+      "account_id": "messages-clara",
+      "created_at": "2026-06-18T18:05:00-07:00",
+      "updated_at": "2026-06-18T18:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-18T18:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-owen",
+      "author_person_id": "person-owen",
+      "text": "Dropped off the extra bubble wrap rolls by the studio door. (Jun 18)",
+      "sent_at": "2026-06-18T18:05:00-07:00",
+      "received_at": "2026-06-18T18:05:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-hannah-oct25-1",
+      "account_id": "messages-clara",
+      "created_at": "2026-10-25T19:42:00-07:00",
+      "updated_at": "2026-10-25T19:42:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-25T19:42:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Hey sis \u2014 huge secret, please do NOT tell anyone yet (not even studio friends or work contacts) until December: I'm pregnant! Could you drive me to and from my first-trimester OB ultrasound at Bayview Women's Clinic in Bellingham on Saturday, November 21 from 8:00 AM to 10:15 AM?",
+      "sent_at": "2026-10-25T19:42:00-07:00",
+      "received_at": "2026-10-25T19:42:00-07:00",
+      "read_by": [
+        "person-clara",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-clara-oct25-2",
+      "account_id": "messages-clara",
+      "created_at": "2026-10-25T19:46:00-07:00",
+      "updated_at": "2026-10-25T19:46:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-25T19:46:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-clara",
+      "text": "Oh my gosh congratulations!! Count me in 100% \u2014 I'll keep Saturday November 21 8:00 AM-10:15 AM reserved to drive you and won't mention a word to anyone.",
+      "sent_at": "2026-10-25T19:46:00-07:00",
+      "received_at": "2026-10-25T19:46:00-07:00",
+      "read_by": [
+        "person-clara"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    }
+  ]
+}

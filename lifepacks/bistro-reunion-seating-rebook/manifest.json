@@ -182,7 +182,7 @@
     "tasks/bistro-reunion-seating-rebook/tests/rubrics.yaml": "3ef026d49c6abb96fb549b0f2210cb892688f35e770f16245873ecbb1cf92d73",
     "tasks/bistro-reunion-seating-rebook/tests/rules.json": "f5ce5d8b2b8116a7d3448345769042bcdd1db6d87b8059b67be887a7822bdba4",
     "tasks/bistro-reunion-seating-rebook/tests/test.sh": "f5e4e8cf4c3e2ad2b8dd83f8c59434b9b588156ff714ceec89b97e53032c48b6",
-    "tasks/bistro-reunion-seating-rebook/tests/test_outcomes.cjs": "ee2040fc8f42e1ea33618a4bdf6bdc4017f60c7422b98aab626000d71cfe534f",
+    "tasks/bistro-reunion-seating-rebook/tests/test_outcomes.cjs": "92258f889f4b6d33752d93c557c12993689fb702e893e1a2e7797aa14150556c",
     "tasks/bistro-reunion-seating-rebook/tests/unit.test.cjs": "dbb31dfbfc404bbb666a78fb63540454e52c260310882898b9443602e2dc5e4e"
   }
 }

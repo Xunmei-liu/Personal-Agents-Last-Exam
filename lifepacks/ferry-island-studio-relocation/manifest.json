@@ -184,7 +184,7 @@
     "tasks/ferry-island-studio-relocation/tests/rubrics.yaml": "04467ce820a061da114c7c53f8182578cb26adff4941cd8e56aa4b5f2c0f16ce",
     "tasks/ferry-island-studio-relocation/tests/rules.json": "6314f45cc18ec63a19a648c7286e42d89900b82f8ee0a247166653df1c696aac",
     "tasks/ferry-island-studio-relocation/tests/test.sh": "f5e4e8cf4c3e2ad2b8dd83f8c59434b9b588156ff714ceec89b97e53032c48b6",
-    "tasks/ferry-island-studio-relocation/tests/test_outcomes.cjs": "89cef614c5b3079c808f99e0bae841379bcdb1231297186d78bc17d962a6e9b5",
+    "tasks/ferry-island-studio-relocation/tests/test_outcomes.cjs": "dc90efb695f183a3f6c1b278319887b993fa581b899117df6540d829cb28310e",
     "tasks/ferry-island-studio-relocation/tests/unit.test.cjs": "8a20aedd436702b960a82490c3ec9e83274229d8e96631a8b3e3d665fda2157a"
   }
 }

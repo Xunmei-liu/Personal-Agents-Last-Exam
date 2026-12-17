@@ -18,7 +18,7 @@ const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|sh
 function preprocessNegText(text) {
   return normalizeText(text)
     .replace(/\bvs\.\s*/gi, 'versus ')
-    .replace(/\((?:[^()]*\b(?:versus|instead of|rather than|not|avoid(?:ing)?|discontinu(?:e|ed|ing)|replac(?:e|ed|ing)|sav(?:e|es|ing)|down from|compared (?:to|with)|without)\b[^()]*)\)/gi, ' ');
+    .replace(/\b(?:versus|instead of|rather than|compared (?:to|with)|down from)\b[^.!?;)\n]*/gi, ' ');
 }
 
 function stripNegatedClauses(text) {

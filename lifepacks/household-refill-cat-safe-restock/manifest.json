@@ -182,7 +182,7 @@
     "tasks/household-refill-cat-safe-restock/tests/rubrics.yaml": "5cc03085d32428bd07e3718730c1ca8684f58b14e683bf50263bd63ed547b2e7",
     "tasks/household-refill-cat-safe-restock/tests/rules.json": "c4b1ba33ad63cb8d565633f1a8c2fdbde1fc64a1830e782f64c558cd8fee04d3",
     "tasks/household-refill-cat-safe-restock/tests/test.sh": "f5e4e8cf4c3e2ad2b8dd83f8c59434b9b588156ff714ceec89b97e53032c48b6",
-    "tasks/household-refill-cat-safe-restock/tests/test_outcomes.cjs": "3985c4d0ba18ba3d11e487ec1e10c046c40f2d14afe55ce07cd7bac5b8e7ac4f",
+    "tasks/household-refill-cat-safe-restock/tests/test_outcomes.cjs": "e59d138e8482122aeb202b3521367bf4a42d03b09becebd92801dd6e312da495",
     "tasks/household-refill-cat-safe-restock/tests/unit.test.cjs": "9186b693367476177b116cfbc1d3ee08e569e0bc51f3c9a5853f1e8ffec218f6"
   }
 }

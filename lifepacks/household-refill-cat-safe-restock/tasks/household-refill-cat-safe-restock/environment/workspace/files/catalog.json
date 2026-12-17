@@ -6,7 +6,7 @@
   "assets": [
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-01-2025-xcel-energy-winter-summary",
+      "asset_id": "doc-01-2025-furnace-burner-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -19,7 +19,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-doc-01-2025-xcel-energy-winter-summary"
+          "object_id": "file-doc-01-2025-furnace-burner-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -28,12 +28,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-01-2025-xcel-energy-winter-summary.txt",
+        "path": "assets/doc-01-2025-furnace-burner-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1533,
-        "sha256": "1e048f14349f2dc4c049ad260db1d1c78272853299e9812602a6a20856089df8"
+        "bytes": 1948,
+        "sha256": "f36f01b62f8e5525f84d6ad12ddaa3cf0c12c2e91978987d224ad8c96a25a05c"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -53,7 +53,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-02-2025-denver-water-meter-notice",
+      "asset_id": "doc-02-2025-kitchen-dishwasher-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -66,7 +66,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-doc-02-2025-denver-water-meter-notice"
+          "object_id": "file-doc-02-2025-kitchen-dishwasher-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -75,12 +75,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-02-2025-denver-water-meter-notice.txt",
+        "path": "assets/doc-02-2025-kitchen-dishwasher-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 814,
-        "sha256": "24e55f53768531aa7be1049470029ef1f5353763d70f18ac0c6130621fd40e58"
+        "bytes": 833,
+        "sha256": "fd5ade7e09727d13bcf3204920e9f6653399eecc9a9cfc04e0194d516c6252ee"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -126,8 +126,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1521,
-        "sha256": "b7c3d18c22518ddfbdc7c34adf1e0d31a6bfb9c855f39cdbe8272438e12628aa"
+        "bytes": 1895,
+        "sha256": "d5b38f41efb73a0c83e58116402090a7cc7a70d5e34c45e8a7298de4db15d2c3"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -147,7 +147,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-04-2025-vision-exam-eob-may",
+      "asset_id": "doc-04-2025-refrigerator-compressor-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -160,7 +160,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-doc-04-2025-vision-exam-eob-may"
+          "object_id": "file-doc-04-2025-refrigerator-compressor-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -169,12 +169,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-04-2025-vision-exam-eob-may.txt",
+        "path": "assets/doc-04-2025-refrigerator-compressor-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 796,
-        "sha256": "6ffd2e9c4af9567367bbd9a1552e1eafaad7dd125f8e316d150fb35dba7f8f70"
+        "bytes": 849,
+        "sha256": "823c6f5ed312542707237bd18dc8dec3eff74edf76146f983a5ce4bc70a3a66e"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -220,8 +220,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1504,
-        "sha256": "398917d087c1bc732c763528f503dfad0254021b18d25560ab9253ffbc1ae82f"
+        "bytes": 1878,
+        "sha256": "91b180770effb0a5d76410ce77c3bcff4af12e16f65d6a2e57d53fd251dbd6e9"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -241,7 +241,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-06-2025-appliance-washer-warranty",
+      "asset_id": "doc-06-2025-washer-dryer-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -254,7 +254,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-doc-06-2025-appliance-washer-warranty"
+          "object_id": "file-doc-06-2025-washer-dryer-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -263,12 +263,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-06-2025-appliance-washer-warranty.txt",
+        "path": "assets/doc-06-2025-washer-dryer-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 804,
-        "sha256": "2125b7480b77a2d901b9f9caf51ebd5b000ab38cc8e049edab3ee3d2d52a1fa3"
+        "bytes": 809,
+        "sha256": "7386470a985d71290c7bdb7adbd98ff7ea6c4e7b4b96b6a8524bcce358c9f121"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -288,7 +288,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-07-2025-dental-cleaning-eob-aug",
+      "asset_id": "doc-07-2025-sump-pump-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -301,7 +301,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-doc-07-2025-dental-cleaning-eob-aug"
+          "object_id": "file-doc-07-2025-sump-pump-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -310,12 +310,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-07-2025-dental-cleaning-eob-aug.txt",
+        "path": "assets/doc-07-2025-sump-pump-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1487,
-        "sha256": "3b5703464f0f1fb08940241cc450f19947ce291b1f1ed0ac61b3fc9495603b79"
+        "bytes": 1871,
+        "sha256": "87386b901c53df7f82f4bd8bba31ec59bd0157f7201f3f5e9289b01aca23541b"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -408,8 +408,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1497,
-        "sha256": "855a4c537769293e46d3314a06ca444cffd9e121a2870e624097940d08b11f94"
+        "bytes": 1871,
+        "sha256": "7d90c619a086b81f6c548f93dee7e6cabff4c4e64d8eb61921c3c0120e9781a2"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -429,7 +429,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-10-2025-flu-and-tdap-immunization",
+      "asset_id": "doc-10-2025-storm-door-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -442,7 +442,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-doc-10-2025-flu-and-tdap-immunization"
+          "object_id": "file-doc-10-2025-storm-door-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -451,12 +451,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-10-2025-flu-and-tdap-immunization.txt",
+        "path": "assets/doc-10-2025-storm-door-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 804,
-        "sha256": "99d87d216076e6e9f33593a1fa8a5191530897e9f63f7aa6318d17e805a7a583"
+        "bytes": 809,
+        "sha256": "ea4cc3bb32e7a76fb3760ef85f3b1546d660051ca79e95343fe71a676190e4d8"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -502,8 +502,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1507,
-        "sha256": "fb936b39aae16c171d3c9d09c88fb338cbc5791ae90dfa02645f2342e29dbddd"
+        "bytes": 1881,
+        "sha256": "ef2014dc28f4582ecceb00824956c9bffff572d1d4ca05eb3f6b3c980ec19bf5"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -596,8 +596,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1476,
-        "sha256": "f80628833b88472ecd7536af3bc91830dff855f35f279b128a46a57bfcca0303"
+        "bytes": 1850,
+        "sha256": "65ac47e1f77ac9b7074b5cd9a7947493fa51d0f854d6e53cbea5b4e49bc4faed"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -690,8 +690,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1518,
-        "sha256": "b7867d66539c9cf85f605b49ce5cf488c090664baf2bb17d31fa70b03570b717"
+        "bytes": 1892,
+        "sha256": "68e0ca20166871c7e1b43cdc73822f16c5344287e818c2501c98148a0592d05b"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -784,8 +784,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1487,
-        "sha256": "8fe7971857202f03fab4249ed5f7abcf0d5122f4bfac97f9d52f6d6a670a5a5b"
+        "bytes": 1861,
+        "sha256": "689bb9501bc5278501f48eb2171a1ada31ba5506c806888b4f9a638fecf1862f"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -878,8 +878,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1485,
-        "sha256": "c4e2e02ac563d34936cafe454ad9a4ded3cab1842460b90a0ba85a1e5a7ca603"
+        "bytes": 1859,
+        "sha256": "215cb2826a6a21609ec6f9b0df21c22c25c2554d6346cceef5fe915cbddcbd33"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -972,8 +972,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1490,
-        "sha256": "2c08e468de84bb423c70366c8959e3d69c92b6fb210b8ab6ab19cd053b7d25bd"
+        "bytes": 1864,
+        "sha256": "c9af648e5b072d092f5d1ee094d4f3898d3eaccf7b6c0d8ce008454e063d6cd9"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1066,8 +1066,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1494,
-        "sha256": "827b4a0593e08971686565076c258a04b5dcf7c5260374d20d4f2438a3e4e673"
+        "bytes": 1868,
+        "sha256": "3bf58ac2bf947f209fcc9fce9c3d722b54171135e18e4a64f3013ab79fe0b56d"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1160,8 +1160,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1486,
-        "sha256": "657297b39aa8ea1269f5983c7bcb90dcd288da1459c5727c60809033b8f6ddd1"
+        "bytes": 1860,
+        "sha256": "30353169d204511d3017528e6cfffe5127ecea17c4e91c4ac668b145dcb381e9"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1254,8 +1254,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1492,
-        "sha256": "3f8dec5d46745def4778428428ed2bcf6b4096fb12802146119269ef7646f850"
+        "bytes": 1866,
+        "sha256": "29d75c05ec2a07dd70e57c14ae17bb28a644d945302cf77796e1da31654b078c"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1348,8 +1348,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1494,
-        "sha256": "f5f117cf371c2e0d53d5d084be1c6df7819e085ca343dcc8455c898aa4b00c2d"
+        "bytes": 1868,
+        "sha256": "3dd57d223bdbec9c84eb780388de7fc60df608ec4df1de42c3807bbdbbbc89d5"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1442,8 +1442,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1507,
-        "sha256": "678e6126c01f9857e13cc078135a022e610cadc8f9884ec7a8d2ada0e619b482"
+        "bytes": 1881,
+        "sha256": "eed487076e7f4717d02de382c39d32eb631c92fbdcdd76bc17cb59a7efe891cf"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1536,8 +1536,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1477,
-        "sha256": "d1377d01a814765ad9a0efaaade6ab42769bb79c1e87a0f2cf0f7e55a9cb25f0"
+        "bytes": 1851,
+        "sha256": "9eae56383003ad58b1d824d90ac029eb11d6633d2ef0ed2bbe2fecca81b1b026"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1630,8 +1630,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1493,
-        "sha256": "02cf7f6783758307c1e05d463e7cd410662ed8849a03ba81e40abf10f00773b7"
+        "bytes": 1867,
+        "sha256": "961f7d4d14be696d5a730299a6ecabbf9cf3ad49bc19c4fd46cb9431138d0ba6"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1724,8 +1724,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1486,
-        "sha256": "6723e4fe8117991b24a5918ce4d71ddb965008395515aac022ff92e0dc6bcd3c"
+        "bytes": 1860,
+        "sha256": "074587b2899bc7ee7fd8d0e02e7675298037a383d36fd5ee4777b181dc8545bf"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1818,8 +1818,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1507,
-        "sha256": "542a74943520d89012d1f8d6bddc92d9a6d29cf4a5ca2e566d4958f81f2dbd74"
+        "bytes": 1881,
+        "sha256": "b6336ede3cc51acd6f6c20cb1e035b19584558409d0dcced80c4d5be23952a69"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1912,8 +1912,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1478,
-        "sha256": "40d337ac4f6f738264016ddbe2970eb266c9cb233e2853ab9803555e82135020"
+        "bytes": 1852,
+        "sha256": "5a7adb94dc45ad5a77af4a207da0ea493f416ae4b832a7e38a9bbf227034ff74"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -2006,8 +2006,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1469,
-        "sha256": "522f3d3f41ba9cc3b38a739615fe2273769557f4fbebc2ea7c63def65adf977c"
+        "bytes": 1843,
+        "sha256": "b17f8949fc3470fb135de918cc7bc9674511e9ecac7ade7add54d65d618fb2cd"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -2100,8 +2100,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1474,
-        "sha256": "8e0c3b7108fcf34acde7ac80941e27ce9430166349f4d09991fd7fb0f59de2cf"
+        "bytes": 1848,
+        "sha256": "ade2d6b3d05ed39af3db8488912245595e802d56712fc8c9cbcf5d2d2f69e2e0"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -2194,8 +2194,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1491,
-        "sha256": "85fa440415b6b34bf3266895a53fff06574874caf8ece27b85dc346e1509b0e6"
+        "bytes": 1865,
+        "sha256": "20131d81e7d4b66904dbfeca6bb64ade4851cbd8f957f1ba7ce132eb98ea6b41"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -2262,7 +2262,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "broadway-clinic-oct22-receipt",
+      "asset_id": "duplex-water-heater-warranty-2025",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -2275,7 +2275,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-broadway-clinic-oct22-receipt"
+          "object_id": "file-duplex-water-heater-warranty-2025"
         }
       ],
       "mime_type": "text/plain",
@@ -2284,12 +2284,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/broadway-clinic-oct22-receipt.txt",
+        "path": "assets/duplex-water-heater-warranty-2025.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1343,
-        "sha256": "75a45ae0a5d714bae3225d5cc75ef298077fae5fb5aae754d625208376a8f1fe"
+        "bytes": 1783,
+        "sha256": "2aa6623f9266f0a230a26fa3fa497b875bd55f02b011e841eab7447284559aac"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",

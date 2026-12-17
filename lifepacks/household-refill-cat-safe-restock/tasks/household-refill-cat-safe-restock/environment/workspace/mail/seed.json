@@ -1354,16 +1354,16 @@
       "attachments": []
     },
     {
-      "id": "m-mochi-adoption",
-      "thread_id": "thr-mochi-adoption",
+      "id": "m-washpark-cleanup-oct19",
+      "thread_id": "thr-washpark-cleanup",
       "account_id": "mail-gavin",
       "from": "adoptions@milehigh-paws.example",
       "to": [
         "gavin.kowalski@denver-duplex.example"
       ],
-      "subject": "Adoption Receipt \u2014 Indoor Cat Mochi (#MHP-2026-884)",
-      "body": "Congratulations Gavin Kowalski!\n\nThank you for completing adoption #MHP-2026-884 for Mochi (2-year-old domestic shorthair indoor cat) on October 19, 2026. Microchip registration and Denver county pet-tag paperwork have been filed.\n\nMile High Paws Shelter",
-      "received_at": "2026-10-19T14:25:00-06:00",
+      "subject": "Wash Park Autumn Volunteer Day Thank-You (#WP-2025-884)",
+      "body": "Thank you Gavin Kowalski for joining the South Pearl neighborhood park cleanup on October 19, 2025.\n\nDenver Neighborhood Volunteers",
+      "received_at": "2025-10-19T14:25:00-06:00",
       "folder": "archive",
       "read": true,
       "attachments": []
@@ -1384,15 +1384,15 @@
       "attachments": []
     },
     {
-      "id": "m-sent-nov09-cat-supplies",
+      "id": "m-sent-nov09-winter-supplies",
       "thread_id": "thr-nov-pool-split",
       "account_id": "mail-gavin",
       "from": "gavin.kowalski@denver-duplex.example",
       "to": [
         "caleb@denver-duplex.example"
       ],
-      "subject": "Re: November household pool \u2014 Mochi starter supplies (#FR-1109)",
-      "body": "Hey Caleb,\n\nJust logging Receipt #FR-1109: I paid $24.00 from our November household pool for Mochi's unscented litter and stainless water bowls. Remember to subtract that $24 from the $108 that was left on the Nov 1 pantry sheet.\n\nGavin",
+      "subject": "Re: November household pool \u2014 shared winter supplies (#FR-1109)",
+      "body": "Hey Caleb,\n\nJust logging Receipt #FR-1109: I paid $24.00 from our November household pool for shared duplex paper goods, trash liners, and replacement compost filters. Remember to subtract that $24 from the $108 that was left on the Nov 1 pantry sheet.\n\nGavin",
       "received_at": "2026-11-09T18:15:00-07:00",
       "folder": "sent",
       "read": true,

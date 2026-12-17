@@ -194,7 +194,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-05-2025-water-heater-warranty",
+      "asset_id": "doc-05-2025-crawlspace-sump-pump-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -207,7 +207,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-doc-05-2025-water-heater-warranty"
+          "object_id": "file-doc-05-2025-crawlspace-sump-pump-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -216,12 +216,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-05-2025-water-heater-warranty.txt",
+        "path": "assets/doc-05-2025-crawlspace-sump-pump-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1777,
-        "sha256": "da094722562ba329411174f7d5870512757bf31bdc1a65097b8625a1729aaaa8"
+        "bytes": 1758,
+        "sha256": "6c948efe56169691feeb00c5b2ec8c966178a1f9ca396b09705ec50f72045ed4"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -241,7 +241,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-06-2025-puget-sound-energy-summer-summary",
+      "asset_id": "doc-06-2025-refrigerator-compressor-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -254,7 +254,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-doc-06-2025-puget-sound-energy-summer-summary"
+          "object_id": "file-doc-06-2025-refrigerator-compressor-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -263,12 +263,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-06-2025-puget-sound-energy-summer-summary.txt",
+        "path": "assets/doc-06-2025-refrigerator-compressor-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1380,
-        "sha256": "130879074552cd59b25341876765368f2c707ea96e8125f5a9eafcbea1cd3dfb"
+        "bytes": 1367,
+        "sha256": "dbd30f27ce1eac265e04e0556b5925bce7134a667342b6703853f25aa28571a5"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -288,7 +288,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-07-2025-fairhaven-tire-rotation-receipt",
+      "asset_id": "doc-07-2025-washer-dryer-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -301,7 +301,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-doc-07-2025-fairhaven-tire-rotation-receipt"
+          "object_id": "file-doc-07-2025-washer-dryer-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -310,12 +310,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-07-2025-fairhaven-tire-rotation-receipt.txt",
+        "path": "assets/doc-07-2025-washer-dryer-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1819,
-        "sha256": "6eb67d46811d9cacc01cfd9f68db8d51183c0b97c6f5d07fcb90535a5f2242d9"
+        "bytes": 1737,
+        "sha256": "8ca413a04bde5a193384d781bb56015b89198b95572fb51a45407b19233fe2e7"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -382,7 +382,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-09-2025-gutter-and-roof-moss-service",
+      "asset_id": "doc-09-2025-storm-door-hardware-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -395,7 +395,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-doc-09-2025-gutter-and-roof-moss-service"
+          "object_id": "file-doc-09-2025-storm-door-hardware-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -404,12 +404,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-09-2025-gutter-and-roof-moss-service.txt",
+        "path": "assets/doc-09-2025-storm-door-hardware-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1770,
-        "sha256": "d9bbb414c07b0ecf36ac62f8862e118b8c4be50fa3ee522c890eeacb9577b6ac"
+        "bytes": 1761,
+        "sha256": "37212bcff1c9dc93ef16e2c9c8ca78c0e4344bb5553e7d4a957782d4b5c9f01a"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -2262,7 +2262,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "cascadia-mutual-policy-endorsement-2026",
+      "asset_id": "cottage-water-heater-warranty-2025",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -2275,7 +2275,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-cascadia-mutual-policy-endorsement-2026"
+          "object_id": "file-cottage-water-heater-warranty-2025"
         }
       ],
       "mime_type": "text/plain",
@@ -2284,12 +2284,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/cascadia-mutual-policy-endorsement-2026.txt",
+        "path": "assets/cottage-water-heater-warranty-2025.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1646,
-        "sha256": "bfb322527e7d227985b649059635367dbc60ddabaaabcb9dd8665cf0f553ff44"
+        "bytes": 1654,
+        "sha256": "368611ce3881958446f25f94b6815a140a5aa54e3a6e6740c1b426aeb8f04fec"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",

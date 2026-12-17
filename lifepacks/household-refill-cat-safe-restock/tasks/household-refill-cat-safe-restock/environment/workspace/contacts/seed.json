@@ -109,7 +109,7 @@
           "action": "seeded"
         }
       ],
-      "display_name": "Mile High Paws Shelter",
+      "display_name": "Mile High Neighborhood Desk",
       "person_id": "person-shelter",
       "emails": [
         "adoptions@milehigh-paws.example"
@@ -117,9 +117,9 @@
       "phones": [
         "303-555-0125"
       ],
-      "organization": "Mile High Paws",
+      "organization": "Denver Volunteers",
       "groups": [],
-      "notes": "Mochi adoption records.",
+      "notes": "Neighborhood park volunteer list.",
       "archived": false
     }
   ]

@@ -6,7 +6,7 @@
   "assets": [
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-01-2025-eversource-winter-electric",
+      "asset_id": "doc-01-2025-furnace-burner-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -19,7 +19,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-doc-01-2025-eversource-winter-electric"
+          "object_id": "file-doc-01-2025-furnace-burner-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -28,12 +28,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-01-2025-eversource-winter-electric.txt",
+        "path": "assets/doc-01-2025-furnace-burner-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1208,
-        "sha256": "2ac75474408105c043ac2131013f53c103c8a82e21601cf16a3d9d033e62f0ff"
+        "bytes": 1565,
+        "sha256": "ec096e24453a0c723045dfeafae4c9ae8f7bffc99cda5d6cce30f73d3c6d8b7f"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -53,7 +53,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-02-2025-mbta-charliecard-tax-log",
+      "asset_id": "doc-02-2025-dishwasher-tub-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -66,7 +66,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-doc-02-2025-mbta-charliecard-tax-log"
+          "object_id": "file-doc-02-2025-dishwasher-tub-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -75,12 +75,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-02-2025-mbta-charliecard-tax-log.txt",
+        "path": "assets/doc-02-2025-dishwasher-tub-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 793,
-        "sha256": "c25414ff105b0f569d1d5ff2b1ea2814dec7e8e1bd4bee1669c4c2b020df08ae"
+        "bytes": 801,
+        "sha256": "92ecd2b64ee536156c97055c2cb403309f20d2d4ae2dd1ac42f5efd924189287"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -126,8 +126,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1182,
-        "sha256": "c7b2b52ca564228732a4bfa688fd15eca32d5e86ae059efe64b6e3ffb29acc9f"
+        "bytes": 1495,
+        "sha256": "ccac891aa6b114f120c4e6eed9623ea1793036674ed3fee5fcf5fa481fe0cede"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -147,7 +147,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-04-2025-back-bay-dental-eob",
+      "asset_id": "doc-04-2025-refrigerator-compressor-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -160,7 +160,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-doc-04-2025-back-bay-dental-eob"
+          "object_id": "file-doc-04-2025-refrigerator-compressor-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -169,12 +169,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-04-2025-back-bay-dental-eob.txt",
+        "path": "assets/doc-04-2025-refrigerator-compressor-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 797,
-        "sha256": "c1cc4ebb6e62a393f22bee706c1671926507f120422344f6b66395d619b7dfcd"
+        "bytes": 816,
+        "sha256": "84f9883853b55364386e1345727576517e4a69633ccca4614cd20970db7ab9c8"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -220,8 +220,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1204,
-        "sha256": "60550ae94527c95b759e5def338d29c47f51ba1fa2bbfb7e1b7fc99ed3da9689"
+        "bytes": 1517,
+        "sha256": "fcfad8e47580238d231618fc047542613dfb806011ad18960ffa7191f374dc5e"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -288,7 +288,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-07-2025-starry-internet-billing",
+      "asset_id": "doc-07-2025-washer-dryer-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -301,7 +301,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-doc-07-2025-starry-internet-billing"
+          "object_id": "file-doc-07-2025-washer-dryer-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -310,12 +310,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-07-2025-starry-internet-billing.txt",
+        "path": "assets/doc-07-2025-washer-dryer-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1198,
-        "sha256": "9708ea7505294f85abd1f6825c59ab341b21269cd49d4040abbc41f174d1dba7"
+        "bytes": 1515,
+        "sha256": "6e060694d03b991f63bcb2c343610ecdc3d71b954eb6f92952938ea2fed7d235"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -408,8 +408,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1196,
-        "sha256": "b7652d46deaa65c8670a8fe1916094b82362868267741f8a16aeda51bb6b5c3f"
+        "bytes": 1509,
+        "sha256": "986870992c2d40f0346a2b7eb2e89780305254b14994c5557a7acc05e688e9d7"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -429,7 +429,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "doc-10-2025-boiler-radiator-valve-invoice",
+      "asset_id": "doc-10-2025-storm-door-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -442,7 +442,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-doc-10-2025-boiler-radiator-valve-invoice"
+          "object_id": "file-doc-10-2025-storm-door-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -451,12 +451,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/doc-10-2025-boiler-radiator-valve-invoice.txt",
+        "path": "assets/doc-10-2025-storm-door-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 791,
-        "sha256": "0c51c90de2684bfb638a33487580a19a46d883e7eb15cf8aa53c776b42d7ec0e"
+        "bytes": 815,
+        "sha256": "5783d25519ea155f48ffa213027ea786e5a14d04e9dbce3d61c465b439e58584"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -502,8 +502,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1194,
-        "sha256": "4d21e6fd28bd377375273d3eb4046ce54802b8a249ae4b585098816df9434081"
+        "bytes": 1507,
+        "sha256": "ec7d9f92bbcd2a4aa35f54c1d6e6010b98434e70f9a75a684e83fba4702c5739"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -596,8 +596,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1205,
-        "sha256": "e18da5b7af420264fa5f92e884fe6733aacb74c9f299ad0b3f8cd84665c00359"
+        "bytes": 1518,
+        "sha256": "6005429c586dd3762eb6d82f912483d08eff52c27c4c0a688f6861b0898616b6"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -690,8 +690,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1193,
-        "sha256": "49a6b44dc3cd0a494fab1e8d3e2b53b61b7a1f149c31ac975a4a57f6d2034538"
+        "bytes": 1506,
+        "sha256": "42d228939ba5edf9862938f1ce2899ad5addf0b94a03e3069b2a7602f8b9ffeb"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -784,8 +784,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1187,
-        "sha256": "829c156dc2c8dfd7aa3db021c3ab9e4ff7f1fe29b5a7cd5739accdab15c2d099"
+        "bytes": 1500,
+        "sha256": "30336d24bf0a09066e35461919521effffaf075dc8ec42821900544a2216ce5e"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -878,8 +878,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1227,
-        "sha256": "2063e35747811446a40198231b9401a3b442c69740459e58fe9a416dd3bf7801"
+        "bytes": 1540,
+        "sha256": "fb28ab792abb9032e040bad78482f22a562bb5d98b48855281ec9a1397c775ea"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -972,8 +972,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1208,
-        "sha256": "56c2bb5f4c16d0746b6daf09afb74ff957d72dea33f7476d6a7180fa921878f0"
+        "bytes": 1521,
+        "sha256": "54d0ec60d565d0b7d49b88356a141a778500e8d003c1fecb189e71253d706db7"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1066,8 +1066,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1210,
-        "sha256": "14358191e7297eeec0585c31e80c671697c2f2dd3e7f5182d453adf1a3cc1a29"
+        "bytes": 1523,
+        "sha256": "0ffca8fdcd1e690d400cae7aebc4f0aa79c121c2b596f2e697cf1eb05c3ebd45"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1160,8 +1160,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1204,
-        "sha256": "8028b98f4ef8a1f1398645e116376e106226ac6d7c6202cd9e4dcaa32d106574"
+        "bytes": 1517,
+        "sha256": "e8c157a1b99dc019fcc4d980bcb1bb3626e12ec2bddfae7054932aec4af23747"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1254,8 +1254,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1202,
-        "sha256": "00debcbb7a792804532b748e95fec4e959fa8081bddb39fb88a65d157a8b79bd"
+        "bytes": 1515,
+        "sha256": "288ae14ecd59771f77bd261d3809b1b252a831d5483cf63e774886a6cda2863d"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1348,8 +1348,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1200,
-        "sha256": "385336cf994dd7214830c96704fbb653de6733921079e352a05114a72f671e4f"
+        "bytes": 1513,
+        "sha256": "56d2ab927a2f4d68a3edf08c934927b1671b60e72b7e276b34dd7839f39c19e8"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1442,8 +1442,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1202,
-        "sha256": "2e338a011b4a9ae444183f0ab42e0560952b09c0e36af04d5ed4ccb364b78aa5"
+        "bytes": 1515,
+        "sha256": "75dcd2242665002b829193fa634f967c683fefff88c96eb1aa31610b5d071ed9"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1536,8 +1536,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1183,
-        "sha256": "eff228926d0f84f21519a7675827dfb30ef12a87fdc6e617416f1ed3e7e6ddec"
+        "bytes": 1496,
+        "sha256": "d88ef80f84c89bcc31581c2b7d2f45a597a211c843fba69be92f2ee984bea13e"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1630,8 +1630,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1201,
-        "sha256": "f3e1d106bb12ee17d185312d68e2e6f9b4c6bf7fa71121f425925c3f4d694cf3"
+        "bytes": 1514,
+        "sha256": "b186a3cf42feb61f6079771267cd0f1fb19636f3cc34101c2cd0b9909e28d119"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1724,8 +1724,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1177,
-        "sha256": "c909496f189889f0b25bf54ee82ffda0dd54b483d302e5bf8ef80c84e52f8cdb"
+        "bytes": 1490,
+        "sha256": "c76b02ca9fc5eb20c65a2dfa7a22a7a72459a81f01e7e30392da5c585b40aa4c"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1818,8 +1818,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1180,
-        "sha256": "c00ab58a7beb132d3154adc90004e15899929f9db3a9e1f62ced994890b6dee0"
+        "bytes": 1493,
+        "sha256": "c0924d6b9ea7abd8474374776de4abdefbecf4fd7f918938a8564a61f5c4fb39"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1912,8 +1912,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1186,
-        "sha256": "e30828230d79da0f468cea34bb12db2f0dedcd30e795fc8e52c3844d1202f929"
+        "bytes": 1499,
+        "sha256": "5bf8a6231ac0831ec19003d78c9c5c9cfcd29f00e88d0f674eafc61e678f2808"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -2006,8 +2006,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1187,
-        "sha256": "7dcee5806b67659569d8158fe3873d71e2468a55bec56c96f67b19a62297dcf9"
+        "bytes": 1500,
+        "sha256": "752bd6c6c177636821d6716914fc90d48f9602fe7a4d269f0f4f1328636624e5"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -2100,8 +2100,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1179,
-        "sha256": "b00579af5051f9a2d7e94e9b883f44b86a32f9284ee1686f08f5ae4223f100f8"
+        "bytes": 1492,
+        "sha256": "94d6f88114f98354d13e69d5744f54e6cd3fa44ffdbaab1c0c7b8580a3a0daf5"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -2194,8 +2194,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1178,
-        "sha256": "b0ea475854b9bd192a85af46c2d7a148b1f578c6dba798d2610785cbbf52414b"
+        "bytes": 1491,
+        "sha256": "43cbb6cc31ee0161b1fc9e273c37562d4b13e427ae4d3a4658e8ccb95acd7018"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -2262,7 +2262,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "back-bay-may-card-statement-2026",
+      "asset_id": "condo-water-heater-warranty-2025",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -2275,7 +2275,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-back-bay-may-card-statement-2026"
+          "object_id": "file-condo-water-heater-warranty-2025"
         }
       ],
       "mime_type": "text/plain",
@@ -2284,12 +2284,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/back-bay-may-card-statement-2026.txt",
+        "path": "assets/condo-water-heater-warranty-2025.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1158,
-        "sha256": "91b90c42e8afe502b0591b0d82531d7c3aecbc8c3d3fec9af2c7634c25ea9324"
+        "bytes": 1325,
+        "sha256": "28ae3c41e28f063e605556b3c83eaa78cd11c172568ee7a7f70ce85471dac0b3"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",

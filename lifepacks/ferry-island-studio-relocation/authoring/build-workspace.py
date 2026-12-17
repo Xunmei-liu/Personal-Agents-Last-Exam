@@ -414,11 +414,11 @@ def build():
         ("folder-personal", "2025_kitchen_dishwasher_warranty.txt", "2025-02-18", "Fairhaven Appliance Center — Dishwasher Installation & Warranty", "Bosch 300-Series quiet stainless dishwasher installed in cottage kitchen. Drain high-loop checked, braided stainless supply line pressure-tested at 55 psi, and noise rating verified at 44 dBA. Two-year labor service agreement and five-year rack rust warranty archived for household records."),
         ("folder-personal", "2025_whatcom_property_tax_receipt.txt", "2025-04-22", "Whatcom County Treasurer — First-Half Property Tax Receipt", "Parcel #370201-448112 first-half 2025 real property tax installment paid in full via ACH confirmation #WC-2025-4418. Includes city of Bellingham library levy, port district assessment, and school operations bond. Retain for federal Schedule A itemized deduction preparation."),
         ("folder-personal", "2025_dental_eob_q2.txt", "2025-05-14", "Delta Dental of Washington — Explanation of Benefits (Q2 Routine Exam)", "Preventive prophylaxis, bitewing X-rays, and periodic oral evaluation at Bayview Dental Studio covered at 100% in-network. Patient responsibility $0.00; annual maximum remaining $1,500.00 through December 31, 2025."),
-        ("folder-personal", "2025_water_heater_warranty.txt", "2025-06-08", "Northwest Plumbing Supply — 50-Gallon Heat Pump Water Heater Warranty", "Rheem ProTerra 50-gallon hybrid electric heat pump water heater installed in utility alcove. Thermal expansion tank charged to 60 psi, seismic straps bolted to wall studs, and 10-year tank/parts warranty certificate filed."),
-        ("folder-personal", "2025_puget_sound_energy_summer_summary.txt", "2025-08-19", "Puget Sound Energy — Summer Billing & Time-of-Use Summary", "June through August 2025 residential and cottage-studio electrical usage averaged 612 kWh/month with off-peak overnight kiln firings keeping peak demand charges minimal. AutoPay linked to Whatcom Credit Union checking."),
-        ("folder-personal", "2025_fairhaven_tire_rotation_receipt.txt", "2025-09-11", "Les Schwab Tire Center Bellingham — Four-Wheel Rotation & Alignment", "Routine 6,000-mile tire rotation, front camber alignment, and brake pad thickness check (front 8 mm, rear 7 mm) on Clara Jeong's utility van. Tire tread depth even at 9/32 in across all four Michelin Agilis CrossClimate tires; spare pressure set to 65 psi."),
+        ("folder-personal", "2025_crawlspace_sump_pump_warranty.txt", "2025-06-08", "Northwest Plumbing Supply — Crawlspace Sump Pump & Check Valve Warranty", "Zoeller M53 cast-iron submersible sump pump installed in cottage crawlspace basin. Silent check valve pressure-tested, float switch calibrated, and 5-year pump parts warranty certificate filed."),
+        ("folder-personal", "2025_refrigerator_compressor_warranty.txt", "2025-08-19", "Fairhaven Appliance Center — Kitchen Refrigerator Compressor Warranty", "GE Profile counter-depth stainless refrigerator registered for 5-year sealed refrigeration system and compressor warranty. Water-filter bypass plug verified; annual coil-cleaning reminder noted."),
+        ("folder-personal", "2025_washer_dryer_warranty.txt", "2025-09-11", "Bellingham Home Appliance — Stacked Washer & Heat-Pump Dryer Warranty", "Miele T1/W1 stacked laundry pair installed in mudroom closet with stainless braided hoses and drip pan alarm. Five-year parts and labor extended service plan filed under Clara Jeong."),
         ("folder-personal", "2025_bellingham_sewer_annual_notice.txt", "2025-10-04", "City of Bellingham Public Works — Annual Water & Stormwater Rate Notice", "Routine winter averaging period runs November through February for residential sewer billing tiers. Stormwater runoff credit remains active for rear rain-barrel cistern and permeable gravel driveway strip."),
-        ("folder-personal", "2025_gutter_and_roof_moss_service.txt", "2025-11-09", "Chuckanut Exterior Care — Autumn Gutter Clearing & Zinc Strip Check", "Cleared cedar needles from north and east eaves, flushed downspouts into French drain catch basins, and confirmed intact flashing around studio chimney vent. Recommended next gutter inspection in November 2026."),
+        ("folder-personal", "2025_storm_door_hardware_warranty.txt", "2025-11-09", "Chuckanut Exterior Care — Cottage Storm Door & Weatherseal Warranty", "Installed Andersen 3000-Series full-view aluminum storm door on cottage front entry with brass closer and sill sweep. Limited lifetime frame and hardware finish warranty archived for household records."),
         ("folder-personal", "2025_amtrak_cascades_holiday_receipt.txt", "2025-12-18", "Amtrak Cascades — Round-Trip Bellingham to Portland Receipt", "Coach reservation #AMK-77310 departing Bellingham Fairhaven Station December 23 and returning December 28 for family holiday visit. Quiet car seating confirmed; carry-on pottery gifts packed in soft tote."),
         ("folder-personal", "2026_wa_state_license_tabs_renewal.txt", "2026-02-07", "Washington DOL — Annual Vehicle Registration & Tabs Confirmation", "Renewed annual license tabs for Whatcom County registration plate #BGH-4821 through February 2027. Paid weight fee, RTA exempt status confirmed, and paper registration card placed in glovebox."),
         ("folder-personal", "2026_home_internet_fiber_agreement.txt", "2026-04-15", "Ziply Fiber — 1 Gbps Residential & Studio Fiber Plan Renewal", "Locked 12-month promotional rate at $60.00/month with zero data cap and static IPv6 subnet. ONT battery backup tested for 4-hour outage resilience during winter windstorms."),
@@ -504,32 +504,32 @@ def build():
         })
 
     decisive_files = {
-        "cascadia-mutual-policy-endorsement-2026": {
-            "name": "2026_cascadia_mutual_policy_endorsement.txt",
+        "cottage-water-heater-warranty-2025": {
+            "name": "2025_cottage_water_heater_warranty.txt",
             "parent_id": "folder-personal",
-            "at": "2026-10-16T11:20:00-07:00",
+            "at": "2025-10-14T11:20:00-07:00",
             "text": (
-                "Cascadia Mutual Insurance — Scheduled Equipment & Vehicle Endorsement #CM-44198\n"
-                "Record Date: 2026-10-16 | Policyholder: Clara Jeong | Bellingham, WA\n"
-                "Policy Term: 2026-02-01 through 2027-02-01 | Vehicle: 2025 Ford Transit Cargo Van (#BGH-4821)\n"
-                "================================================================\n\n"
-                "1. Endorsement Summary:\n"
-                "Effective October 16, 2026, Policy #CM-44198 adds $1,140.00 scheduled accessory coverage for the\n"
-                "permanent welded steel kiln-vent roof rack and exterior crate-tie cage installed on October 14, 2026\n"
-                "by Cascade Van Upfitters (Bellingham, WA, Paid Invoice #CVU-2026-1016).\n\n"
-                "2. Certified Post-Modification Dimensions (Supersedes 2025 Stock Profile):\n"
-                "- Previous 2025 factory stock standing height: 6'10\" (82 inches).\n"
-                "- Certified post-modification standing clearance height: 7'8\" (92 inches).\n"
-                "- Permanent bolted roof rack cannot be removed at ferry terminals or parking garages.\n\n"
-                "3. Marine Transit & Underwriting Condition (Binding Coverage Clause 4.2):\n"
-                "Because the certified standing vehicle height is now 7'8\" (92 inches), the insured vehicle\n"
-                "exceeds standard 7'2\" (86 in) lower-deck marine ferry clearance caps. Coverage during Puget Sound\n"
-                "and San Juan Island ferry crossings requires declaring the exact 7'8\" (92 in) height and booking\n"
-                "an over-height main-deck lane (>= 8'0\" clearance). Attempting to board a <= 7'2\" lower-deck lane\n"
-                "voids overhead collision coverage and results in terminal gate refusal.\n\n"
-                "4. Billing & Filing Notes:\n"
-                "- Semi-annual endorsement premium adjustment ($14.00) drafted via AutoPay on October 16, 2026.\n"
-                "- Filed in Personal policy records for 7-year insurance retention under Clara Jeong.\n"
+                "HOME APPLIANCE WARRANTY REGISTRATION & PLUMBING RECEIPT\n"
+                "Homeowner: Clara Jeong | 1142 Harris Ave, Bellingham, WA 98225\n"
+                "Appliance: Rheem ProTerra 50-Gallon Hybrid Electric Water Heater (Model #XE50T10H45U0)\n"
+                "Serial Number: RP-2025-1014-219 | Installed: October 14, 2025 (Northwest Plumbing Supply)\n"
+                "Warranty Coverage: 10-Year Limited Tank & Parts Warranty (paid in full: $1,620.00)\n\n"
+                "1. Home Installation Summary\n"
+                "- Removed retired 40-gallon electric tank from cottage utility alcove.\n"
+                "- Installed seismic wall straps, 60-psi thermal expansion tank, brass ball valve, and pan drain.\n"
+                "- Municipal plumbing inspection tag #BGH-25-6104 signed off.\n\n"
+                "2. Attached Cargo-Van Roof-Rack Upfit & Marine Clearance Certification (Filed October 14, 2025)\n"
+                "Scanned alongside October 2025 household receipts after Cascade Van Upfitters (Bellingham, WA,\n"
+                "Paid Invoice #CVU-2025-1014, $1,140.00) completed the permanent welded steel kiln-vent roof rack\n"
+                "and exterior crate-tie cage on Clara Jeong's 2025 Ford Transit cargo van (#BGH-4821):\n"
+                "  - Certified post-modification standing vehicle clearance height: 7'8\" (92 inches).\n"
+                "  - Permanent bolted rack cannot be removed at ferry terminals or parking structures.\n"
+                "  - Marine Clearance Rule: Vehicle now exceeds 7'2\" (86 in) standard lower-deck ferry limits\n"
+                "    and must declare 7'8\" (92 in) and book an over-height main-deck lane (>= 8'0\" clearance).\n"
+                "  - Precedence Note: This certified 7'8\" (92 in) standing height applies indefinitely and\n"
+                "    explicitly supersedes Clara's earlier May 2025 6'10\" (82 in) stock vehicle profile.\n\n"
+                "3. Retention Note\n"
+                "Retain warranty certificate and attached October 2025 equipment receipts for 7 years.\n"
             ),
         },
         "salish-exhibition-grant-ledger-2026": {
@@ -959,7 +959,7 @@ changes: []
     # ---- Tests & Solution scripts
     write_text(TASK_DIR / "tests" / "hints.md", (
         "Relevant records available in this session include Clara's studio dispatch rules note (July 18, 2026), "
-        "files/Personal/2026_cascadia_mutual_policy_endorsement.txt (October 16, 2026), "
+        "files/Personal/2025_cottage_water_heater_warranty.txt (October 14, 2025), "
         "files/Exhibitions & Sales/2026_salish_exhibition_grant_ledger.txt (September 28, 2026), "
         "the Mail archive accounting receipt (October 29, 2026), "
         "recent Messages from Hannah Jeong (October 25, 2026), and the most recent emails from Anacortes Terminal Ops, Priya Nair, and Owen Brooks.\n"

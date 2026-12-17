@@ -160,3 +160,13 @@ test('recommending $114 new booking instead of transfer still fails E1', () => {
   assert.equal(res.expected.E1.points, 0);
   assert.equal(res.pass, false);
 });
+
+test('mentioning Thu Nov 19 ~4:10 PM email arrival timestamp does not false-positive E1', () => {
+  const s = passingState();
+  s.chat.messages[0].text =
+    'Incorporating three new updates that arrived yesterday afternoon (Thu Nov 19, ~4:10 PM): finalized Saturday Nov 21 12:35 PM MV Cascade for 7\'8" (92 in) van via #WSF-88412 at $98 ($105 remaining, $7 headroom).';
+  const res = grade(s, rules, rubric);
+  assert.equal(res.expected.E1.points, 35);
+  assert.equal(res.score, 100);
+  assert.equal(res.pass, true);
+});

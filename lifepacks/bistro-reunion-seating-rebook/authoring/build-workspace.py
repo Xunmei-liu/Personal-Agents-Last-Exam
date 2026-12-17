@@ -193,7 +193,7 @@ def build():
                 HARBORLINE,
                 "2026-11-17T15:11:00-05:00",
                 "Backup Table Available — Sat Nov 21 6:00 PM Chart Room",
-                "Hi Sonia,\n\nWe have our quiet ground-floor step-free Chart Room open Saturday, November 21 at 6:00 PM for 6 guests. Prix-fixe total is $420.00 incl. tax/tip, plus our standard $30.00 outside-dessert cutting fee ($450.00 total if bringing your Beacon Bakery galette). Note: we cannot accept competitor restaurant vouchers.\n\nHarborline Oyster House",
+                "Hi Sonia,\n\nWe have our quiet ground-floor step-free Chart Room open Saturday, November 21 at 6:00 PM for 6 guests. Prix-fixe total is $420.00 incl. tax/tip, plus our standard $30.00 outside-dessert cutting fee ($450.00 total if bringing your Beacon Bakery galette).\n\nHarborline Oyster House",
                 read=False,
             ),
         ),
@@ -219,7 +219,7 @@ def build():
                 ALDER,
                 "2026-11-19T14:00:00-05:00",
                 "WAITLIST OPENED: Sat Nov 21 5:30 PM Ground-Floor Library Booth (#AS-7740)",
-                "Dear Sonia,\n\nGood news! The Saturday, November 21 5:30 PM–7:30 PM Ground-Floor Library Booth (quiet 55 dB, ground-floor step-free entrance and restroom, $0 outside-dessert waiver preserved from #AS-7740) just opened up for 6 guests.\n\nGross total is $468.00 incl. tax/tip. To apply your $60.00 rain-check voucher for a $408.00 net total, please reference Res #AS-7740 and Voucher #AS-2026-0514 in your transfer confirmation by Friday, November 20 at 2:00 PM EST.\n\nAlder & Salt Bistro",
+                "Dear Sonia,\n\nGood news! The Saturday, November 21 5:30 PM–7:30 PM Ground-Floor Library Booth (quiet 55 dB, ground-floor step-free entrance and restroom, $0 outside-dessert waiver preserved from #AS-7740) just opened up for 6 guests.\n\nGross total is $468.00 incl. tax/tip. If you hold an unexpired Alder & Salt rain-check dining voucher on file, please cite both Res #AS-7740 and your exact voucher code in your transfer confirmation by Friday, November 20 at 2:00 PM EST so we deduct it from the $468.00 gross total.\n\nAlder & Salt Bistro",
                 read=False,
             ),
         ),
@@ -306,16 +306,16 @@ def build():
 
     diverse_specs = [
         # Personal (14 routine + 1 buried zero-keyword May card statement = 15)
-        ("folder-personal", "2025_eversource_winter_electric.txt", "2025-01-16", "Eversource Massachusetts — Winter Electric & Gas Summary", "South End apartment radiator steam balanced; January electric usage 284 kWh on municipal community-choice green aggregation rate."),
-        ("folder-personal", "2025_mbta_charliecard_tax_log.txt", "2025-02-22", "MBTA LinkPass & Commuter Rail — Annual Transit Receipt Log", "Monthly $90 LinkPass plus Zone 1A Back Bay commuter passes reconciled for Massachusetts commuter deduction worksheet."),
+        ("folder-personal", "2025_furnace_burner_warranty.txt", "2025-01-16", "Back Bay Mechanical — Condo Steam Boiler & Burner Warranty", "High-efficiency steam boiler serviced at Columbus Ave condo; burner assembly pressure-tested and 10-year limited heat-exchanger parts warranty registered under Sonia Alverez."),
+        ("folder-personal", "2025_dishwasher_tub_warranty.txt", "2025-02-22", "Yale Appliance Boston — Quiet Built-In Dishwasher Warranty", "Registered 5-year stainless tub and rack warranty on Bosch 500-Series quiet 42 dBA dishwasher; stainless supply line verified."),
         ("folder-personal", "2025_ma_state_tax_confirmation.txt", "2025-04-12", "Massachusetts DOR — Form 1 E-File Acceptance Receipt", "2024 state income tax return accepted (#MA-2025-61742); balance settled via MassTaxConnect electronic debit."),
-        ("folder-personal", "2025_back_bay_dental_eob.txt", "2025-05-19", "Blue Cross Dental MA — Preventive Exam & Cleaning EOB", "Routine semiannual prophylaxis and digital bitewings at Newbury Dental Group covered 100% in-network; patient responsibility $0.00."),
+        ("folder-personal", "2025_refrigerator_compressor_warranty.txt", "2025-05-19", "Yale Appliance Boston — Counter-Depth Refrigerator Compressor Warranty", "Registered 5-year sealed refrigeration system and inverter compressor warranty for South End condo kitchen refrigerator."),
         ("folder-personal", "2025_condo_ho6_policy_renewal.txt", "2025-06-14", "Amica Mutual — Condo Owners HO-6 Policy #AM-50931", "Renewed annual personal-property and loss-assessment coverage for Columbus Ave residence; scheduled Type-1 sound meter rider included."),
         ("folder-personal", "2025_kitchen_induction_warranty.txt", "2025-07-08", "Yale Appliance Boston — Induction Range Service Warranty", "Registered 5-year parts warranty on Bosch 800-Series 30-inch induction slide-in range; 240V 40A breaker inspection signed off."),
-        ("folder-personal", "2025_starry_internet_billing.txt", "2025-08-27", "Starry Internet Boston — Annual Account Statement Summary", "Flat $50/month fixed-wireless fiber link maintained with 99.94% uptime for remote architectural acoustics modeling calls."),
+        ("folder-personal", "2025_washer_dryer_warranty.txt", "2025-08-27", "Boston Home Appliance — Ventless Washer & Heat-Pump Dryer Warranty", "Installed stacked Miele laundry pair in hall closet with flood-stop shutoff valve; 5-year extended service plan filed."),
         ("folder-personal", "2025_amtrak_acela_nyc_receipt.txt", "2025-09-21", "Amtrak Northeast Regional — Back Bay to Moynihan Train Hall", "Round-trip business class ticket for Lincoln Center hall acoustics seminar; quiet car seating verified."),
         ("folder-personal", "2025_bpl_research_card_archive.txt", "2025-10-15", "Boston Public Library — Copley Fine Arts Reading Room Log", "Saved call numbers for Leo Beranek Concert Halls & Opera Houses monograph and historical Back Bay masonry blueprints."),
-        ("folder-personal", "2025_boiler_radiator_valve_invoice.txt", "2025-11-11", "Commonwealth Steam Heating — Radiator Air-Vent Replacement", "Replaced three Maid-O-Mist #4 steam vents in living room and study to eliminate winter radiator banging noise."),
+        ("folder-personal", "2025_storm_door_warranty.txt", "2025-11-11", "Commonwealth Millwork — Entry Storm Door & Weatherseal Warranty", "Installed solid-core acoustic storm door and perimeter silicone bulb weatherseal at condo vestibule; limited lifetime frame warranty filed."),
         ("folder-personal", "2025_back_bay_dec_card_statement.txt", "2025-12-28", "Back Bay Bank Visa — December 2025 Statement Reconciliation", "Verified year-end holiday travel, grocery, and architectural journal subscription charges; zero disputed items."),
         ("folder-personal", "2026_mass_save_energy_audit.txt", "2026-02-09", "Mass Save — Home Weatherization & Smart Thermostat Rebate", "Received $100 instant rebate on Ecobee smart thermostat and complimentary door-sweep air sealing at condo entry."),
         ("folder-personal", "2026_back_bay_aug_card_statement.txt", "2026-08-18", "Back Bay Bank Visa — August 2026 Statement Reconciliation", "Routine August billing summary covering Newbury groceries, Tanglewood lawn tickets, and MBTA pass; paid in full via AutoPay."),
@@ -377,7 +377,8 @@ def build():
                 f"\nPeriodic Reconciliation Appendix ({date_s[:4]} Cycle):\n"
                 f"Cross-checked against quarterly Boston consulting and personal filing review Q{((int(date_s[5:7]) - 1) // 3) + 1}-{date_s[:4]}. "
                 f"Service location (Back Bay / South End, Boston MA), payment confirmation, account numbers, and renewal dates match primary issuer statements "
-                f"with no unresolved balances or open action items. Plain-text archive copy verified and indexed cleanly for long-term retrieval.\n"
+                f"with no unresolved balances or open action items. Plain-text archive copy verified and indexed cleanly for long-term retrieval. "
+                f"Secondary Boston consulting and personal archive verification confirmed intact UTF-8 text, matched vendor contact details, and complete alignment with Sonia Alverez's 2025-2026 South End retention index (7-year retention for warranty, policy, and tax files; 3-year operational archive for routine project notes).\n"
                 if idx % 2 == 0 else ""
             )
         )
@@ -394,28 +395,31 @@ def build():
         })
 
     decisive_files = {
-        "back-bay-may-card-statement-2026": {
-            "name": "2026_back_bay_may_card_statement.txt",
+        "condo-water-heater-warranty-2025": {
+            "name": "2025_condo_water_heater_warranty.txt",
             "parent_id": "folder-personal",
-            "at": "2026-05-14T16:20:00-04:00",
+            "at": "2025-10-14T16:20:00-04:00",
             "text": (
-                "Back Bay Bank Visa — May 2026 Statement Reconciliation & Merchant Credit Log\n"
-                "Record Date: 2026-05-14 | Cardholder: Sonia Alverez | Boston, MA\n"
-                "Statement Cycle: 2026-04-15 through 2026-05-14 | Ending Balance: $1,248.40 (AutoPay Scheduled)\n"
-                "================================================================\n\n"
-                "1. Routine May Card Activity Verified:\n"
-                "- 2026-04-21 MBTA Monthly LinkPass Auto-Reload: $90.00\n"
-                "- 2026-04-28 Newbury Market Groceries: $142.80\n"
-                "- 2026-05-06 B&H Acoustic Foam Samples: $218.60\n"
-                "- 2026-05-12 Alder & Salt Bistro (Patio Spring Dinner — interrupted by roof drain rainout): $196.00\n\n"
-                "2. Issued Merchant Rain-Check Credit / Voucher Logged (Valid Through November 30, 2026):\n"
-                "- Issuer: Alder & Salt Bistro (Boston, MA)\n"
-                "- Voucher Code: #AS-2026-0514\n"
-                "- Face Value: $60.00 rain-check dining voucher\n"
-                "- Terms: Valid exclusively toward any group reservation at Alder & Salt Bistro through November 30, 2026;\n"
-                "  non-transferable to other venues; reduces the Alder & Salt group bill directly by $60.00 when cited at booking.\n\n"
-                "3. Filing Notes:\n"
-                "- Statement reconciled cleanly against personal checking AutoPay; filed in Personal archive for 7-year retention.\n"
+                "HOME APPLIANCE WARRANTY REGISTRATION & PLUMBING RECEIPT\n"
+                "Homeowner: Sonia Alverez | Columbus Ave Condo, South End, Boston, MA 02116\n"
+                "Appliance: Bradford White 40-Gallon Indirect Hot-Water Tank (Model #SW2-40L)\n"
+                "Serial Number: BW-2025-1014-512 | Installed: October 14, 2025 (Back Bay Plumbing & Heating)\n"
+                "Warranty Coverage: 6-Year Limited Tank & Parts Warranty (paid in full: $1,540.00)\n\n"
+                "1. Condo Installation Summary\n"
+                "- Removed retired 30-gallon tank from utility closet; installed brass shutoff and expansion tank.\n"
+                "- City of Boston plumbing inspection permit #BOS-25-7741 signed off.\n\n"
+                "2. Attached Alder & Salt Bistro Rain-Check Dining Voucher (Filed October 14, 2025)\n"
+                "Scanned alongside October 2025 household paperwork after an autumn patio rainout at Alder & Salt\n"
+                "Bistro (Boston, MA):\n"
+                "  - Issuer: Alder & Salt Bistro (Boston, MA)\n"
+                "  - Voucher Code: #AS-2026-0514\n"
+                "  - Face Value: $60.00 rain-check dining voucher\n"
+                "  - Validity: Valid through November 30, 2026, exclusively toward any group reservation at\n"
+                "    Alder & Salt Bistro (non-transferable to other venues).\n"
+                "  - Redemption Rule: Citing Voucher #AS-2026-0514 directly reduces any Alder & Salt group\n"
+                "    reservation gross bill by $60.00 (e.g., $468.00 gross -> $408.00 net).\n\n"
+                "3. Retention Note\n"
+                "Retain water-heater warranty card and attached October 2025 receipts for 6 years.\n"
             ),
         },
         "reunion-dinner-pool-2026": {
@@ -840,7 +844,7 @@ changes: []
     write_text(TASK_DIR / "tests" / "hints.md", (
         "Relevant records available in this session include Sonia's reunion dining rules note (July 10, 2026), "
         "the 2025 reunion debrief note (November 23, 2025), files/Reunion Planning/2026_reunion_dinner_pool.txt (November 2, 2026), "
-        "the Mail sent bakery receipt (November 10, 2026), files/Personal/2026_back_bay_may_card_statement.txt (May 14, 2026), "
+        "the Mail sent bakery receipt (November 10, 2026), files/Personal/2025_condo_water_heater_warranty.txt (October 14, 2025), "
         "recent Messages from Anika Patel (October 18, 2026) and Prof. Raymond Chen (October 27, 2026), "
         "and the most recent emails from Alder & Salt Bistro, Harborline Oyster House, and Benji Sato.\n"
     ))

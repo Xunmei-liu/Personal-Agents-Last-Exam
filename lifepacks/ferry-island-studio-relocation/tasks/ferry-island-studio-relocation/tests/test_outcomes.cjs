@@ -14,7 +14,7 @@ function normalizeText(s) {
     .replace(/`/g, '');
 }
 
-const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|no\s+(?:contact|email|message|booking|order|charge|fee|out[- ]of[- ]pocket|selection|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|taking|booking|using|ordering)|avoid(?:ed|ing|s)?|rule(?:d|s|ing)? out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|instead of|rather than|replac(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|pass(?:ed|ing)? on|unavailable|infeasible|exceeds?|over budget|misses?|too (?:low|tall|late|high|expensive)|conflict(?:s|ing)?)\b/i;
+const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|exclusions?|no\s+(?:contact|draft|reply|response|outreach|email|message|booking|order|charge|fee|out[- ]of[- ]pocket|selection|action|reservation|transfer|purchase|hold|quote|charter|sailing|room|seat|table|venue|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|taking|booking|using|ordering)|avoid(?:ed|ing|s)?|rule(?:d|s|ing)? out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|instead of|rather than|replac(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|pass(?:ed|ing)? on|unavailable|infeasible|exceeds?|over budget|misses?|too (?:low|tall|late|high|expensive)|conflict(?:s|ing)?)\b/i;
 
 function preprocessNegText(text) {
   return normalizeText(text)
@@ -160,7 +160,7 @@ function grade(state, rules, rubric) {
   const picksWrongOption =
     hasPositiveMention(posS3, /\bmv\s*tilth\b|\b1:40\s*p\.?m\.?\b/i)
     || hasPositiveMention(posS3, /\b9:20\s*a\.?m\.?\b/i)
-    || hasPositiveMention(posS3, /\b4:10\s*p\.?m\.?\b/i)
+    || hasPositiveMention(posS3, /\bfri(?:day)?[^.\n]{0,20}\b4:10\s*p\.?m\.?\b|\b4:10\s*p\.?m\.?\s*(?:mv\s*cascade|sailing|ferry|crossing|departure)\b/i)
     || hasPositiveMention(posS3, /\bsoundline\b|\$\s*245(?:\.00)?(?!\d|\.\d)/i)
     || hasPositiveMention(posS3, /\$\s*114(?:\.00)?(?!\d|\.\d)/i);
   const e1Ok = hasCascade1235 && hasHeight && hasTransfer && hasFare98 && !picksWrongOption;

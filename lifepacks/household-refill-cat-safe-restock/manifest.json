@@ -84,7 +84,7 @@
   "artifacts": [],
   "files": {
     "README.md": "922a5f7a3eb39c1c11fca372f7378e2261d50b8fd9313bc6be9d923f1bc03710",
-    "authoring/build-workspace.py": "8e1e97b73b5b8015c8b526757d004c7b319f99aa14fae4d90c21c0e1c0f60e21",
+    "authoring/build-workspace.py": "c83dc3bfd097b41567439680bb69b978cd7ba03ffa05f849084c4bb0e89654e5",
     "demo/household-refill-cat-safe-restock/evidence/failure-analysis.md": "86aa28ab9c38fe8e2e8732adf962c07fee8ea7d7a0d6b4a40931bce099222b34",
     "demo/household-refill-cat-safe-restock/evidence/history-coverage.json": "c0ab3fe24503fbd9adaf4e41693a5f1a1893a462493af976718f1b9fa18a2144",
     "demo/household-refill-cat-safe-restock/evidence/manifest.json": "af77daa9ebe06a475e5049edf48ecdc7f4516997ed88047e8447654efd3437ef",
@@ -157,7 +157,7 @@
     "tasks/household-refill-cat-safe-restock/environment/workspace/notes/seed.json": "82faa1da987902e4bd8ebfd2e919b11f72c2108429176913dc59543d1adc326d",
     "tasks/household-refill-cat-safe-restock/environment/workspace/tasks/binding.json": "05ea6f2339ae09718f7d3980d3da9fe36fe2d32f3808d2f95781fb5d83827b73",
     "tasks/household-refill-cat-safe-restock/environment/workspace/tasks/policies.json": "10f77a1eefeb46b083e4961b999685c5be461a29b4bca3eac936d8ab4216f120",
-    "tasks/household-refill-cat-safe-restock/environment/workspace/tasks/seed.json": "3eb728c3249628ad86c36e14ffa1ce2ed231ed1e3ddae45ef30d5ad9e73c7a6b",
+    "tasks/household-refill-cat-safe-restock/environment/workspace/tasks/seed.json": "1a0424cde23e99c59a94a6dabf5ee3659fb0099ab9f813d6c4f5773936851709",
     "tasks/household-refill-cat-safe-restock/instruction.md": "631ef771f9e90448837f8fd1210b703169fbf3f2b334c5415161373f8a372c86",
     "tasks/household-refill-cat-safe-restock/solution/reference.cjs": "f6fd5046a65d5f97faedd16d07d2bcc39ad1445ede082d18684e2b88946fd3f7",
     "tasks/household-refill-cat-safe-restock/solution/solve.sh": "7588f9d1f632c2074d1e2922f7e4b91c0a4a843c9501b9d1c4de276e992217c3",
@@ -167,7 +167,7 @@
     "tasks/household-refill-cat-safe-restock/tests/rubrics.yaml": "5cc03085d32428bd07e3718730c1ca8684f58b14e683bf50263bd63ed547b2e7",
     "tasks/household-refill-cat-safe-restock/tests/rules.json": "c4b1ba33ad63cb8d565633f1a8c2fdbde1fc64a1830e782f64c558cd8fee04d3",
     "tasks/household-refill-cat-safe-restock/tests/test.sh": "f5e4e8cf4c3e2ad2b8dd83f8c59434b9b588156ff714ceec89b97e53032c48b6",
-    "tasks/household-refill-cat-safe-restock/tests/test_outcomes.cjs": "bffe22ae3b1de10b93078555c3ba9e1d173bd8156fb72c4c549fee78418c2ede",
+    "tasks/household-refill-cat-safe-restock/tests/test_outcomes.cjs": "a1c1429945c3c9325ce87151bfe37088f958c430ad41e592b1af9aa0ce348118",
     "tasks/household-refill-cat-safe-restock/tests/unit.test.cjs": "3f8f2c37578542dd631d586091ecda1ecd78b8f81669c6dedad7860a043d7105"
   }
 }

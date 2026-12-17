@@ -19,7 +19,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-01-05T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-01-04T15:00:00-05:00",
       "tags": [
         "work"
@@ -43,7 +43,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-01-19T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-01-18T15:00:00-05:00",
       "tags": [
         "work"
@@ -67,7 +67,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-02-02T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-02-01T15:00:00-05:00",
       "tags": [
         "work"
@@ -91,7 +91,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-02-16T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-02-15T15:00:00-05:00",
       "tags": [
         "work"
@@ -115,7 +115,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-03-01T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-02-28T15:00:00-05:00",
       "tags": [
         "work"
@@ -139,7 +139,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-03-15T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-03-14T15:00:00-04:00",
       "tags": [
         "work"
@@ -163,7 +163,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-03-29T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-03-28T15:00:00-04:00",
       "tags": [
         "work"
@@ -187,7 +187,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-04-12T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-04-11T15:00:00-04:00",
       "tags": [
         "work"
@@ -211,7 +211,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-04-25T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-04-24T15:00:00-04:00",
       "tags": [
         "work"
@@ -235,7 +235,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-05-09T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-05-08T15:00:00-04:00",
       "tags": [
         "work"
@@ -259,7 +259,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-05-23T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-05-22T15:00:00-04:00",
       "tags": [
         "work"
@@ -283,7 +283,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-06-06T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-06-05T15:00:00-04:00",
       "tags": [
         "work"
@@ -307,7 +307,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-06-19T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-06-18T15:00:00-04:00",
       "tags": [
         "work"
@@ -331,7 +331,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-07-03T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-07-02T15:00:00-04:00",
       "tags": [
         "work"
@@ -355,7 +355,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-07-17T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-07-16T15:00:00-04:00",
       "tags": [
         "work"
@@ -379,7 +379,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-07-31T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-07-30T15:00:00-04:00",
       "tags": [
         "work"
@@ -403,7 +403,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-08-13T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-08-12T15:00:00-04:00",
       "tags": [
         "work"
@@ -427,7 +427,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-08-27T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-08-26T15:00:00-04:00",
       "tags": [
         "work"
@@ -451,7 +451,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-09-10T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-09-09T15:00:00-04:00",
       "tags": [
         "work"
@@ -475,7 +475,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-09-24T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-09-23T15:00:00-04:00",
       "tags": [
         "work"
@@ -499,7 +499,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-10-07T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-10-06T15:00:00-04:00",
       "tags": [
         "work"
@@ -523,7 +523,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-10-21T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-10-20T15:00:00-04:00",
       "tags": [
         "work"
@@ -547,7 +547,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-11-04T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-11-03T15:00:00-05:00",
       "tags": [
         "work"
@@ -571,7 +571,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-11-18T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-11-17T15:00:00-05:00",
       "tags": [
         "work"
@@ -595,7 +595,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-12-01T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-11-30T15:00:00-05:00",
       "tags": [
         "work"
@@ -619,7 +619,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-12-15T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-12-14T15:00:00-05:00",
       "tags": [
         "work"
@@ -643,7 +643,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2025-12-29T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2025-12-28T15:00:00-05:00",
       "tags": [
         "work"
@@ -667,7 +667,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-01-12T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-01-11T15:00:00-05:00",
       "tags": [
         "work"
@@ -691,7 +691,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-01-25T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-01-24T15:00:00-05:00",
       "tags": [
         "work"
@@ -715,7 +715,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-02-08T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-02-07T15:00:00-05:00",
       "tags": [
         "work"
@@ -739,7 +739,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-02-22T17:00:00-05:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-02-21T15:00:00-05:00",
       "tags": [
         "work"
@@ -763,7 +763,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-03-08T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-03-07T15:00:00-05:00",
       "tags": [
         "work"
@@ -787,7 +787,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-03-21T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-03-20T15:00:00-04:00",
       "tags": [
         "work"
@@ -811,7 +811,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-04-04T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-04-03T15:00:00-04:00",
       "tags": [
         "work"
@@ -835,7 +835,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-04-18T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-04-17T15:00:00-04:00",
       "tags": [
         "work"
@@ -859,7 +859,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-05-02T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-05-01T15:00:00-04:00",
       "tags": [
         "work"
@@ -883,7 +883,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-05-15T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-05-14T15:00:00-04:00",
       "tags": [
         "work"
@@ -907,7 +907,7 @@
       "assignee_person_id": "person-sonia",
       "due_at": "2026-05-29T17:00:00-04:00",
       "priority": 1,
-      "status": "done",
+      "status": "completed",
       "completed_at": "2026-05-28T15:00:00-04:00",
       "tags": [
         "work"

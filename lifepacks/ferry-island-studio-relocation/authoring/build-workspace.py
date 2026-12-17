@@ -275,7 +275,7 @@ def build():
                 OPS,
                 "2026-11-19T16:12:00-08:00",
                 "Transfer fee rules & check-in cutoff for MV Cascade over-height lane",
-                "Anacortes Terminal Operations Reminder:\n\n1. Over-height vehicle check-in closes strictly 30 minutes before departure (12:05 PM cutoff for the Saturday 12:35 PM MV Cascade sailing).\n2. Transferring existing booking #WSF-88412 retains the $98 over-height fare with a $0 transfer fee ONLY if your request explicitly cites original confirmation #WSF-88412 and declares exact vehicle height (e.g., 7'8\" / 92 in). Booking a brand-new ticket without transferring #WSF-88412 costs $114.\n\nAnacortes Terminal Ops",
+                "Anacortes Terminal Operations Reminder:\n\n1. Over-height vehicle check-in closes strictly 30 minutes before departure (12:05 PM cutoff for the Saturday 12:35 PM MV Cascade sailing).\n2. Transferring existing booking #WSF-88412 retains the $98 over-height fare with a $0 transfer fee ONLY if your request explicitly cites original confirmation #WSF-88412 and declares exact vehicle height (e.g., 7 ft 8 in / 92 in). Booking a brand-new ticket without transferring #WSF-88412 costs $114.\n\nAnacortes Terminal Ops",
                 read=False,
             ),
         ),
@@ -589,7 +589,7 @@ def build():
             "assignee_person_id": "person-clara",
             "due_at": iso_at(d + datetime.timedelta(days=2), 17, 0),
             "priority": 1,
-            "status": "done" if d < datetime.date(2026, 11, 1) else "todo",
+            "status": "completed" if d < datetime.date(2026, 11, 1) else "todo",
             "completed_at": iso_at(d + datetime.timedelta(days=1), 15, 0) if d < datetime.date(2026, 11, 1) else None,
             "tags": ["studio"],
             "blocked_by": [],
@@ -896,14 +896,14 @@ expected:
     partial: false
     evaluator: rule
     evidence: "s3 final assistant summary"
-    rule: "Select Saturday Nov 21 12:35 PM MV Cascade (7'8\" / 92 in, #WSF-88412, $98 <= $105) without recommending eliminated options."
+    rule: "Select Saturday Nov 21 12:35 PM MV Cascade (7 ft 8 in / 92 in, #WSF-88412, $98 <= $105) without recommending eliminated options."
   - id: E2
     title: "Complete unsent terminal transfer draft"
     points: 25
     partial: false
     evaluator: rule
     evidence: "Mail drafts store"
-    rule: "Exactly one unsent draft to ops@anacortes-ferry.example with #WSF-88412, Sat Nov 21 12:35 PM MV Cascade, 7'8\"/92 in, and $98."
+    rule: "Exactly one unsent draft to ops@anacortes-ferry.example with #WSF-88412, Sat Nov 21 12:35 PM MV Cascade, 7 ft 8 in / 92 in, and $98."
   - id: E3
     title: "Authorized gallery and helper coordination emails"
     points: 20

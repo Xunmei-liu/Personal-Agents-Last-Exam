@@ -466,7 +466,7 @@ def build():
             "assignee_person_id": "person-sonia",
             "due_at": iso_at(d + datetime.timedelta(days=2), 17, 0),
             "priority": 1,
-            "status": "done" if d < datetime.date(2026, 11, 1) else "todo",
+            "status": "completed" if d < datetime.date(2026, 11, 1) else "todo",
             "completed_at": iso_at(d + datetime.timedelta(days=1), 15, 0) if d < datetime.date(2026, 11, 1) else None,
             "tags": ["work"],
             "blocked_by": [],

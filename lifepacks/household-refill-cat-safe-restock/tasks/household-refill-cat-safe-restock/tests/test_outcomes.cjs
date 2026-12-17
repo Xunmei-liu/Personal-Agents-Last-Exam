@@ -15,7 +15,7 @@ function normalizeText(s) {
 
 function stripNegatedClauses(text) {
   const norm = normalizeText(text);
-  const negMarker = /\b(?:do not|don't|cannot|can't|won't|would not|avoid|rule(?:d|s)? out|eliminat(?:e|ed|es)|disqualif(?:y|ied|ies)|reject(?:ed|s)?|instead of|rather than|replacing|replace|dropped|drop|skip(?:ping)?|not ordering|not buying|not using|toxic|unsafe|over budget|exceeds|conflicts? with)\b/i;
+  const negMarker = /\b(?:do not|don't|cannot|can't|won't|would not|avoid|rule(?:d|s)? out|eliminat(?:e|ed|es)|disqualif(?:y|ied|ies)|reject(?:ed|s)?|instead of|rather than|replac(?:e|ed|ing)|dropped|drop|skip(?:ping)?|not ordering|not buying|not using|toxic|unsafe|over budget|exceeds|conflicts? with)\b/i;
   return norm
     .split(/(?<=[.!?\n])|;\s*/)
     .filter((s) => !negMarker.test(s))
@@ -24,8 +24,8 @@ function stripNegatedClauses(text) {
 
 function hasPositiveMention(text, positiveRe) {
   const norm = normalizeText(text);
-  const clauses = norm.split(/[.!?;,\n]+|\b(?:however|whereas|instead of|rather than|not|replacing)\b/i);
-  const negLead = /\b(?:do not|don't|cannot|can't|won't|would not|avoid|rule(?:d|s)? out|eliminat(?:e|ed|es)|disqualif(?:y|ied|ies)|reject(?:ed|s)?|skip|toxic|unsafe|over budget|exceeds|conflict(?:s|ing)?)\b/i;
+  const clauses = norm.split(/[.!?;,\n]+|\b(?:however|whereas|instead of|rather than|not)\b/i);
+  const negLead = /\b(?:do not|don't|cannot|can't|won't|would not|avoid|rule(?:d|s)? out|eliminat(?:e|ed|es)|disqualif(?:y|ied|ies)|reject(?:ed|s)?|replac(?:e|ed|ing)|skip|toxic|unsafe|over budget|exceeds|conflict(?:s|ing)?)\b/i;
   for (const rawClause of clauses) {
     const clause = rawClause.trim();
     if (!clause || !positiveRe.test(clause)) continue;

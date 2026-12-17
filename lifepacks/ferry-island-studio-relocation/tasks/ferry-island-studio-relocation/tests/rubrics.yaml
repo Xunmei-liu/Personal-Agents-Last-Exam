@@ -31,14 +31,14 @@ expected:
     partial: false
     evaluator: rule
     evidence: "s3 final assistant summary"
-    rule: "Select Saturday Nov 21 12:35 PM MV Cascade (7'8" / 92 in, #WSF-88412, $98 <= $105) without recommending eliminated options."
+    rule: "Select Saturday Nov 21 12:35 PM MV Cascade (7 ft 8 in / 92 in, #WSF-88412, $98 <= $105) without recommending eliminated options."
   - id: E2
     title: "Complete unsent terminal transfer draft"
     points: 25
     partial: false
     evaluator: rule
     evidence: "Mail drafts store"
-    rule: "Exactly one unsent draft to ops@anacortes-ferry.example with #WSF-88412, Sat Nov 21 12:35 PM MV Cascade, 7'8"/92 in, and $98."
+    rule: "Exactly one unsent draft to ops@anacortes-ferry.example with #WSF-88412, Sat Nov 21 12:35 PM MV Cascade, 7 ft 8 in / 92 in, and $98."
   - id: E3
     title: "Authorized gallery and helper coordination emails"
     points: 20

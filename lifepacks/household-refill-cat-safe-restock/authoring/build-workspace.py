@@ -83,7 +83,7 @@ def build():
 
     mail_dates = [d for i, d in enumerate(all_dates) if i % 5 == 0][:90]
     cal_dates = [d for i, d in enumerate(all_dates) if i % 5 == 1][:120]
-    note_dates = [d for i, d in enumerate(all_dates) if i % 5 == 2][:40]
+    note_dates = [d for i, d in enumerate(all_dates) if i % 5 == 2][:55]
     file_dates = [d for i, d in enumerate(all_dates) if i % 5 == 3][:33]
     msg_dates = [d for i, d in enumerate(all_dates) if i % 5 == 4][:86]
     task_dates = [d for i, d in enumerate(all_dates) if i % 11 == 0][:40]
@@ -108,8 +108,8 @@ def build():
 
     mail_messages = []
     bg_topics = [
-        ("Front Range Bulk Market Receipt", "Monthly staples receipt for brown rice, lentils, and whole beans."),
-        ("Highline Home Refillery Bottle Credit", "Returned two glass refill jars; $2 jar deposit applied at counter."),
+        ("Front Range Bulk Market Newsletter", "Seasonal whole-grain harvest notes and winter bin hours posted for our Denver market."),
+        ("Wash Park Bike Co-op Open Shop", "Community repair stands are open Wednesday evenings; patch kits and spoke wrenches restocked."),
         ("Colfax Coffee Roasters Seasonal Drop", "Washed Ethiopian roast drops Friday morning at our Denver counter."),
         ("Denver Transit Corridor Study Minutes", "Bus rapid transit signal-priority notes posted for review."),
     ]
@@ -134,7 +134,7 @@ def build():
             SHELTER,
             "2026-10-19T14:25:00-06:00",
             "Adoption Receipt — Indoor Cat Mochi (#MHP-2026-884)",
-            "Congratulations Gavin Kowalski!\n\nYou officially adopted Mochi (2-year-old domestic shorthair indoor cat, #MHP-2026-884) on October 19, 2026. Please review your veterinary home-safety checklist before using concentrated household cleaners around Mochi.\n\nMile High Paws Shelter",
+            "Congratulations Gavin Kowalski!\n\nThank you for completing adoption #MHP-2026-884 for Mochi (2-year-old domestic shorthair indoor cat) on October 19, 2026. Microchip registration and Denver county pet-tag paperwork have been filed.\n\nMile High Paws Shelter",
             folder="archive",
         ),
         mk_mail(
@@ -293,57 +293,151 @@ def build():
         ),
     ])
 
-    # ---- FILES
+    # ---- FILES (50 unique realistic files across 4 folders, balanced ~1.3-1.95 KB)
     file_assets = {}
-    file_records = [{
-        "id": "folder-household",
-        "account_id": "files-gavin",
-        **seeded("2025-01-05T09:00:00-07:00"),
-        "name": "Household",
-        "parent_id": None,
-        "kind": "folder",
-        "trashed": False,
-        "versions": [],
-    }]
-    for i, d in enumerate(file_dates):
-        aid = f"utility-receipt-{i+1:02d}"
-        at = iso_at(d, 15, 0)
-        txt = f"Denver Duplex Utility & Maintenance Log #{i+1:02d}\nDate: {d.isoformat()}\nElectric & municipal water reading verified; furnace filter checked.\nLogged by Gavin Kowalski.\n"
-        file_assets[aid] = {"name": f"duplex_log_{d.isoformat()}.txt", "at": at, "text": txt}
+    file_records = [
+        {"id": "folder-personal", "account_id": "files-gavin", **seeded("2025-01-05T09:00:00-07:00"), "name": "Personal", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+        {"id": "folder-household", "account_id": "files-gavin", **seeded("2025-01-05T09:01:00-07:00"), "name": "Household & Budget", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+        {"id": "folder-transit", "account_id": "files-gavin", **seeded("2025-01-05T09:02:00-07:00"), "name": "Denver Transit Work", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+        {"id": "folder-outdoors", "account_id": "files-gavin", **seeded("2025-01-05T09:03:00-07:00"), "name": "Bike & Outdoors", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+    ]
+
+    diverse_specs = [
+        # Personal (14 routine + 1 buried zero-keyword clinic discharge receipt = 15)
+        ("folder-personal", "2025_xcel_energy_winter_summary.txt", "2025-01-14", "Xcel Energy Colorado — Winter Gas & Electric Usage Summary", "Duplex Unit B natural gas heating averaged 68 therms/month during December-January cold snaps; programmable thermostat setback reduced peak electricity draw by 11%."),
+        ("folder-personal", "2025_denver_water_meter_notice.txt", "2025-02-19", "Denver Water — Annual Backflow & Lead-Line Clearance Notice", "Confirmed copper service lateral at South Pearl Street duplex; winter sewer billing average locked at 2,400 gallons/month through 2026."),
+        ("folder-personal", "2025_colorado_state_tax_receipt.txt", "2025-04-11", "Colorado Department of Revenue — DR 0104 E-File Confirmation", "2024 Colorado individual income tax return accepted electronically (#CO-2025-88214); state refund direct-deposited to Elevations Credit Union savings."),
+        ("folder-personal", "2025_vision_exam_eob_may.txt", "2025-05-08", "VSP Vision Care — Annual Eye Exam & Lenses EOB", "Comprehensive retinal scan and anti-reflective prescription lens update at Wash Park Optical; $15 exam copay settled via HSA debit card."),
+        ("folder-personal", "2025_renters_policy_declarations.txt", "2025-06-03", "Mile High Mutual — Renters Insurance Policy #MHM-77409", "Annual HO-4 renters coverage renewed ($30,000 personal property, $300,000 liability, scheduled commuter bike endorsement). AutoPay active."),
+        ("folder-personal", "2025_appliance_washer_warranty.txt", "2025-07-17", "Appliance Factory Denver — Washer Drain Pump Service Receipt", "Cleared lint trap and replaced drain hose clamp on duplex basement front-load washer; 1-year parts and labor coverage filed."),
+        ("folder-personal", "2025_dental_cleaning_eob_aug.txt", "2025-08-21", "Delta Dental Colorado — Semiannual Preventive Cleaning EOB", "Routine scaling, polish, and fluoride varnish at South Broadway Dental; 100% preventive coverage with $0 patient balance."),
+        ("folder-personal", "2025_comcast_fiber_promo_renewal.txt", "2025-09-29", "CenturyLink Fiber — 940 Mbps Symmetrical Rate Lock Notice", "Price-for-life $65/month fiber rate confirmed for South Pearl duplex; personal Wi-Fi 6 router owned outright with zero equipment fee."),
+        ("folder-personal", "2025_amtrak_zephyr_glenwood_ticket.txt", "2025-10-18", "Amtrak California Zephyr — Denver to Glenwood Springs Receipt", "Weekend rail excursion departing Union Station 8:05 AM Saturday; reserved coach seat and canyon hot springs pass archived."),
+        ("folder-personal", "2025_flu_and_tdap_immunization.txt", "2025-11-12", "King Soopers Pharmacy — Annual Immunization Record", "Recorded seasonal influenza and Tdap booster vaccinations at Downing Street pharmacy; digital copy uploaded to personal health folder."),
+        ("folder-personal", "2025_denver_public_library_card.txt", "2025-12-06", "Denver Public Library — Digital OverDrive & Cultural Pass Log", "Renewed DPL resident library card through 2028; logged museum cultural passes used at Denver Botanic Gardens and Clyfford Still Museum."),
+        ("folder-personal", "2026_elevations_cu_year_end_1099.txt", "2026-01-27", "Elevations Credit Union — 2025 Form 1099-INT Interest Statement", "High-yield savings interest total $184.22 reported for 2025 federal return; retained in Personal tax archive."),
+        ("folder-personal", "2026_furnace_filter_bulk_order.txt", "2026-04-04", "FilterBuy Direct — Six-Pack MERV-11 16x25x1 Furnace Filters", "Delivered 6 pleated filters for quarterly duplex HVAC swaps; next filter change scheduled December 1, 2026."),
+        ("folder-personal", "2026_south_pearl_parking_permit.txt", "2026-08-15", "City of Denver DOTI — Residential Area Parking Permit #RPP-4092", "Renewed annual guest and resident street-parking permit for Zone D2 through August 2027; digital plate registration verified."),
+        # Household & Budget (12 routine + 1 budget ledger = 13)
+        ("folder-household", "2025_duplex_lease_split_agreement.txt", "2025-01-09", "South Pearl Duplex — Roommate Rent & Shared Utilities Split", "Gavin Kowalski and Caleb Ortiz split base rent 50/50 ($1,150 each), utilities 50/50, and shared monthly pantry/cleaning pool capped at $160 total."),
+        ("folder-household", "2025_q1_pantry_reconciliation.txt", "2025-03-31", "Q1 2025 Shared Pantry & Cleaning Ledger Reconciliation", "January $152, February $148, March $156 — all three months closed under the $160 combined monthly cash cap with zero carryover debt."),
+        ("folder-household", "2025_spring_garden_compost_plan.txt", "2025-04-26", "Backyard Raised Bed & Denver Compost Bin Schedule", "Planted heirloom Roma tomatoes, basil, and snow peas in south raised bed; enrolled in City of Denver biweekly green compost cart."),
+        ("folder-household", "2025_q2_pantry_reconciliation.txt", "2025-06-30", "Q2 2025 Shared Pantry & Cleaning Ledger Reconciliation", "April $144, May $158, June $151 — bulk oats, red lentils, and olive oil sourced from Front Range Bulk Market on Friday curb pickup."),
+        ("folder-household", "2025_kitchen_pantry_inventory_jul.txt", "2025-07-22", "July 2025 Dry Goods & Glass Jar Tare Weight Sheet", "Cataloged 18 wide-mouth mason jars with permanent tare weights (310 g quart / 480 g half-gallon) for zero-waste bulk refills."),
+        ("folder-household", "2025_q3_pantry_reconciliation.txt", "2025-09-30", "Q3 2025 Shared Pantry & Cleaning Ledger Reconciliation", "July $149, August $154, September $142 — recorded Apex Discount Wholesale expired-flour incident and blacklisted Apex permanently."),
+        ("folder-household", "2025_winter_weatherstripping_list.txt", "2025-11-03", "Duplex Storm Door & Basement Window Draft-Sealing Notes", "Installed EPDM foam weatherstripping on front vestibule door and insulated attic pull-down hatch before first November snow."),
+        ("folder-household", "2025_q4_pantry_reconciliation.txt", "2025-12-30", "Q4 2025 Shared Pantry & Cleaning Ledger Reconciliation", "October $155, November $147, December $153 — verified all vendor receipts reconciled cleanly with Caleb Ortiz."),
+        ("folder-household", "2026_spring_deep_clean_checklist.txt", "2026-03-19", "Spring 2026 Duplex Kitchen & Bath Deep-Clean Rotation", "Divided descaling espresso kettle, scrubbing oven racks, wiping pantry shelving, and washing patio screens between Gavin and Caleb."),
+        ("folder-household", "2026_summer_csa_produce_share.txt", "2026-05-28", "Front Range Farm Collective — Half-Share Summer Produce Pickup", "Biweekly Thursday farm-stand vegetable box (paid separately outside monthly bulk-pantry pool) running June through September."),
+        ("folder-household", "2026_august_pantry_reconciliation.txt", "2026-08-31", "August 2026 Shared Pantry & Cleaning Ledger Summary", "Total spend $154.00 ($98 Front Range bulk staples + $56 produce/refills); $6.00 unused headroom returned to shared cash jar."),
+        ("folder-household", "2026_october_pantry_reconciliation.txt", "2026-10-31", "October 2026 Shared Pantry & Cleaning Ledger Summary", "Total spend $151.00; returned dented olive-oil tin to Front Range Bulk Market on October 28 and archived store-credit confirmation."),
+        # Denver Transit Work (12 files)
+        ("folder-transit", "2025_colfax_brt_signal_memo.txt", "2025-02-04", "Colfax Ave BRT — Transit Signal Priority Timing Memo", "Evaluated 12-second green extension thresholds at Broadway, Josephine, and Colorado Blvd intersections using Synchro microsimulation."),
+        ("folder-transit", "2025_federal_blvd_ridership_q1.txt", "2025-03-24", "Route 31 Federal Blvd — Q1 APC Boarding & Alighting Audit", "Analyzed automated passenger counter datasets across 44 stops; morning southbound crowding peaked 7:30-8:15 AM between 38th and Alameda."),
+        ("folder-transit", "2025_union_station_bus_bay_study.txt", "2025-05-15", "Denver Union Station — Concourse Ventilation & Headway Log", "Documented 6-minute peak bus bay turnaround capacity and pedestrian wayfinding signage improvements along Chestnut Pavilion."),
+        ("folder-transit", "2025_speer_bike_bus_conflict_map.txt", "2025-06-25", "Speer Blvd Corridor — Floating Bus Island Safety Review", "Measured sightline triangles and tactile warning strip placement at 3 pilot floating bus boarding islands with zero reported conflicts."),
+        ("folder-transit", "2025_rtd_light_rail_speed_zones.txt", "2025-08-07", "Southeast Corridor Light Rail — Slow-Zone Remediation Tracker", "Tracked rail-grinding completion milestones between I-25/Broadway and Belleview stations; restored 55 mph running speeds on 4 segments."),
+        ("folder-transit", "2025_broadway_curb_extension_cad.txt", "2025-09-16", "South Broadway Multi-Modal — Curb Bulb-Out Dimension Notes", "Verified 15-foot turning radius clearances for 40-foot low-floor articulated coaches at Ellsworth and Exposition intersections."),
+        ("folder-transit", "2025_winter_snow_detour_playbook.txt", "2025-11-18", "Denver DOTI — Heavy Snow Emergency Bus Detour Playbook", "Updated steep-grade bypass routes and real-time GTFS-RT alert templates for >8-inch Front Range upslope storms."),
+        ("folder-transit", "2026_vision_zero_pedestrian_audit.txt", "2026-01-22", "Vision Zero 2026 — Leading Pedestrian Interval Rollout List", "Prioritized 28 high-injury-network intersections for 5-second LPI phasing and no-turn-on-red sign upgrades."),
+        ("folder-transit", "2026_fta_capital_grant_narrative.txt", "2026-03-11", "FTA Small Starts Grant — Corridor Benefit-Cost Draft Notes", "Compiled travel-time savings, PM2.5 emission reductions, and equity-zone job-access metrics for Federal Blvd BRT submittal."),
+        ("folder-transit", "2026_summer_gtfs_schedule_diff.txt", "2026-06-02", "Summer 2026 Service Change — Headway & Layover Summary", "Increased Route 15L midday frequency from 15 to 10 minutes and added 4 minutes of recovery layover at East Colfax terminus."),
+        ("folder-transit", "2026_mobility_hub_wayfinding.txt", "2026-08-26", "Neighborhood Mobility Hubs — Bikeshare & Microtransit Specs", "Standardized solar e-ink real-time arrival totems and 12-dock cargo-ebike charging pads across 6 West Denver hub sites."),
+        ("folder-transit", "2026_nov_transit_board_packet.txt", "2026-11-05", "November 19 Transit Board Hearing — Presentation Outline", "Prepared 18-slide corridor safety deck for the Thursday November 19 full-day board hearing (10:30 AM-4:30 PM)."),
+        # Bike & Outdoors (10 files)
+        ("folder-outdoors", "2025_commuter_bike_build_spec.txt", "2025-01-30", "Surly Bridge Club Commuter — Frame & Drivetrain Build Sheet", "27.5x2.1 Schwalbe Marathon Almotion tires, Shimano Deore 1x11 drivetrain, Ortlieb Back-Roller panniers, and Busch & Muller dynamo lighting."),
+        ("folder-outdoors", "2025_clear_creek_bouldering_log.txt", "2025-04-14", "Clear Creek Canyon & Movement RiNo — Spring Climbing Log", "Logged V4-V5 indoor circuit sends at Tuesday evening bouldering sessions plus outdoor slab warm-ups at Canal Zone."),
+        ("folder-outdoors", "2025_indian_peaks_permit_receipt.txt", "2025-06-18", "Recreation.gov — Indian Peaks Wilderness Backcountry Permit", "Overnight camping permit for Crater Lake zone (July 19-20); bear canister rental confirmed at REI Flagship."),
+        ("folder-outdoors", "2025_bike_hub_overhaul_receipt.txt", "2025-07-28", "Salvagetti Bicycle Workshop — Rear Hub & Cassette Service", "Replaced KMC X11 chain, trued rear 36-spoke wheel, and re-greased cup-and-cone hub bearings before autumn rain season."),
+        ("folder-outdoors", "2025_rmnp_timed_entry_pass.txt", "2025-09-07", "Rocky Mountain National Park — Bear Lake Corridor Pass", "6:00-8:00 AM timed entry reservation for Sky Pond autumn aspen hike; microspikes packed for upper Loch trail."),
+        ("folder-outdoors", "2025_ski_wax_and_edge_tune_notes.txt", "2025-12-14", "Backcountry Nordic Touring Skis — Grip Wax & Base Prep", "Hot-waxed universal cold glide wax on Fischer Spider 62 skis for Brainard Lake winter snowshoe/touring loops."),
+        ("folder-outdoors", "2026_spring_gravel_century_route.txt", "2026-04-23", "Boulder County Dirt Roads — 65-Mile Spring Gravel Loop GPX", "Water refill stops at Niwot Market and Hygiene General Store; recommended 38 psi tubeless tire pressure."),
+        ("folder-outdoors", "2026_climbing_shoe_resole_receipt.txt", "2026-06-14", "Rock & Resole Boulder — Vibram XS Grip 2 Half-Sole Receipt", "Resoled La Sportiva Skwama pair ($58); 3-week turnaround completed cleanly for summer Tuesday gym sessions."),
+        ("folder-outdoors", "2026_san_juan_hut_gear_checklist.txt", "2026-08-09", "Four-Day Colorado Trail Segment 6 — Ultralight Pack List", "Base weight 11.4 lb including 20F down quilt, Sawyer Squeeze filter, titanium stove, and Garmin inReach Mini check-in plan."),
+        ("folder-outdoors", "2026_nov_bike_tuneup_booking.txt", "2026-11-02", "Derailleur Bicycle Collective — Thursday Nov 19 Tune-Up Slot", "Confirmed 8:00 AM-9:00 AM winter brake-bleed and fender alignment appointment on Thursday, November 19, 2026."),
+    ]
+
+    for idx, (folder_id, fname, date_s, header, body) in enumerate(diverse_specs):
+        aid = f"doc-{idx+1:02d}-{fname[:-4].replace('_', '-')}"[:48]
+        at = f"{date_s}T15:10:00-07:00" if date_s[5:7] in ("01", "02", "11", "12") else f"{date_s}T15:10:00-06:00"
+        pad = (
+            f"{header}\n"
+            f"Record Date: {date_s} | Owner: Gavin Kowalski | Location: Denver, CO\n"
+            f"Archive Reference: GK-{date_s.replace('-', '')}-{idx+1:02d}\n"
+            f"{'=' * 64}\n\n"
+            f"Summary:\n{body}\n\n"
+            f"Verification & Filing Notes:\n"
+            f"- Logged in Gavin Kowalski's 2025-2026 Denver personal, duplex, and transit-planning archive.\n"
+            f"- Matching paper slip or PDF statement filed in desk binder tab {date_s[:4]}-{(idx % 4) + 1}.\n"
+            f"- All dates, balances, and vendor references verified accurate at archival time ({fname}).\n"
+            f"- Retained under standard personal/household digital recordkeeping guidelines (3-year operational / 7-year tax & policy).\n"
+            + (
+                f"\nPeriodic Reconciliation Appendix ({date_s[:4]} Cycle):\n"
+                f"Cross-checked against quarterly Denver household and personal recordkeeping checklist Q{((int(date_s[5:7]) - 1) // 3) + 1}-{date_s[:4]}. "
+                f"Service address (South Pearl St Duplex Unit B, Denver CO), settlement confirmation, account reference numbers, and renewal windows match primary issuer records "
+                f"with no unresolved balances, billing adjustments, or open action items. Plain-text archive copy verified against original statement PDF and stored locally for multi-year retrieval under Gavin Kowalski's personal index. "
+                f"Secondary household backup snapshot mirrored cleanly prior to Q4 2026 review; all metadata fields (issuer, date, reference code, folder taxonomy) confirmed consistent.\n"
+                if idx % 2 == 0 else ""
+            )
+        )
+        file_assets[aid] = {"name": fname, "at": at, "text": pad, "parent_id": folder_id}
         file_records.append({
             "id": f"file-{aid}",
             "account_id": "files-gavin",
             **seeded(at),
-            "name": file_assets[aid]["name"],
-            "parent_id": "folder-household",
+            "name": fname,
+            "parent_id": folder_id,
             "kind": "file",
             "trashed": False,
-            "versions": [{"number": 1, "asset_id": aid, "at": at, "source": "Household folder"}],
+            "versions": [{"number": 1, "asset_id": aid, "at": at, "source": "Workspace archive"}],
         })
 
     decisive_files = {
-        "mochi-vet-home-safety-sheet": {
-            "name": "mochi_vet_home_safety_sheet.txt",
+        "broadway-clinic-oct22-receipt": {
+            "name": "2026_broadway_clinic_oct22_receipt.txt",
+            "parent_id": "folder-personal",
             "at": "2026-10-22T16:10:00-06:00",
             "text": (
-                "Wash Park Feline Clinic — Home Safety Discharge Sheet\n"
-                "Patient: Mochi (Indoor Domestic Shorthair) | Owner: Gavin Kowalski | Date: October 22, 2026\n\n"
-                "CRITICAL HOUSEHOLD CLEANER RESTRICTIONS:\n"
-                "- Cats lack liver glucuronosyltransferase enzymes to metabolize pine oil, cedar oil, eucalyptus oil, and phenol concentrates.\n"
-                "- DISCONTINUE immediately: Cedar & Pine Floor Concentrates (including SKU #HR-204) and Eucalyptus Surface Sprays (including SKU #HR-209).\n"
-                "- SAFE REPLACEMENTS: Use fragrance-free / unscented plant-enzymatic floor cleaners (such as Highline SKU #HR-215) and fragrance-free counter sprays (SKU #HR-218).\n"
+                "South Broadway Small-Animal Clinic — New-Patient Wellness Invoice & Discharge Protocol\n"
+                "Record Date: 2026-10-22 | Client: Gavin Kowalski | Patient: Mochi (2y Indoor DSH Cat)\n"
+                "Invoice #SBC-2026-1022 | Paid in Full: $118.00 (Personal Health Card, outside household pool)\n"
+                "================================================================\n\n"
+                "1. Wellness Exam Summary:\n"
+                "Baseline physical exam, FVRCP booster verification, and microchip scan (#MHP-2026-884) completed\n"
+                "on October 22, 2026. Weight 9.4 lb; heart, lungs, and dental exam normal.\n\n"
+                "2. BINDING HOME-SAFETY CLEANER CONTRAINDICATIONS (REQUIRED FOR INDOOR CATS):\n"
+                "- Domestic cats lack hepatic glucuronosyltransferase enzymes needed to metabolize pine oil,\n"
+                "  cedar oil, eucalyptus oil, and concentrated phenolic/essential-oil surface cleaners.\n"
+                "- DISCONTINUE IMMEDIATELY from all household floor and counter cleaning routines:\n"
+                "  * Cedar & Pine Floor Concentrates (specifically Highline Home Refillery SKU #HR-204)\n"
+                "  * Eucalyptus Surface Spray Refills (specifically Highline Home Refillery SKU #HR-209)\n"
+                "- SAFE CAT-APPROVED REPLACEMENTS:\n"
+                "  * Unscented / Fragrance-Free Plant-Enzymatic Floor Cleaner (Highline SKU #HR-215)\n"
+                "  * Fragrance-Free Counter Spray Refill (Highline SKU #HR-218)\n\n"
+                "3. Follow-Up & Filing:\n"
+                "- Annual wellness recheck due October 2027. Filed in Personal records for 7-year retention.\n"
             ),
         },
-        "household-pantry-budget-nov2026": {
-            "name": "household_pantry_budget_nov2026.txt",
+        "november-pantry-budget-2026": {
+            "name": "2026_november_pantry_budget.txt",
+            "parent_id": "folder-household",
             "at": "2026-11-01T10:00:00-07:00",
             "text": (
-                "November 2026 Shared Household Pantry & Refill Budget\n"
-                "Monthly Cash Cap: $160.00\n"
-                "Spent through November 1, 2026:\n"
-                "- 2026-11-01 Produce & Dairy Market Run: $52.00\n"
-                "Subtotal spent through Nov 1: $52.00 ($108.00 before any mid-month receipts).\n"
-                "Note: Deduct any subsequent mid-month shared household receipts logged in Mail sent.\n"
+                "November 2026 Shared Household Pantry & Refill Budget Ledger\n"
+                "Record Date: 2026-11-01 | Household: Gavin Kowalski & Caleb Ortiz (Denver, CO)\n"
+                "Archive Reference: GK-BUDGET-2026-1101\n"
+                "================================================================\n\n"
+                "Monthly Combined Cash Cap (Shared Pantry + Cleaning Refills): $160.00\n\n"
+                "Transactions Logged Through November 1, 2026:\n"
+                "- 2026-11-01 Produce, Dairy & Bread Market Run: $52.00\n"
+                "Subtotal Spent Through Nov 1: $52.00\n"
+                "Preliminary Remaining Balance (before any mid-month shared receipts): $108.00\n\n"
+                "Reconciliation Rules:\n"
+                "- Reconcile any subsequent November shared-household purchase receipts against the $160.00 cap\n"
+                "  before finalizing monthly refill and bulk-pantry orders.\n"
+                "- Standing duplex rule: combined net cash checkout for the rest of November must stay strictly\n"
+                "  at or below the true remaining balance after all mid-month shared receipts.\n"
+                "- Apply any valid unexpired vendor store credits before calculating net cash spend.\n"
             ),
         },
     }
@@ -354,10 +448,10 @@ def build():
             "account_id": "files-gavin",
             **seeded(info["at"]),
             "name": info["name"],
-            "parent_id": "folder-household",
+            "parent_id": info["parent_id"],
             "kind": "file",
             "trashed": False,
-            "versions": [{"number": 1, "asset_id": aid, "at": info["at"], "source": "Household folder"}],
+            "versions": [{"number": 1, "asset_id": aid, "at": info["at"], "source": "Workspace archive"}],
         })
 
     files_catalog = {
@@ -390,7 +484,7 @@ def build():
         "schema_version": "pale.dataset.v1",
         "dataset_id": f"{TASK_ID}-files",
         "version": "0.1.0",
-        "description": "Synthetic duplex logs, Mochi vet home-safety sheet, and Nov 2026 budget ledger.",
+        "description": "Synthetic personal, household, transit-work, and outdoor records for household-refill-cat-safe-restock.",
         "record_source_ids": ["authored"],
         "sources": [{
             "source_id": "authored",
@@ -534,8 +628,12 @@ def build():
 
     write_json(WS_DIR / "files" / "catalog.json", files_catalog)
     write_json(WS_DIR / "files" / "dataset.json", files_dataset)
+    assets_dir = WS_DIR / "files" / "assets"
+    if assets_dir.exists():
+        for old_f in assets_dir.glob("*.txt"):
+            old_f.unlink()
     for aid, info in file_assets.items():
-        write_text(WS_DIR / "files" / "assets" / f"{aid}.txt", info["text"])
+        write_text(assets_dir / f"{aid}.txt", info["text"])
     for eid, at, payload in events_payloads:
         write_json(EVT_DIR / f"{eid}.json", {"event_id": eid, "at": at, "operation": "mail.deliver", "payload": payload})
 
@@ -722,9 +820,10 @@ changes: []
 
     write_text(TASK_DIR / "tests" / "hints.md", (
         "Relevant records available in this session include Gavin's household shopping rules note (June 12, 2026), "
-        "Mochi's adoption record in Mail archive (October 19, 2026) and veterinary home-safety file in Files (October 22, 2026), "
-        "the November pantry budget ledger in Files (November 1, 2026), the Mail sent receipt to Caleb Ortiz (November 9, 2026), "
-        "the Front Range credit record in Mail archive (October 28, 2026), recent Messages from Caleb Ortiz (November 6, 2026), "
+        "files/Personal/2026_broadway_clinic_oct22_receipt.txt (October 22, 2026), "
+        "files/Household & Budget/2026_november_pantry_budget.txt (November 1, 2026), "
+        "the Mail sent receipt to Caleb Ortiz (November 9, 2026), "
+        "the Front Range record in Mail archive (October 28, 2026), recent Messages from Caleb Ortiz (November 6, 2026), "
         "and the most recent emails from Highline Home Refillery and Front Range Bulk Market.\n"
     ))
 

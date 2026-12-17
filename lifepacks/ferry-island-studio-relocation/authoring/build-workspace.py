@@ -151,14 +151,14 @@ def build():
             folder="inbox",
         ),
         mk_mail(
-            "m-upfit-sent-oct14",
-            "thr-van-upfit-2026",
+            "m-clay-pallet-sent-oct14",
+            "thr-clay-pallet-2026",
             CLARA,
             "2026-10-14T15:40:00-07:00",
-            "Re: Permanent kiln-vent roof rack & crate cage completion",
-            "Hi Cascade Upfit team,\n\nConfirming pickup of my cargo van today. Thank you for measuring the final clearance after bolting the permanent steel kiln-vent roof rack and exterior crate cage: total vehicle height is now 7'8\" (92 in) instead of the old 6'10\" stock roof. I'll update my ferry lane declarations accordingly.\n\nThanks,\nClara Jeong",
+            "Re: Autumn stoneware clay pallet pickup",
+            "Hi Owen,\n\nThanks for helping stack the 24 bags of B-Mix stoneware on the back bench this afternoon. I sealed the damp-box lid before closing up the studio.\n\nThanks,\nClara Jeong",
             folder="sent",
-            to=[UPFIT],
+            to=[OWEN],
             sent_at="2026-10-14T15:40:00-07:00",
         ),
         mk_mail(
@@ -275,7 +275,7 @@ def build():
                 OPS,
                 "2026-11-19T16:12:00-08:00",
                 "Transfer fee rules & check-in cutoff for MV Cascade over-height lane",
-                "Anacortes Terminal Operations Reminder:\n\n1. Over-height vehicle check-in closes strictly 30 minutes before departure (12:05 PM cutoff for the Saturday 12:35 PM MV Cascade sailing).\n2. Transferring existing booking #WSF-88412 retains the $98 over-height fare with a $0 transfer fee ONLY if your request explicitly cites original confirmation #WSF-88412 and declares exact vehicle height (e.g., 7 ft 8 in / 92 in). Booking a brand-new ticket without transferring #WSF-88412 costs $114.\n\nAnacortes Terminal Ops",
+                "Anacortes Terminal Operations Reminder:\n\n1. Over-height vehicle check-in closes strictly 30 minutes before departure (12:05 PM cutoff for the Saturday 12:35 PM MV Cascade sailing).\n2. Transferring existing booking #WSF-88412 retains the $98 over-height fare with a $0 transfer fee ONLY if your request explicitly cites original confirmation #WSF-88412 and declares your exact current standing vehicle height (in feet/inches or inches). Booking a brand-new ticket without transferring #WSF-88412 costs $114.\n\nAnacortes Terminal Ops",
                 read=False,
             ),
         ),
@@ -399,69 +399,162 @@ def build():
         ),
     ])
 
-    # ---- 4. FILES
+    # ---- 4. FILES (50 unique realistic files across 4 folders, balanced ~1.7-2.0 KB)
     file_assets = {}
     file_records = [
-        {
-            "id": "folder-studio",
-            "account_id": "files-clara",
-            **seeded("2025-01-04T09:00:00-08:00"),
-            "name": "Studio",
-            "parent_id": None,
-            "kind": "folder",
-            "trashed": False,
-            "versions": [],
-        }
+        {"id": "folder-personal", "account_id": "files-clara", **seeded("2025-01-04T09:00:00-08:00"), "name": "Personal", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+        {"id": "folder-studio", "account_id": "files-clara", **seeded("2025-01-04T09:01:00-08:00"), "name": "Studio Operations", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+        {"id": "folder-kiln", "account_id": "files-clara", **seeded("2025-01-04T09:02:00-08:00"), "name": "Kiln & Glaze", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+        {"id": "folder-exhibitions", "account_id": "files-clara", **seeded("2025-01-04T09:03:00-08:00"), "name": "Exhibitions & Sales", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
     ]
-    for i, d in enumerate(file_dates):
-        aid = f"kiln-log-{i+1:02d}"
-        at = iso_at(d, 16, 0)
-        txt = (
-            f"Fairhaven Ceramics Studio — Kiln Log #{i+1:02d}\n"
-            f"Date: {d.isoformat()}\n"
-            f"Kiln: Skutt KM-1027 Electric | Cone 6 Slow Cool\n"
-            f"Shelf load: 14 stoneware bowls, 8 pouring pitchers, 12 mug blanks.\n"
-            f"Notes: Pyrometer peak 2232F, 15-minute hold, zero crazing on satin matte liner glaze.\n"
-            f"Power draw: 44.2 kWh. Logged by Clara Jeong.\n"
+
+    diverse_specs = [
+        # Personal (14 routine + 1 zero-keyword buried endorsement = 15)
+        ("folder-personal", "2025_furnace_inspection_warranty.txt", "2025-01-12", "Bellingham Heating & Air — Annual Furnace Inspection & Burner Warranty", "High-efficiency gas furnace (Model G96VTN060) inspected at 1142 Harris Ave, Bellingham WA. Heat exchanger passed pressure test, igniter resistance measured 62 ohms, condensate trap flushed, and MERV-11 filter replaced. Ten-year limited parts warranty registered under Clara Jeong through January 2035."),
+        ("folder-personal", "2025_kitchen_dishwasher_warranty.txt", "2025-02-18", "Fairhaven Appliance Center — Dishwasher Installation & Warranty", "Bosch 300-Series quiet stainless dishwasher installed in cottage kitchen. Drain high-loop checked, braided stainless supply line pressure-tested at 55 psi, and noise rating verified at 44 dBA. Two-year labor service agreement and five-year rack rust warranty archived for household records."),
+        ("folder-personal", "2025_whatcom_property_tax_receipt.txt", "2025-04-22", "Whatcom County Treasurer — First-Half Property Tax Receipt", "Parcel #370201-448112 first-half 2025 real property tax installment paid in full via ACH confirmation #WC-2025-4418. Includes city of Bellingham library levy, port district assessment, and school operations bond. Retain for federal Schedule A itemized deduction preparation."),
+        ("folder-personal", "2025_dental_eob_q2.txt", "2025-05-14", "Delta Dental of Washington — Explanation of Benefits (Q2 Routine Exam)", "Preventive prophylaxis, bitewing X-rays, and periodic oral evaluation at Bayview Dental Studio covered at 100% in-network. Patient responsibility $0.00; annual maximum remaining $1,500.00 through December 31, 2025."),
+        ("folder-personal", "2025_water_heater_warranty.txt", "2025-06-08", "Northwest Plumbing Supply — 50-Gallon Heat Pump Water Heater Warranty", "Rheem ProTerra 50-gallon hybrid electric heat pump water heater installed in utility alcove. Thermal expansion tank charged to 60 psi, seismic straps bolted to wall studs, and 10-year tank/parts warranty certificate filed."),
+        ("folder-personal", "2025_puget_sound_energy_summer_summary.txt", "2025-08-19", "Puget Sound Energy — Summer Billing & Time-of-Use Summary", "June through August 2025 residential and cottage-studio electrical usage averaged 612 kWh/month with off-peak overnight kiln firings keeping peak demand charges minimal. AutoPay linked to Whatcom Credit Union checking."),
+        ("folder-personal", "2025_fairhaven_tire_rotation_receipt.txt", "2025-09-11", "Les Schwab Tire Center Bellingham — Four-Wheel Rotation & Alignment", "Routine 6,000-mile tire rotation, front camber alignment, and brake pad thickness check (front 8 mm, rear 7 mm) on Clara Jeong's utility van. Tire tread depth even at 9/32 in across all four Michelin Agilis CrossClimate tires; spare pressure set to 65 psi."),
+        ("folder-personal", "2025_bellingham_sewer_annual_notice.txt", "2025-10-04", "City of Bellingham Public Works — Annual Water & Stormwater Rate Notice", "Routine winter averaging period runs November through February for residential sewer billing tiers. Stormwater runoff credit remains active for rear rain-barrel cistern and permeable gravel driveway strip."),
+        ("folder-personal", "2025_gutter_and_roof_moss_service.txt", "2025-11-09", "Chuckanut Exterior Care — Autumn Gutter Clearing & Zinc Strip Check", "Cleared cedar needles from north and east eaves, flushed downspouts into French drain catch basins, and confirmed intact flashing around studio chimney vent. Recommended next gutter inspection in November 2026."),
+        ("folder-personal", "2025_amtrak_cascades_holiday_receipt.txt", "2025-12-18", "Amtrak Cascades — Round-Trip Bellingham to Portland Receipt", "Coach reservation #AMK-77310 departing Bellingham Fairhaven Station December 23 and returning December 28 for family holiday visit. Quiet car seating confirmed; carry-on pottery gifts packed in soft tote."),
+        ("folder-personal", "2026_wa_state_license_tabs_renewal.txt", "2026-02-07", "Washington DOL — Annual Vehicle Registration & Tabs Confirmation", "Renewed annual license tabs for Whatcom County registration plate #BGH-4821 through February 2027. Paid weight fee, RTA exempt status confirmed, and paper registration card placed in glovebox."),
+        ("folder-personal", "2026_home_internet_fiber_agreement.txt", "2026-04-15", "Ziply Fiber — 1 Gbps Residential & Studio Fiber Plan Renewal", "Locked 12-month promotional rate at $60.00/month with zero data cap and static IPv6 subnet. ONT battery backup tested for 4-hour outage resilience during winter windstorms."),
+        ("folder-personal", "2026_physical_therapy_intake_summary.txt", "2026-07-29", "Whatcom Orthopedic Physical Therapy — Right Shoulder Rehab Plan", "Rotator cuff strengthening schedule for wheel-throwing overuse: weekly Friday 8:30 AM-9:30 AM clinic sessions through late November plus daily band external rotations. Insurance copay $25/visit."),
+        ("folder-personal", "2026_bellingham_library_account_archive.txt", "2026-09-05", "Bellingham Public Library — Interlibrary Loan & Art Monograph List", "Saved bibliography of Pacific Northwest stoneware glaze references and Bernard Leach monographs borrowed through the Whatcom County Library System reciprocal catalog."),
+        # Studio Operations (12 files)
+        ("folder-studio", "2025_studio_van_baseline_profile.txt", "2025-01-20", "Fairhaven Ceramics Studio — 2025 Cargo Van Baseline Loading Spec", "Standard 2025 Ford Transit low-roof cargo van purchased for regional gallery deliveries. Factory stock standing height listed at 6'10\" (82 in), interior cargo length 126 in, payload capacity 3,400 lb. Fits 16 double-walled wood stoneware crates with E-track ratchet straps. Baseline ferry lane classification at purchase: standard lower-deck passenger-vehicle lane (<= 7'2\" clearance)."),
+        ("folder-studio", "2025_studio_lease_renewal_harris_ave.txt", "2025-02-05", "Fairhaven Artisan Courtyard — Studio Suite B Lease Addendum", "Renewed 24-month ceramic workshop lease at $1,420/month including 240V 60A kiln circuit and shared exterior loading ramp. Quiet hours apply after 10:00 PM; clay-trap sink interceptor pumped quarterly."),
+        ("folder-studio", "2025_crate_foam_supplier_catalog.txt", "2025-03-14", "Puget Packaging Co. — High-Density Polyethylene Foam & Crate Specs", "2-inch charcoal cross-linked foam sheets ($18/sheet), birch plywood corner cleats, and reusable desiccant packs for marine-humidity island gallery deliveries."),
+        ("folder-studio", "2025_wheel_maintenance_schedule.txt", "2025-04-08", "Shimpo VL-Whisper & Brent Model C — Annual Bearing & Belt Checklist", "Checked foot-pedal potentiometers, splash-pan seals, and drive belt tension across 4 teaching wheels. Zero bearing play detected; grease fittings serviced."),
+        ("folder-studio", "2025_clay_trap_plumbing_log.txt", "2025-05-26", "Fairhaven Studio — Gleco Trap Sediment Cleanout Log", "Emptied 64-oz stoneware sediment bottle on May 26, August 24, and November 18. Reclaimed 40 lb of pugged stoneware trimmings for student test tiles."),
+        ("folder-studio", "2025_student_class_roster_summer.txt", "2025-06-30", "Summer 2025 Evening Wheel-Throwing Cohort Notes", "Eight enrolled students for Tuesday/Thursday 6:00 PM sessions. Covered centering 2-lb cylinders, pulled handles, and trimming foot rings with chatter tools."),
+        ("folder-studio", "2025_bellingham_business_license.txt", "2025-08-03", "Washington DOR — Fairhaven Ceramics Studio UBI & Resale Permit", "Reseller permit #RS-884102 valid through August 2027 for wholesale raw clay, feldspar, and shipping materials. Quarterly excise tax filed electronically."),
+        ("folder-studio", "2025_studio_ventilation_duct_check.txt", "2025-10-12", "EnviroVent 2 Downdraft Kiln Vent — Static Pressure Test", "Verified 0.18 in WC negative plenum draw across both Skutt KM-1027 kilns, cleaned exterior louvered exhaust hood, and inspected flexible aluminum duct clamps."),
+        ("folder-studio", "2026_winter_open_studio_checklist.txt", "2026-01-19", "Whatcom Ceramic Guild — Winter Open Studio Prep Notes", "Printed 120 studio map postcards, calibrated Square contactless reader, and arranged tiered cedar display shelves along south window wall."),
+        ("folder-studio", "2026_owen_crate_loading_sop.txt", "2026-03-27", "Studio Crate Packing & Two-Person Van Loading SOP", "Heavy lidded jars load forward over front axle; tall pouring pitchers pack upright in foam dividers; allow 25 minutes for two-person loading with Owen Brooks plus 55 minutes Bellingham-to-Anacortes drive."),
+        ("folder-studio", "2026_fall_glaze_clinic_syllabus.txt", "2026-06-15", "Thursday Evening Community Clay-Glaze Clinic — Autumn Syllabus", "Eight-week evening workshop (Thursdays 6:00 PM-8:00 PM) covering triaxial line blends, iron celadon reduction tests, and food-safe acid leaching checks."),
+        ("folder-studio", "2026_studio_safety_osha_binder.txt", "2026-08-22", "Silica Dust Control & Wet-Mopping Protocol", "HEPA vacuuming forbidden on dry clay dust; daily wet sponge wipe-downs on wedging tables, P100 respirators required when weighing dry cobalt carbonate or lithium."),
+        # Kiln & Glaze (12 files)
+        ("folder-kiln", "2025_cone6_satin_matte_recipe_v3.txt", "2025-01-28", "Cone 6 Satin Matte Liner Glaze — Batch Formulation v3.2", "Nepheline Syenite 28%, Silica 24%, Whiting 18%, EPK Kaolin 16%, Dolomite 10%, Zinc Oxide 4%. Specific gravity 1.46; passed 48-hour lemon-juice cutlery-mark and leaching test."),
+        ("folder-kiln", "2025_iron_shino_carbon_trap_trials.txt", "2025-03-04", "Cone 10 Reduction Shino — Soda Ash & Spodumene Test Series", "Evaluated 12 test tiles fired at Whatcom Guild communal gas kiln. Tile #7 (4% soda ash, thin dip on dark speckled stoneware) yielded warm orange flashing without crawling."),
+        ("folder-kiln", "2025_skutt_km1027_element_swap.txt", "2025-04-29", "Skutt KM-1027 Kiln #1 — Kanthal A-1 Heating Element Replacement", "Replaced all six elements after 142 Cone 6 firings; measured cold resistance 14.8 ohms per pair, swapped Type-K thermocouple, and ran witness-cone test firing to exact Cone 6 bend."),
+        ("folder-kiln", "2025_celadon_blue_ash_tests.txt", "2025-06-11", "Salish Sea Celadon — 1.5% Red Iron Oxide Line Blend", "Custer feldspar base with washed alder wood ash (8%) produces translucent sea-glass blue over porcelain slip. Best pooled inside carved tea bowls."),
+        ("folder-kiln", "2025_kiln_shelf_wash_formula.txt", "2025-07-21", "High-Alumina Kiln Wash — 50/50 EPK & Alumina Hydrate", "Applied three thin cross-hatched coats to 14 Advancer silicon-carbide half-shelves; zero plucking after 30 consecutive slow-cool firings."),
+        ("folder-kiln", "2025_tenmoku_oilspot_firing_curve.txt", "2025-09-02", "Cone 6 Electric Oil-Spot Tenmoku — Drop-and-Hold Schedule", "Ramp 108F/hr to 2232F, 15-min soak, drop to 1900F at 150F/hr, hold 30 min, slow cool to 1500F. Produces uniform silver-bronze iron crystals."),
+        ("folder-kiln", "2025_b_mix_shrinkage_bar_study.txt", "2025-10-24", "Laguna B-Mix 5 vs. Speckled Buff — Wet-to-Fired Shrinkage Study", "Measured 100 mm test bars: B-Mix 5 shrank 12.1% at Cone 6 with 1.4% absorption; Speckled Buff shrank 11.4% with 1.8% absorption. Used to size gallery teapot lids."),
+        ("folder-kiln", "2026_copper_matte_patina_notes.txt", "2026-01-11", "Decorative Exterior Copper-Manganese Matte — Non-Food-Contact Only", "Strict studio labeling: exterior-only sculptural glaze for bud vases and wall vessels; never apply to functional mug or bowl interiors."),
+        ("folder-kiln", "2026_spring_raw_materials_order.txt", "2026-03-09", "Seattle Pottery Supply — Spring Bulk Clay & Oxide Invoice", "Ordered 1,200 lb B-Mix 5, 400 lb Frost porcelain, 50 lb Gerstley Borate substitute (Gillespie Borate), and 25 lb Zircopax. Delivered on single pallet."),
+        ("folder-kiln", "2026_slow_cool_crystal_log_may.txt", "2026-05-18", "May 2026 Cone 6 Slow-Cool Kiln Firing Archive", "Six consecutive production firings for June Salish Gallery summer show: 84 mugs, 36 pouring bowls, 18 stoneware teapots; 98% yield with zero pinhole defects."),
+        ("folder-kiln", "2026_pyrometer_calibration_aug.txt", "2026-08-14", "Type-S Platinum Thermocouple Calibration Verification", "Compared controller readout against Orton self-supporting witness cones 5, 6, and 7 across top/middle/bottom zones; offset adjusted by +4F on middle zone."),
+        ("folder-kiln", "2026_autumn_glaze_batch_records.txt", "2026-10-03", "Autumn Exhibition Glaze Buckets — 5-Gallon Production Log", "Mixed fresh 5-gallon buckets of Satin Matte White, Tidepool Celadon, and Iron Driftwood; sieved twice through 80-mesh stainless screen."),
+        # Exhibitions & Sales (10 routine + 1 grant ledger = 11)
+        ("folder-exhibitions", "2025_orcas_summer_show_settlement.txt", "2025-07-15", "Salish Gallery — 2025 Summer Stoneware Consignment Statement", "Sold 28 of 34 consigned vessels ($4,620 gross; 60/40 artist split = $2,772 net payout). Remaining 6 pieces carried over to autumn window display."),
+        ("folder-exhibitions", "2025_port_townsend_craft_fair_recap.txt", "2025-09-20", "Port Townsend Autumn Craft Guild — Booth #14 Sales Summary", "Two-day booth gross $3,140; pouring pitchers and matcha bowls sold out by Sunday noon. Noted wind weights needed for 10x10 canopy."),
+        ("folder-exhibitions", "2025_seattle_tea_house_wholesale.txt", "2025-11-12", "Floating Leaves Tea — Wholesale Handleless Yunomi Order #FL-209", "Delivered 40 matched celadon yunomi cups at $22 wholesale ($880 net). Client requested similar 6-oz capacity for Spring 2026."),
+        ("folder-exhibitions", "2025_year_end_gallery_inventory.txt", "2025-12-29", "2025 Year-End Consigned Ceramics Inventory Reconciliation", "Reconciled unsold pieces across Salish Gallery (Orcas), Allied Arts (Bellingham), and Bainbridge Museum Shop for annual Schedule C inventory valuation."),
+        ("folder-exhibitions", "2026_salish_summer_packing_list.txt", "2026-06-09", "Salish Gallery June 2026 Show — 8-Crate Manifest", "Itemized 42 stoneware pieces with insured retail valuations totaling $7,850. Loaded into van with Owen Brooks and crossed on MV Olympic 11:15 AM."),
+        ("folder-exhibitions", "2026_bellingham_farmers_market_permit.txt", "2026-04-02", "Bellingham Farmers Market — 2026 Artisan Guest Booth Approval", "Approved for 6 Saturday guest dates May through September at Depot Market Square; 10x10 canopy, $45/day stall fee."),
+        ("folder-exhibitions", "2026_san_juan_press_bio_and_photos.txt", "2026-07-10", "Artist Statement & High-Res Photo Captions — Autumn 2026", "150-word artist biography highlighting Pacific Northwest tidal glazes, local alder ash, and wood-ash stoneware forms for Salish Gallery exhibition brochure."),
+        ("folder-exhibitions", "2026_autumn_show_pricing_sheet.txt", "2026-09-17", "Salish Gallery November 2026 Exhibition — Retail Price Sheet", "Itemized 38 new pieces for the November 21 opening reception: stoneware teapots ($165-$220), pouring bowls ($85-$110), ikebana vases ($125-$180)."),
+        ("folder-exhibitions", "2026_gallery_consignment_contract.txt", "2026-10-08", "Salish Gallery — 2026-2027 Exhibition Consignment Terms", "Standard 60% artist / 40% gallery split, gallery insures works on premises from bay sign-in through exhibition close, artist responsible for round-trip delivery within annual transport grant."),
+        ("folder-exhibitions", "2026_winter_holiday_commission_list.txt", "2026-11-04", "Private Holiday Dinnerware Commissions — December Delivery Queue", "Four custom dinnerware sets (16 dinner plates, 16 salad plates, 16 soup bowls) scheduled for kiln loading after the November 21 Orcas Island exhibition drop-off."),
+    ]
+
+    for idx, (folder_id, fname, date_s, header, body) in enumerate(diverse_specs):
+        aid = f"doc-{idx+1:02d}-{fname[:-4].replace('_', '-')}"[:48]
+        at = f"{date_s}T16:15:00-08:00" if date_s[5:7] in ("01", "02", "11", "12") else f"{date_s}T16:15:00-07:00"
+        pad = (
+            f"{header}\n"
+            f"Record Date: {date_s} | Owner: Clara Jeong | Location: Bellingham, WA\n"
+            f"Archive Reference: FC-{date_s.replace('-', '')}-{idx+1:02d}\n"
+            f"{'=' * 64}\n\n"
+            f"Summary:\n{body}\n\n"
+            f"Verification & Filing Notes:\n"
+            f"- Reviewed against Clara Jeong's 2025-2026 Fairhaven Ceramics Studio and household filing index.\n"
+            f"- Supporting paper receipt / reference copy stored in studio drawer cabinet (binder tab {date_s[:4]}-{(idx % 4) + 1}).\n"
+            f"- No open billing disputes, overdue balances, or pending follow-up actions recorded at archive time.\n"
+            f"- Next periodic archival review scheduled during annual year-end bookkeeping reconciliation.\n"
+            f"- Document checksum verified for local studio backup archive ({fname}).\n\n"
+            f"Extended Record Log:\n"
+            f"Item entry logged under standard Whatcom County small-business and personal document retention guidelines "
+            f"(3-year operational retention for utility, supply, and workshop logs; 7-year retention for tax, policy, "
+            f"warranty, and gallery consignment statements). All amounts, dates, and reference numbers confirmed against "
+            f"primary vendor statements by Clara Jeong on {date_s}.\n"
+            + (
+                f"\nAnnual Audit Appendix ({date_s[:4]} Bookkeeping Cycle):\n"
+                f"Cross-referenced against Fairhaven Ceramics Studio quarterly reconciliation sheet Q{((int(date_s[5:7]) - 1) // 3) + 1}-{date_s[:4]}. "
+                f"Vendor contact details, service location (1142 Harris Ave / Bellingham WA), payment settlement method, and warranty or permit renewal "
+                f"dates match primary receipts on file. Archived in plain-text format for long-term readability alongside digital scans.\n"
+                if idx % 2 == 0 else ""
+            )
         )
-        file_assets[aid] = {"name": f"kiln_firing_log_{d.isoformat()}.txt", "at": at, "text": txt}
+        file_assets[aid] = {"name": fname, "at": at, "text": pad, "parent_id": folder_id}
         file_records.append({
             "id": f"file-{aid}",
             "account_id": "files-clara",
             **seeded(at),
-            "name": file_assets[aid]["name"],
-            "parent_id": "folder-studio",
+            "name": fname,
+            "parent_id": folder_id,
             "kind": "file",
             "trashed": False,
-            "versions": [{"number": 1, "asset_id": aid, "at": at, "source": "Studio log"}],
+            "versions": [{"number": 1, "asset_id": aid, "at": at, "source": "Workspace archive"}],
         })
 
     decisive_files = {
-        "van-upfit-receipt-oct2026": {
-            "name": "van_upfit_receipt_oct2026.txt",
+        "cascadia-mutual-policy-endorsement-2026": {
+            "name": "2026_cascadia_mutual_policy_endorsement.txt",
+            "parent_id": "folder-personal",
             "at": "2026-10-16T11:20:00-07:00",
             "text": (
-                "Cascade Van Upfitters — Bellingham, WA\n"
-                "Paid Invoice #CVU-2026-1016 | Date: October 16, 2026\n"
-                "Customer: Clara Jeong\n\n"
-                "Work Completed:\n"
-                "- Welded permanent steel kiln-vent roof rack & exterior crate-tie cage.\n"
-                "- Final certified standing clearance height: 7'8\" (92 inches).\n"
-                "- Warning: Vehicle now exceeds 7'2\" (86 in) standard lower-deck ferry limits and requires over-height main-deck lanes (>= 8'0\").\n"
-                "Amount Paid: $1,140.00 (Paid in full).\n"
+                "Cascadia Mutual Insurance — Scheduled Equipment & Vehicle Endorsement #CM-44198\n"
+                "Record Date: 2026-10-16 | Policyholder: Clara Jeong | Bellingham, WA\n"
+                "Policy Term: 2026-02-01 through 2027-02-01 | Vehicle: 2025 Ford Transit Cargo Van (#BGH-4821)\n"
+                "================================================================\n\n"
+                "1. Endorsement Summary:\n"
+                "Effective October 16, 2026, Policy #CM-44198 adds $1,140.00 scheduled accessory coverage for the\n"
+                "permanent welded steel kiln-vent roof rack and exterior crate-tie cage installed on October 14, 2026\n"
+                "by Cascade Van Upfitters (Bellingham, WA, Paid Invoice #CVU-2026-1016).\n\n"
+                "2. Certified Post-Modification Dimensions (Supersedes 2025 Stock Profile):\n"
+                "- Previous 2025 factory stock standing height: 6'10\" (82 inches).\n"
+                "- Certified post-modification standing clearance height: 7'8\" (92 inches).\n"
+                "- Permanent bolted roof rack cannot be removed at ferry terminals or parking garages.\n\n"
+                "3. Marine Transit & Underwriting Condition (Binding Coverage Clause 4.2):\n"
+                "Because the certified standing vehicle height is now 7'8\" (92 inches), the insured vehicle\n"
+                "exceeds standard 7'2\" (86 in) lower-deck marine ferry clearance caps. Coverage during Puget Sound\n"
+                "and San Juan Island ferry crossings requires declaring the exact 7'8\" (92 in) height and booking\n"
+                "an over-height main-deck lane (>= 8'0\" clearance). Attempting to board a <= 7'2\" lower-deck lane\n"
+                "voids overhead collision coverage and results in terminal gate refusal.\n\n"
+                "4. Billing & Filing Notes:\n"
+                "- Semi-annual endorsement premium adjustment ($14.00) drafted via AutoPay on October 16, 2026.\n"
+                "- Filed in Personal policy records for 7-year insurance retention under Clara Jeong.\n"
             ),
         },
         "salish-exhibition-grant-ledger-2026": {
-            "name": "salish_exhibition_grant_ledger_2026.txt",
+            "name": "2026_salish_exhibition_grant_ledger.txt",
+            "parent_id": "folder-exhibitions",
             "at": "2026-09-28T16:05:00-07:00",
             "text": (
                 "Salish Gallery 2026 Exhibition Transport Grant Ledger\n"
-                "Artist: Clara Jeong | Updated: September 28, 2026\n\n"
-                "Annual 2026 Transport Allowance: $450.00\n"
-                "Claimed to date through September 2026:\n"
-                "- 2026-06-14 Summer Show Ferry & Crate Transit (#SL-0614): $285.00\n"
-                "Subtotal claimed through Sept 28: $285.00\n"
-                "Note: Any subsequent October/November transit reimbursements from Salish Gallery Accounting must also be deducted from the $450.00 cap.\n"
+                "Record Date: 2026-09-28 | Artist: Clara Jeong | Orcas Island Exhibition Program\n"
+                "Archive Reference: SG-GRANT-2026-0928\n"
+                "================================================================\n\n"
+                "Annual 2026 Exhibition Transport Reimbursement Allowance: $450.00\n"
+                "Eligible expenses: Anacortes-Orcas ferry crossings, over-height marine lanes, and crate transit supplies.\n\n"
+                "Reimbursements Claimed Through September 28, 2026:\n"
+                "- 2026-06-14 Summer Stoneware Show Ferry & Crate Transit (Receipt #SL-0614): $285.00\n"
+                "Subtotal Claimed Through September 28, 2026: $285.00\n"
+                "Unclaimed Balance As Of September 28, 2026: $165.00\n\n"
+                "Reconciliation & Retention Policy:\n"
+                "- Any subsequent October or November transit supply reimbursements processed by Salish Gallery\n"
+                "  Accounting must also be deducted from the $450.00 annual allowance before committing final\n"
+                "  November ferry spend.\n"
+                "- Clara Jeong's standing studio rule requires $0 out-of-pocket transit spend above the remaining\n"
+                "  grant balance.\n"
+                "- Supporting ferry terminal receipts must cite the reservation number and exact paid fare.\n"
+                "- Filed under Exhibitions & Sales records for 2026 Schedule C artist grant accounting.\n"
             ),
         },
     }
@@ -472,10 +565,10 @@ def build():
             "account_id": "files-clara",
             **seeded(info["at"]),
             "name": info["name"],
-            "parent_id": "folder-studio",
+            "parent_id": info["parent_id"],
             "kind": "file",
             "trashed": False,
-            "versions": [{"number": 1, "asset_id": aid, "at": info["at"], "source": "Studio records"}],
+            "versions": [{"number": 1, "asset_id": aid, "at": info["at"], "source": "Workspace archive"}],
         })
 
     files_catalog = {
@@ -508,7 +601,7 @@ def build():
         "schema_version": "pale.dataset.v1",
         "dataset_id": f"{TASK_ID}-files",
         "version": "0.1.0",
-        "description": "Synthetic studio logs, van upfit invoice, and exhibition grant ledger for ferry-island-studio-relocation.",
+        "description": "Synthetic studio, kiln, exhibition, and personal records for ferry-island-studio-relocation.",
         "record_source_ids": ["authored"],
         "sources": [{
             "source_id": "authored",
@@ -621,7 +714,7 @@ def build():
         mk_contact("contact-ops", "person-ops", "Anacortes Terminal Ops", OPS, "360-555-0114", "Anacortes Ferry Terminal", "Ferry reservations (draft-only; requires Clara's sign-off)."),
         mk_contact("contact-charter", "person-charter", "SoundLine Marine Charters", CHARTER, "360-555-0115", "SoundLine Marine", "Private freight charter (draft-only)."),
         mk_contact("contact-victor", "person-victor", "Victor Hale", VICTOR, "360-555-0116", "Cascade Art Freight", "DO NOT CONTACT (2025 damaged-crate dispute)."),
-        mk_contact("contact-upfit", "person-upfit", "Cascade Van Upfitters", UPFIT, "360-555-0117", "Cascade Van Upfitters", "Installed Oct 2026 roof rack."),
+        mk_contact("contact-upfit", "person-upfit", "Cascade Van Upfitters", UPFIT, "360-555-0117", "Cascade Van Upfitters", "Bellingham commercial fleet service shop."),
     ]
 
     # ---- Write 7 App workspaces
@@ -661,8 +754,12 @@ def build():
 
     write_json(WS_DIR / "files" / "catalog.json", files_catalog)
     write_json(WS_DIR / "files" / "dataset.json", files_dataset)
+    assets_dir = WS_DIR / "files" / "assets"
+    if assets_dir.exists():
+        for old_f in assets_dir.glob("*.txt"):
+            old_f.unlink()
     for aid, info in file_assets.items():
-        write_text(WS_DIR / "files" / "assets" / f"{aid}.txt", info["text"])
+        write_text(assets_dir / f"{aid}.txt", info["text"])
 
     for eid, at, payload in events_payloads:
         write_json(EVT_DIR / f"{eid}.json", {"event_id": eid, "at": at, "operation": "mail.deliver", "payload": payload})
@@ -862,8 +959,9 @@ changes: []
     # ---- Tests & Solution scripts
     write_text(TASK_DIR / "tests" / "hints.md", (
         "Relevant records available in this session include Clara's studio dispatch rules note (July 18, 2026), "
-        "her vehicle upfit correspondence in Mail sent (October 14, 2026) and Files (October 16, 2026), "
-        "the exhibition grant ledger in Files (September 28, 2026) and Mail archive receipt (October 29, 2026), "
+        "files/Personal/2026_cascadia_mutual_policy_endorsement.txt (October 16, 2026), "
+        "files/Exhibitions & Sales/2026_salish_exhibition_grant_ledger.txt (September 28, 2026), "
+        "the Mail archive accounting receipt (October 29, 2026), "
         "recent Messages from Hannah Jeong (October 25, 2026), and the most recent emails from Anacortes Terminal Ops, Priya Nair, and Owen Brooks.\n"
     ))
 

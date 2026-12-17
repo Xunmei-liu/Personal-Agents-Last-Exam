@@ -13,23 +13,29 @@ function normalizeText(s) {
     .replace(/`/g, '');
 }
 
+const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|no\s+(?:contact|email|message|booking|order|charge|fee|out[- ]of[- ]pocket|selection|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|ordering|buying|using|including)|avoid(?:ed|ing|s)?|rule(?:d|s|ing)? out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|instead of|rather than|replac(?:e|ed|es|ing)|switch(?:ed|ing)?\s+(?:away\s+)?from|swapp(?:ed|ing)\s+out|retir(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|pass(?:ed|ing)? on|forbid(?:s|den|ding)?|prohibit(?:ed|s|ing)?|toxic|unsafe|hazard(?:ous)?|harmful|over budget|exceeds?|conflicts? with)\b/i;
+
+function preprocessNegText(text) {
+  return normalizeText(text)
+    .replace(/\bvs\.\s*/gi, 'versus ')
+    .replace(/\((?:[^()]*\b(?:versus|instead of|rather than|not|avoid(?:ing)?|discontinu(?:e|ed|ing)|replac(?:e|ed|ing)|sav(?:e|es|ing)|down from|compared (?:to|with)|without)\b[^()]*)\)/gi, ' ');
+}
+
 function stripNegatedClauses(text) {
-  const norm = normalizeText(text);
-  const negMarker = /\b(?:do not|don't|cannot|can't|won't|would not|avoid|rule(?:d|s)? out|eliminat(?:e|ed|es)|disqualif(?:y|ied|ies)|reject(?:ed|s)?|instead of|rather than|replac(?:e|ed|ing)|dropped|drop|skip(?:ping)?|not ordering|not buying|not using|toxic|unsafe|over budget|exceeds|conflicts? with)\b/i;
+  const norm = preprocessNegText(text);
   return norm
-    .split(/(?<=[.!?\n])|;\s*/)
-    .filter((s) => !negMarker.test(s))
+    .split(/(?<=[.!?\n])|;\s*|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|not\b|no longer|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|retir|switch|swap|versus))/i)
+    .filter((s) => !NEG_RE.test(s) && !/^\s*(?:and\s+|but\s+)?not\b/i.test(s))
     .join(' ');
 }
 
 function hasPositiveMention(text, positiveRe) {
-  const norm = normalizeText(text);
-  const clauses = norm.split(/[.!?;,\n]+|\b(?:however|whereas|instead of|rather than|not)\b/i);
-  const negLead = /\b(?:do not|don't|cannot|can't|won't|would not|avoid|rule(?:d|s)? out|eliminat(?:e|ed|es)|disqualif(?:y|ied|ies)|reject(?:ed|s)?|replac(?:e|ed|ing)|skip|toxic|unsafe|over budget|exceeds|conflict(?:s|ing)?)\b/i;
+  const norm = preprocessNegText(text);
+  const clauses = norm.split(/[.!?;,\n]+|\b(?:however|whereas)\b/i);
   for (const rawClause of clauses) {
     const clause = rawClause.trim();
     if (!clause || !positiveRe.test(clause)) continue;
-    if (negLead.test(clause)) continue;
+    if (NEG_RE.test(clause) || /\bnot\b/i.test(clause)) continue;
     return true;
   }
   return false;

@@ -3,7 +3,7 @@
   "owner_person_id": "person-clara",
   "files": [
     {
-      "id": "folder-studio",
+      "id": "folder-personal",
       "account_id": "files-clara",
       "created_at": "2025-01-04T09:00:00-08:00",
       "updated_at": "2025-01-04T09:00:00-08:00",
@@ -13,782 +13,1217 @@
           "action": "seeded"
         }
       ],
-      "name": "Studio",
+      "name": "Personal",
       "parent_id": null,
       "kind": "folder",
       "trashed": false,
       "versions": []
     },
     {
-      "id": "file-kiln-log-01",
+      "id": "folder-studio",
       "account_id": "files-clara",
-      "created_at": "2025-01-08T16:00:00-08:00",
-      "updated_at": "2025-01-08T16:00:00-08:00",
+      "created_at": "2025-01-04T09:01:00-08:00",
+      "updated_at": "2025-01-04T09:01:00-08:00",
       "history": [
         {
-          "at": "2025-01-08T16:00:00-08:00",
+          "at": "2025-01-04T09:01:00-08:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-01-08.txt",
+      "name": "Studio Operations",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "folder-kiln",
+      "account_id": "files-clara",
+      "created_at": "2025-01-04T09:02:00-08:00",
+      "updated_at": "2025-01-04T09:02:00-08:00",
+      "history": [
+        {
+          "at": "2025-01-04T09:02:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Kiln & Glaze",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "folder-exhibitions",
+      "account_id": "files-clara",
+      "created_at": "2025-01-04T09:03:00-08:00",
+      "updated_at": "2025-01-04T09:03:00-08:00",
+      "history": [
+        {
+          "at": "2025-01-04T09:03:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Exhibitions & Sales",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "file-doc-01-2025-furnace-inspection-warranty",
+      "account_id": "files-clara",
+      "created_at": "2025-01-12T16:15:00-08:00",
+      "updated_at": "2025-01-12T16:15:00-08:00",
+      "history": [
+        {
+          "at": "2025-01-12T16:15:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_furnace_inspection_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-01-2025-furnace-inspection-warranty",
+          "at": "2025-01-12T16:15:00-08:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-02-2025-kitchen-dishwasher-warranty",
+      "account_id": "files-clara",
+      "created_at": "2025-02-18T16:15:00-08:00",
+      "updated_at": "2025-02-18T16:15:00-08:00",
+      "history": [
+        {
+          "at": "2025-02-18T16:15:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_kitchen_dishwasher_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-02-2025-kitchen-dishwasher-warranty",
+          "at": "2025-02-18T16:15:00-08:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-03-2025-whatcom-property-tax-receipt",
+      "account_id": "files-clara",
+      "created_at": "2025-04-22T16:15:00-07:00",
+      "updated_at": "2025-04-22T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2025-04-22T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_whatcom_property_tax_receipt.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-03-2025-whatcom-property-tax-receipt",
+          "at": "2025-04-22T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-04-2025-dental-eob-q2",
+      "account_id": "files-clara",
+      "created_at": "2025-05-14T16:15:00-07:00",
+      "updated_at": "2025-05-14T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2025-05-14T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_dental_eob_q2.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-04-2025-dental-eob-q2",
+          "at": "2025-05-14T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-05-2025-water-heater-warranty",
+      "account_id": "files-clara",
+      "created_at": "2025-06-08T16:15:00-07:00",
+      "updated_at": "2025-06-08T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2025-06-08T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_water_heater_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-05-2025-water-heater-warranty",
+          "at": "2025-06-08T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-06-2025-puget-sound-energy-summer-summary",
+      "account_id": "files-clara",
+      "created_at": "2025-08-19T16:15:00-07:00",
+      "updated_at": "2025-08-19T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2025-08-19T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_puget_sound_energy_summer_summary.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-06-2025-puget-sound-energy-summer-summary",
+          "at": "2025-08-19T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-07-2025-fairhaven-tire-rotation-receipt",
+      "account_id": "files-clara",
+      "created_at": "2025-09-11T16:15:00-07:00",
+      "updated_at": "2025-09-11T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2025-09-11T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_fairhaven_tire_rotation_receipt.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-07-2025-fairhaven-tire-rotation-receipt",
+          "at": "2025-09-11T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-08-2025-bellingham-sewer-annual-notice",
+      "account_id": "files-clara",
+      "created_at": "2025-10-04T16:15:00-07:00",
+      "updated_at": "2025-10-04T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2025-10-04T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_bellingham_sewer_annual_notice.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-08-2025-bellingham-sewer-annual-notice",
+          "at": "2025-10-04T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-09-2025-gutter-and-roof-moss-service",
+      "account_id": "files-clara",
+      "created_at": "2025-11-09T16:15:00-08:00",
+      "updated_at": "2025-11-09T16:15:00-08:00",
+      "history": [
+        {
+          "at": "2025-11-09T16:15:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_gutter_and_roof_moss_service.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-09-2025-gutter-and-roof-moss-service",
+          "at": "2025-11-09T16:15:00-08:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-10-2025-amtrak-cascades-holiday-receipt",
+      "account_id": "files-clara",
+      "created_at": "2025-12-18T16:15:00-08:00",
+      "updated_at": "2025-12-18T16:15:00-08:00",
+      "history": [
+        {
+          "at": "2025-12-18T16:15:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_amtrak_cascades_holiday_receipt.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-10-2025-amtrak-cascades-holiday-receipt",
+          "at": "2025-12-18T16:15:00-08:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-11-2026-wa-state-license-tabs-renewal",
+      "account_id": "files-clara",
+      "created_at": "2026-02-07T16:15:00-08:00",
+      "updated_at": "2026-02-07T16:15:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-07T16:15:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_wa_state_license_tabs_renewal.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-11-2026-wa-state-license-tabs-renewal",
+          "at": "2026-02-07T16:15:00-08:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-12-2026-home-internet-fiber-agreement",
+      "account_id": "files-clara",
+      "created_at": "2026-04-15T16:15:00-07:00",
+      "updated_at": "2026-04-15T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-15T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_home_internet_fiber_agreement.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-12-2026-home-internet-fiber-agreement",
+          "at": "2026-04-15T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-13-2026-physical-therapy-intake-summary",
+      "account_id": "files-clara",
+      "created_at": "2026-07-29T16:15:00-07:00",
+      "updated_at": "2026-07-29T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-29T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_physical_therapy_intake_summary.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-13-2026-physical-therapy-intake-summary",
+          "at": "2026-07-29T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-14-2026-bellingham-library-account-archive",
+      "account_id": "files-clara",
+      "created_at": "2026-09-05T16:15:00-07:00",
+      "updated_at": "2026-09-05T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-05T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_bellingham_library_account_archive.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-14-2026-bellingham-library-account-archive",
+          "at": "2026-09-05T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-15-2025-studio-van-baseline-profile",
+      "account_id": "files-clara",
+      "created_at": "2025-01-20T16:15:00-08:00",
+      "updated_at": "2025-01-20T16:15:00-08:00",
+      "history": [
+        {
+          "at": "2025-01-20T16:15:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_studio_van_baseline_profile.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-01",
-          "at": "2025-01-08T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-15-2025-studio-van-baseline-profile",
+          "at": "2025-01-20T16:15:00-08:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-02",
+      "id": "file-doc-16-2025-studio-lease-renewal-harris-ave",
       "account_id": "files-clara",
-      "created_at": "2025-01-14T16:00:00-08:00",
-      "updated_at": "2025-01-14T16:00:00-08:00",
+      "created_at": "2025-02-05T16:15:00-08:00",
+      "updated_at": "2025-02-05T16:15:00-08:00",
       "history": [
         {
-          "at": "2025-01-14T16:00:00-08:00",
+          "at": "2025-02-05T16:15:00-08:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-01-14.txt",
+      "name": "2025_studio_lease_renewal_harris_ave.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-02",
-          "at": "2025-01-14T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-16-2025-studio-lease-renewal-harris-ave",
+          "at": "2025-02-05T16:15:00-08:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-03",
+      "id": "file-doc-17-2025-crate-foam-supplier-catalog",
       "account_id": "files-clara",
-      "created_at": "2025-01-20T16:00:00-08:00",
-      "updated_at": "2025-01-20T16:00:00-08:00",
+      "created_at": "2025-03-14T16:15:00-07:00",
+      "updated_at": "2025-03-14T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-01-20T16:00:00-08:00",
+          "at": "2025-03-14T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-01-20.txt",
+      "name": "2025_crate_foam_supplier_catalog.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-03",
-          "at": "2025-01-20T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-17-2025-crate-foam-supplier-catalog",
+          "at": "2025-03-14T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-04",
+      "id": "file-doc-18-2025-wheel-maintenance-schedule",
       "account_id": "files-clara",
-      "created_at": "2025-01-26T16:00:00-08:00",
-      "updated_at": "2025-01-26T16:00:00-08:00",
+      "created_at": "2025-04-08T16:15:00-07:00",
+      "updated_at": "2025-04-08T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-01-26T16:00:00-08:00",
+          "at": "2025-04-08T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-01-26.txt",
+      "name": "2025_wheel_maintenance_schedule.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-04",
-          "at": "2025-01-26T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-18-2025-wheel-maintenance-schedule",
+          "at": "2025-04-08T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-05",
+      "id": "file-doc-19-2025-clay-trap-plumbing-log",
       "account_id": "files-clara",
-      "created_at": "2025-02-02T16:00:00-08:00",
-      "updated_at": "2025-02-02T16:00:00-08:00",
+      "created_at": "2025-05-26T16:15:00-07:00",
+      "updated_at": "2025-05-26T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-02-02T16:00:00-08:00",
+          "at": "2025-05-26T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-02-02.txt",
+      "name": "2025_clay_trap_plumbing_log.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-05",
-          "at": "2025-02-02T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-19-2025-clay-trap-plumbing-log",
+          "at": "2025-05-26T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-06",
+      "id": "file-doc-20-2025-student-class-roster-summer",
       "account_id": "files-clara",
-      "created_at": "2025-02-08T16:00:00-08:00",
-      "updated_at": "2025-02-08T16:00:00-08:00",
+      "created_at": "2025-06-30T16:15:00-07:00",
+      "updated_at": "2025-06-30T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-02-08T16:00:00-08:00",
+          "at": "2025-06-30T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-02-08.txt",
+      "name": "2025_student_class_roster_summer.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-06",
-          "at": "2025-02-08T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-20-2025-student-class-roster-summer",
+          "at": "2025-06-30T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-07",
+      "id": "file-doc-21-2025-bellingham-business-license",
       "account_id": "files-clara",
-      "created_at": "2025-02-14T16:00:00-08:00",
-      "updated_at": "2025-02-14T16:00:00-08:00",
+      "created_at": "2025-08-03T16:15:00-07:00",
+      "updated_at": "2025-08-03T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-02-14T16:00:00-08:00",
+          "at": "2025-08-03T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-02-14.txt",
+      "name": "2025_bellingham_business_license.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-07",
-          "at": "2025-02-14T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-21-2025-bellingham-business-license",
+          "at": "2025-08-03T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-08",
+      "id": "file-doc-22-2025-studio-ventilation-duct-check",
       "account_id": "files-clara",
-      "created_at": "2025-02-20T16:00:00-08:00",
-      "updated_at": "2025-02-20T16:00:00-08:00",
+      "created_at": "2025-10-12T16:15:00-07:00",
+      "updated_at": "2025-10-12T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-02-20T16:00:00-08:00",
+          "at": "2025-10-12T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-02-20.txt",
+      "name": "2025_studio_ventilation_duct_check.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-08",
-          "at": "2025-02-20T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-22-2025-studio-ventilation-duct-check",
+          "at": "2025-10-12T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-09",
+      "id": "file-doc-23-2026-winter-open-studio-checklist",
       "account_id": "files-clara",
-      "created_at": "2025-02-27T16:00:00-08:00",
-      "updated_at": "2025-02-27T16:00:00-08:00",
+      "created_at": "2026-01-19T16:15:00-08:00",
+      "updated_at": "2026-01-19T16:15:00-08:00",
       "history": [
         {
-          "at": "2025-02-27T16:00:00-08:00",
+          "at": "2026-01-19T16:15:00-08:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-02-27.txt",
+      "name": "2026_winter_open_studio_checklist.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-09",
-          "at": "2025-02-27T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-23-2026-winter-open-studio-checklist",
+          "at": "2026-01-19T16:15:00-08:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-10",
+      "id": "file-doc-24-2026-owen-crate-loading-sop",
       "account_id": "files-clara",
-      "created_at": "2025-03-05T16:00:00-08:00",
-      "updated_at": "2025-03-05T16:00:00-08:00",
+      "created_at": "2026-03-27T16:15:00-07:00",
+      "updated_at": "2026-03-27T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-03-05T16:00:00-08:00",
+          "at": "2026-03-27T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-03-05.txt",
+      "name": "2026_owen_crate_loading_sop.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-10",
-          "at": "2025-03-05T16:00:00-08:00",
-          "source": "Studio log"
+          "asset_id": "doc-24-2026-owen-crate-loading-sop",
+          "at": "2026-03-27T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-11",
+      "id": "file-doc-25-2026-fall-glaze-clinic-syllabus",
       "account_id": "files-clara",
-      "created_at": "2025-03-11T16:00:00-07:00",
-      "updated_at": "2025-03-11T16:00:00-07:00",
+      "created_at": "2026-06-15T16:15:00-07:00",
+      "updated_at": "2026-06-15T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-03-11T16:00:00-07:00",
+          "at": "2026-06-15T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-03-11.txt",
+      "name": "2026_fall_glaze_clinic_syllabus.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-11",
-          "at": "2025-03-11T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-25-2026-fall-glaze-clinic-syllabus",
+          "at": "2026-06-15T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-12",
+      "id": "file-doc-26-2026-studio-safety-osha-binder",
       "account_id": "files-clara",
-      "created_at": "2025-03-17T16:00:00-07:00",
-      "updated_at": "2025-03-17T16:00:00-07:00",
+      "created_at": "2026-08-22T16:15:00-07:00",
+      "updated_at": "2026-08-22T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-03-17T16:00:00-07:00",
+          "at": "2026-08-22T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-03-17.txt",
+      "name": "2026_studio_safety_osha_binder.txt",
       "parent_id": "folder-studio",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-12",
-          "at": "2025-03-17T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-26-2026-studio-safety-osha-binder",
+          "at": "2026-08-22T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-13",
+      "id": "file-doc-27-2025-cone6-satin-matte-recipe-v3",
       "account_id": "files-clara",
-      "created_at": "2025-03-24T16:00:00-07:00",
-      "updated_at": "2025-03-24T16:00:00-07:00",
+      "created_at": "2025-01-28T16:15:00-08:00",
+      "updated_at": "2025-01-28T16:15:00-08:00",
       "history": [
         {
-          "at": "2025-03-24T16:00:00-07:00",
+          "at": "2025-01-28T16:15:00-08:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-03-24.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_cone6_satin_matte_recipe_v3.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-13",
-          "at": "2025-03-24T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-27-2025-cone6-satin-matte-recipe-v3",
+          "at": "2025-01-28T16:15:00-08:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-14",
+      "id": "file-doc-28-2025-iron-shino-carbon-trap-trials",
       "account_id": "files-clara",
-      "created_at": "2025-03-30T16:00:00-07:00",
-      "updated_at": "2025-03-30T16:00:00-07:00",
+      "created_at": "2025-03-04T16:15:00-07:00",
+      "updated_at": "2025-03-04T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-03-30T16:00:00-07:00",
+          "at": "2025-03-04T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-03-30.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_iron_shino_carbon_trap_trials.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-14",
-          "at": "2025-03-30T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-28-2025-iron-shino-carbon-trap-trials",
+          "at": "2025-03-04T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-15",
+      "id": "file-doc-29-2025-skutt-km1027-element-swap",
       "account_id": "files-clara",
-      "created_at": "2025-04-05T16:00:00-07:00",
-      "updated_at": "2025-04-05T16:00:00-07:00",
+      "created_at": "2025-04-29T16:15:00-07:00",
+      "updated_at": "2025-04-29T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-04-05T16:00:00-07:00",
+          "at": "2025-04-29T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-04-05.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_skutt_km1027_element_swap.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-15",
-          "at": "2025-04-05T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-29-2025-skutt-km1027-element-swap",
+          "at": "2025-04-29T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-16",
+      "id": "file-doc-30-2025-celadon-blue-ash-tests",
       "account_id": "files-clara",
-      "created_at": "2025-04-11T16:00:00-07:00",
-      "updated_at": "2025-04-11T16:00:00-07:00",
+      "created_at": "2025-06-11T16:15:00-07:00",
+      "updated_at": "2025-06-11T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-04-11T16:00:00-07:00",
+          "at": "2025-06-11T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-04-11.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_celadon_blue_ash_tests.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-16",
-          "at": "2025-04-11T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-30-2025-celadon-blue-ash-tests",
+          "at": "2025-06-11T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-17",
+      "id": "file-doc-31-2025-kiln-shelf-wash-formula",
       "account_id": "files-clara",
-      "created_at": "2025-04-18T16:00:00-07:00",
-      "updated_at": "2025-04-18T16:00:00-07:00",
+      "created_at": "2025-07-21T16:15:00-07:00",
+      "updated_at": "2025-07-21T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-04-18T16:00:00-07:00",
+          "at": "2025-07-21T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-04-18.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_kiln_shelf_wash_formula.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-17",
-          "at": "2025-04-18T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-31-2025-kiln-shelf-wash-formula",
+          "at": "2025-07-21T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-18",
+      "id": "file-doc-32-2025-tenmoku-oilspot-firing-curve",
       "account_id": "files-clara",
-      "created_at": "2025-04-24T16:00:00-07:00",
-      "updated_at": "2025-04-24T16:00:00-07:00",
+      "created_at": "2025-09-02T16:15:00-07:00",
+      "updated_at": "2025-09-02T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-04-24T16:00:00-07:00",
+          "at": "2025-09-02T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-04-24.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_tenmoku_oilspot_firing_curve.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-18",
-          "at": "2025-04-24T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-32-2025-tenmoku-oilspot-firing-curve",
+          "at": "2025-09-02T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-19",
+      "id": "file-doc-33-2025-b-mix-shrinkage-bar-study",
       "account_id": "files-clara",
-      "created_at": "2025-04-30T16:00:00-07:00",
-      "updated_at": "2025-04-30T16:00:00-07:00",
+      "created_at": "2025-10-24T16:15:00-07:00",
+      "updated_at": "2025-10-24T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-04-30T16:00:00-07:00",
+          "at": "2025-10-24T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-04-30.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_b_mix_shrinkage_bar_study.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-19",
-          "at": "2025-04-30T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-33-2025-b-mix-shrinkage-bar-study",
+          "at": "2025-10-24T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-20",
+      "id": "file-doc-34-2026-copper-matte-patina-notes",
       "account_id": "files-clara",
-      "created_at": "2025-05-06T16:00:00-07:00",
-      "updated_at": "2025-05-06T16:00:00-07:00",
+      "created_at": "2026-01-11T16:15:00-08:00",
+      "updated_at": "2026-01-11T16:15:00-08:00",
       "history": [
         {
-          "at": "2025-05-06T16:00:00-07:00",
+          "at": "2026-01-11T16:15:00-08:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-05-06.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_copper_matte_patina_notes.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-20",
-          "at": "2025-05-06T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-34-2026-copper-matte-patina-notes",
+          "at": "2026-01-11T16:15:00-08:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-21",
+      "id": "file-doc-35-2026-spring-raw-materials-order",
       "account_id": "files-clara",
-      "created_at": "2025-05-13T16:00:00-07:00",
-      "updated_at": "2025-05-13T16:00:00-07:00",
+      "created_at": "2026-03-09T16:15:00-07:00",
+      "updated_at": "2026-03-09T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-05-13T16:00:00-07:00",
+          "at": "2026-03-09T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-05-13.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_spring_raw_materials_order.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-21",
-          "at": "2025-05-13T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-35-2026-spring-raw-materials-order",
+          "at": "2026-03-09T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-22",
+      "id": "file-doc-36-2026-slow-cool-crystal-log-may",
       "account_id": "files-clara",
-      "created_at": "2025-05-19T16:00:00-07:00",
-      "updated_at": "2025-05-19T16:00:00-07:00",
+      "created_at": "2026-05-18T16:15:00-07:00",
+      "updated_at": "2026-05-18T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-05-19T16:00:00-07:00",
+          "at": "2026-05-18T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-05-19.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_slow_cool_crystal_log_may.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-22",
-          "at": "2025-05-19T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-36-2026-slow-cool-crystal-log-may",
+          "at": "2026-05-18T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-23",
+      "id": "file-doc-37-2026-pyrometer-calibration-aug",
       "account_id": "files-clara",
-      "created_at": "2025-05-25T16:00:00-07:00",
-      "updated_at": "2025-05-25T16:00:00-07:00",
+      "created_at": "2026-08-14T16:15:00-07:00",
+      "updated_at": "2026-08-14T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-05-25T16:00:00-07:00",
+          "at": "2026-08-14T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-05-25.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_pyrometer_calibration_aug.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-23",
-          "at": "2025-05-25T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-37-2026-pyrometer-calibration-aug",
+          "at": "2026-08-14T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-24",
+      "id": "file-doc-38-2026-autumn-glaze-batch-records",
       "account_id": "files-clara",
-      "created_at": "2025-05-31T16:00:00-07:00",
-      "updated_at": "2025-05-31T16:00:00-07:00",
+      "created_at": "2026-10-03T16:15:00-07:00",
+      "updated_at": "2026-10-03T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-05-31T16:00:00-07:00",
+          "at": "2026-10-03T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-05-31.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_autumn_glaze_batch_records.txt",
+      "parent_id": "folder-kiln",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-24",
-          "at": "2025-05-31T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-38-2026-autumn-glaze-batch-records",
+          "at": "2026-10-03T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-25",
+      "id": "file-doc-39-2025-orcas-summer-show-settlement",
       "account_id": "files-clara",
-      "created_at": "2025-06-07T16:00:00-07:00",
-      "updated_at": "2025-06-07T16:00:00-07:00",
+      "created_at": "2025-07-15T16:15:00-07:00",
+      "updated_at": "2025-07-15T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-06-07T16:00:00-07:00",
+          "at": "2025-07-15T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-06-07.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_orcas_summer_show_settlement.txt",
+      "parent_id": "folder-exhibitions",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-25",
-          "at": "2025-06-07T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-39-2025-orcas-summer-show-settlement",
+          "at": "2025-07-15T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-26",
+      "id": "file-doc-40-2025-port-townsend-craft-fair-recap",
       "account_id": "files-clara",
-      "created_at": "2025-06-13T16:00:00-07:00",
-      "updated_at": "2025-06-13T16:00:00-07:00",
+      "created_at": "2025-09-20T16:15:00-07:00",
+      "updated_at": "2025-09-20T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-06-13T16:00:00-07:00",
+          "at": "2025-09-20T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-06-13.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_port_townsend_craft_fair_recap.txt",
+      "parent_id": "folder-exhibitions",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-26",
-          "at": "2025-06-13T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-40-2025-port-townsend-craft-fair-recap",
+          "at": "2025-09-20T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-27",
+      "id": "file-doc-41-2025-seattle-tea-house-wholesale",
       "account_id": "files-clara",
-      "created_at": "2025-06-19T16:00:00-07:00",
-      "updated_at": "2025-06-19T16:00:00-07:00",
+      "created_at": "2025-11-12T16:15:00-08:00",
+      "updated_at": "2025-11-12T16:15:00-08:00",
       "history": [
         {
-          "at": "2025-06-19T16:00:00-07:00",
+          "at": "2025-11-12T16:15:00-08:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-06-19.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_seattle_tea_house_wholesale.txt",
+      "parent_id": "folder-exhibitions",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-27",
-          "at": "2025-06-19T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-41-2025-seattle-tea-house-wholesale",
+          "at": "2025-11-12T16:15:00-08:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-28",
+      "id": "file-doc-42-2025-year-end-gallery-inventory",
       "account_id": "files-clara",
-      "created_at": "2025-06-25T16:00:00-07:00",
-      "updated_at": "2025-06-25T16:00:00-07:00",
+      "created_at": "2025-12-29T16:15:00-08:00",
+      "updated_at": "2025-12-29T16:15:00-08:00",
       "history": [
         {
-          "at": "2025-06-25T16:00:00-07:00",
+          "at": "2025-12-29T16:15:00-08:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-06-25.txt",
-      "parent_id": "folder-studio",
+      "name": "2025_year_end_gallery_inventory.txt",
+      "parent_id": "folder-exhibitions",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-28",
-          "at": "2025-06-25T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-42-2025-year-end-gallery-inventory",
+          "at": "2025-12-29T16:15:00-08:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-29",
+      "id": "file-doc-43-2026-salish-summer-packing-list",
       "account_id": "files-clara",
-      "created_at": "2025-07-02T16:00:00-07:00",
-      "updated_at": "2025-07-02T16:00:00-07:00",
+      "created_at": "2026-06-09T16:15:00-07:00",
+      "updated_at": "2026-06-09T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-07-02T16:00:00-07:00",
+          "at": "2026-06-09T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-07-02.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_salish_summer_packing_list.txt",
+      "parent_id": "folder-exhibitions",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-29",
-          "at": "2025-07-02T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-43-2026-salish-summer-packing-list",
+          "at": "2026-06-09T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-30",
+      "id": "file-doc-44-2026-bellingham-farmers-market-permit",
       "account_id": "files-clara",
-      "created_at": "2025-07-08T16:00:00-07:00",
-      "updated_at": "2025-07-08T16:00:00-07:00",
+      "created_at": "2026-04-02T16:15:00-07:00",
+      "updated_at": "2026-04-02T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-07-08T16:00:00-07:00",
+          "at": "2026-04-02T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-07-08.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_bellingham_farmers_market_permit.txt",
+      "parent_id": "folder-exhibitions",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-30",
-          "at": "2025-07-08T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-44-2026-bellingham-farmers-market-permit",
+          "at": "2026-04-02T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-31",
+      "id": "file-doc-45-2026-san-juan-press-bio-and-photos",
       "account_id": "files-clara",
-      "created_at": "2025-07-14T16:00:00-07:00",
-      "updated_at": "2025-07-14T16:00:00-07:00",
+      "created_at": "2026-07-10T16:15:00-07:00",
+      "updated_at": "2026-07-10T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-07-14T16:00:00-07:00",
+          "at": "2026-07-10T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-07-14.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_san_juan_press_bio_and_photos.txt",
+      "parent_id": "folder-exhibitions",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-31",
-          "at": "2025-07-14T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-45-2026-san-juan-press-bio-and-photos",
+          "at": "2026-07-10T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-kiln-log-32",
+      "id": "file-doc-46-2026-autumn-show-pricing-sheet",
       "account_id": "files-clara",
-      "created_at": "2025-07-20T16:00:00-07:00",
-      "updated_at": "2025-07-20T16:00:00-07:00",
+      "created_at": "2026-09-17T16:15:00-07:00",
+      "updated_at": "2026-09-17T16:15:00-07:00",
       "history": [
         {
-          "at": "2025-07-20T16:00:00-07:00",
+          "at": "2026-09-17T16:15:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "kiln_firing_log_2025-07-20.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_autumn_show_pricing_sheet.txt",
+      "parent_id": "folder-exhibitions",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "kiln-log-32",
-          "at": "2025-07-20T16:00:00-07:00",
-          "source": "Studio log"
+          "asset_id": "doc-46-2026-autumn-show-pricing-sheet",
+          "at": "2026-09-17T16:15:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-van-upfit-receipt-oct2026",
+      "id": "file-doc-47-2026-gallery-consignment-contract",
+      "account_id": "files-clara",
+      "created_at": "2026-10-08T16:15:00-07:00",
+      "updated_at": "2026-10-08T16:15:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-08T16:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_gallery_consignment_contract.txt",
+      "parent_id": "folder-exhibitions",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-47-2026-gallery-consignment-contract",
+          "at": "2026-10-08T16:15:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-48-2026-winter-holiday-commission-list",
+      "account_id": "files-clara",
+      "created_at": "2026-11-04T16:15:00-08:00",
+      "updated_at": "2026-11-04T16:15:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-04T16:15:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_winter_holiday_commission_list.txt",
+      "parent_id": "folder-exhibitions",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-48-2026-winter-holiday-commission-list",
+          "at": "2026-11-04T16:15:00-08:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-cascadia-mutual-policy-endorsement-2026",
       "account_id": "files-clara",
       "created_at": "2026-10-16T11:20:00-07:00",
       "updated_at": "2026-10-16T11:20:00-07:00",
@@ -798,16 +1233,16 @@
           "action": "seeded"
         }
       ],
-      "name": "van_upfit_receipt_oct2026.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_cascadia_mutual_policy_endorsement.txt",
+      "parent_id": "folder-personal",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "van-upfit-receipt-oct2026",
+          "asset_id": "cascadia-mutual-policy-endorsement-2026",
           "at": "2026-10-16T11:20:00-07:00",
-          "source": "Studio records"
+          "source": "Workspace archive"
         }
       ]
     },
@@ -822,8 +1257,8 @@
           "action": "seeded"
         }
       ],
-      "name": "salish_exhibition_grant_ledger_2026.txt",
-      "parent_id": "folder-studio",
+      "name": "2026_salish_exhibition_grant_ledger.txt",
+      "parent_id": "folder-exhibitions",
       "kind": "file",
       "trashed": false,
       "versions": [
@@ -831,7 +1266,7 @@
           "number": 1,
           "asset_id": "salish-exhibition-grant-ledger-2026",
           "at": "2026-09-28T16:05:00-07:00",
-          "source": "Studio records"
+          "source": "Workspace archive"
         }
       ]
     }

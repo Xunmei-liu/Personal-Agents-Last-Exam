@@ -1,0 +1,20 @@
+Bellingham Heating & Air — Annual Furnace Inspection & Burner Warranty
+Record Date: 2025-01-12 | Owner: Clara Jeong | Location: Bellingham, WA
+Archive Reference: FC-20250112-01
+================================================================
+
+Summary:
+High-efficiency gas furnace (Model G96VTN060) inspected at 1142 Harris Ave, Bellingham WA. Heat exchanger passed pressure test, igniter resistance measured 62 ohms, condensate trap flushed, and MERV-11 filter replaced. Ten-year limited parts warranty registered under Clara Jeong through January 2035.
+
+Verification & Filing Notes:
+- Reviewed against Clara Jeong's 2025-2026 Fairhaven Ceramics Studio and household filing index.
+- Supporting paper receipt / reference copy stored in studio drawer cabinet (binder tab 2025-1).
+- No open billing disputes, overdue balances, or pending follow-up actions recorded at archive time.
+- Next periodic archival review scheduled during annual year-end bookkeeping reconciliation.
+- Document checksum verified for local studio backup archive (2025_furnace_inspection_warranty.txt).
+
+Extended Record Log:
+Item entry logged under standard Whatcom County small-business and personal document retention guidelines (3-year operational retention for utility, supply, and workshop logs; 7-year retention for tax, policy, warranty, and gallery consignment statements). All amounts, dates, and reference numbers confirmed against primary vendor statements by Clara Jeong on 2025-01-12.
+
+Annual Audit Appendix (2025 Bookkeeping Cycle):
+Cross-referenced against Fairhaven Ceramics Studio quarterly reconciliation sheet Q1-2025. Vendor contact details, service location (1142 Harris Ave / Bellingham WA), payment settlement method, and warranty or permit renewal dates match primary receipts on file. Archived in plain-text format for long-term readability alongside digital scans.

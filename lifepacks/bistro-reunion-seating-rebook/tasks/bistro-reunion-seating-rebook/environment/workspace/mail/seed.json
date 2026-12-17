@@ -1354,15 +1354,15 @@
       "attachments": []
     },
     {
-      "id": "m-alder-voucher-may14",
-      "thread_id": "thr-alder-voucher",
+      "id": "m-choir-spring-concert-may14",
+      "thread_id": "thr-choir-spring-2026",
       "account_id": "mail-sonia",
-      "from": "events@alderandsalt.example",
+      "from": "anika@beacon-arch.example",
       "to": [
         "sonia.alverez@boston-acoustics.example"
       ],
-      "subject": "Alder & Salt Rain-Check Dining Voucher ($60.00 \u2014 #AS-2026-0514)",
-      "body": "Dear Sonia,\n\nThank you for your patience during our May patio rainout. Please accept this $60.00 rain-check dining voucher (Voucher #AS-2026-0514), valid exclusively toward any group reservation at Alder & Salt Bistro through November 30, 2026 (non-transferable to other venues).\n\nAlder & Salt Bistro",
+      "subject": "Boston Architectural Choir \u2014 May Recital Seating Program",
+      "body": "Hi Sonia,\n\nThanks for balancing the reverberation baffles in the chapel nave before tonight's spring concert. The ensemble sounded crisp from the back pews.\n\nBest,\nAnika",
       "received_at": "2026-05-14T16:20:00-04:00",
       "folder": "archive",
       "read": true,

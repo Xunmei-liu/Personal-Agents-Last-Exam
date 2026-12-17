@@ -3,7 +3,7 @@
   "owner_person_id": "person-gavin",
   "files": [
     {
-      "id": "folder-household",
+      "id": "folder-personal",
       "account_id": "files-gavin",
       "created_at": "2025-01-05T09:00:00-07:00",
       "updated_at": "2025-01-05T09:00:00-07:00",
@@ -13,806 +13,1217 @@
           "action": "seeded"
         }
       ],
-      "name": "Household",
+      "name": "Personal",
       "parent_id": null,
       "kind": "folder",
       "trashed": false,
       "versions": []
     },
     {
-      "id": "file-utility-receipt-01",
+      "id": "folder-household",
       "account_id": "files-gavin",
-      "created_at": "2025-01-09T15:00:00-07:00",
-      "updated_at": "2025-01-09T15:00:00-07:00",
+      "created_at": "2025-01-05T09:01:00-07:00",
+      "updated_at": "2025-01-05T09:01:00-07:00",
       "history": [
         {
-          "at": "2025-01-09T15:00:00-07:00",
+          "at": "2025-01-05T09:01:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-01-09.txt",
+      "name": "Household & Budget",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "folder-transit",
+      "account_id": "files-gavin",
+      "created_at": "2025-01-05T09:02:00-07:00",
+      "updated_at": "2025-01-05T09:02:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-05T09:02:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Denver Transit Work",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "folder-outdoors",
+      "account_id": "files-gavin",
+      "created_at": "2025-01-05T09:03:00-07:00",
+      "updated_at": "2025-01-05T09:03:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-05T09:03:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Bike & Outdoors",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "file-doc-01-2025-xcel-energy-winter-summary",
+      "account_id": "files-gavin",
+      "created_at": "2025-01-14T15:10:00-07:00",
+      "updated_at": "2025-01-14T15:10:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-14T15:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_xcel_energy_winter_summary.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-01-2025-xcel-energy-winter-summary",
+          "at": "2025-01-14T15:10:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-02-2025-denver-water-meter-notice",
+      "account_id": "files-gavin",
+      "created_at": "2025-02-19T15:10:00-07:00",
+      "updated_at": "2025-02-19T15:10:00-07:00",
+      "history": [
+        {
+          "at": "2025-02-19T15:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_denver_water_meter_notice.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-02-2025-denver-water-meter-notice",
+          "at": "2025-02-19T15:10:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-03-2025-colorado-state-tax-receipt",
+      "account_id": "files-gavin",
+      "created_at": "2025-04-11T15:10:00-06:00",
+      "updated_at": "2025-04-11T15:10:00-06:00",
+      "history": [
+        {
+          "at": "2025-04-11T15:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_colorado_state_tax_receipt.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-03-2025-colorado-state-tax-receipt",
+          "at": "2025-04-11T15:10:00-06:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-04-2025-vision-exam-eob-may",
+      "account_id": "files-gavin",
+      "created_at": "2025-05-08T15:10:00-06:00",
+      "updated_at": "2025-05-08T15:10:00-06:00",
+      "history": [
+        {
+          "at": "2025-05-08T15:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_vision_exam_eob_may.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-04-2025-vision-exam-eob-may",
+          "at": "2025-05-08T15:10:00-06:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-05-2025-renters-policy-declarations",
+      "account_id": "files-gavin",
+      "created_at": "2025-06-03T15:10:00-06:00",
+      "updated_at": "2025-06-03T15:10:00-06:00",
+      "history": [
+        {
+          "at": "2025-06-03T15:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_renters_policy_declarations.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-05-2025-renters-policy-declarations",
+          "at": "2025-06-03T15:10:00-06:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-06-2025-appliance-washer-warranty",
+      "account_id": "files-gavin",
+      "created_at": "2025-07-17T15:10:00-06:00",
+      "updated_at": "2025-07-17T15:10:00-06:00",
+      "history": [
+        {
+          "at": "2025-07-17T15:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_appliance_washer_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-06-2025-appliance-washer-warranty",
+          "at": "2025-07-17T15:10:00-06:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-07-2025-dental-cleaning-eob-aug",
+      "account_id": "files-gavin",
+      "created_at": "2025-08-21T15:10:00-06:00",
+      "updated_at": "2025-08-21T15:10:00-06:00",
+      "history": [
+        {
+          "at": "2025-08-21T15:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_dental_cleaning_eob_aug.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-07-2025-dental-cleaning-eob-aug",
+          "at": "2025-08-21T15:10:00-06:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-08-2025-comcast-fiber-promo-renewal",
+      "account_id": "files-gavin",
+      "created_at": "2025-09-29T15:10:00-06:00",
+      "updated_at": "2025-09-29T15:10:00-06:00",
+      "history": [
+        {
+          "at": "2025-09-29T15:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_comcast_fiber_promo_renewal.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-08-2025-comcast-fiber-promo-renewal",
+          "at": "2025-09-29T15:10:00-06:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-09-2025-amtrak-zephyr-glenwood-ticket",
+      "account_id": "files-gavin",
+      "created_at": "2025-10-18T15:10:00-06:00",
+      "updated_at": "2025-10-18T15:10:00-06:00",
+      "history": [
+        {
+          "at": "2025-10-18T15:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_amtrak_zephyr_glenwood_ticket.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-09-2025-amtrak-zephyr-glenwood-ticket",
+          "at": "2025-10-18T15:10:00-06:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-10-2025-flu-and-tdap-immunization",
+      "account_id": "files-gavin",
+      "created_at": "2025-11-12T15:10:00-07:00",
+      "updated_at": "2025-11-12T15:10:00-07:00",
+      "history": [
+        {
+          "at": "2025-11-12T15:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_flu_and_tdap_immunization.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-10-2025-flu-and-tdap-immunization",
+          "at": "2025-11-12T15:10:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-11-2025-denver-public-library-card",
+      "account_id": "files-gavin",
+      "created_at": "2025-12-06T15:10:00-07:00",
+      "updated_at": "2025-12-06T15:10:00-07:00",
+      "history": [
+        {
+          "at": "2025-12-06T15:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_denver_public_library_card.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-11-2025-denver-public-library-card",
+          "at": "2025-12-06T15:10:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-12-2026-elevations-cu-year-end-1099",
+      "account_id": "files-gavin",
+      "created_at": "2026-01-27T15:10:00-07:00",
+      "updated_at": "2026-01-27T15:10:00-07:00",
+      "history": [
+        {
+          "at": "2026-01-27T15:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_elevations_cu_year_end_1099.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-12-2026-elevations-cu-year-end-1099",
+          "at": "2026-01-27T15:10:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-13-2026-furnace-filter-bulk-order",
+      "account_id": "files-gavin",
+      "created_at": "2026-04-04T15:10:00-06:00",
+      "updated_at": "2026-04-04T15:10:00-06:00",
+      "history": [
+        {
+          "at": "2026-04-04T15:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_furnace_filter_bulk_order.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-13-2026-furnace-filter-bulk-order",
+          "at": "2026-04-04T15:10:00-06:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-14-2026-south-pearl-parking-permit",
+      "account_id": "files-gavin",
+      "created_at": "2026-08-15T15:10:00-06:00",
+      "updated_at": "2026-08-15T15:10:00-06:00",
+      "history": [
+        {
+          "at": "2026-08-15T15:10:00-06:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_south_pearl_parking_permit.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-14-2026-south-pearl-parking-permit",
+          "at": "2026-08-15T15:10:00-06:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-doc-15-2025-duplex-lease-split-agreement",
+      "account_id": "files-gavin",
+      "created_at": "2025-01-09T15:10:00-07:00",
+      "updated_at": "2025-01-09T15:10:00-07:00",
+      "history": [
+        {
+          "at": "2025-01-09T15:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_duplex_lease_split_agreement.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-01",
-          "at": "2025-01-09T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-15-2025-duplex-lease-split-agreement",
+          "at": "2025-01-09T15:10:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-02",
+      "id": "file-doc-16-2025-q1-pantry-reconciliation",
       "account_id": "files-gavin",
-      "created_at": "2025-01-15T15:00:00-07:00",
-      "updated_at": "2025-01-15T15:00:00-07:00",
+      "created_at": "2025-03-31T15:10:00-06:00",
+      "updated_at": "2025-03-31T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-01-15T15:00:00-07:00",
+          "at": "2025-03-31T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-01-15.txt",
+      "name": "2025_q1_pantry_reconciliation.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-02",
-          "at": "2025-01-15T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-16-2025-q1-pantry-reconciliation",
+          "at": "2025-03-31T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-03",
+      "id": "file-doc-17-2025-spring-garden-compost-plan",
       "account_id": "files-gavin",
-      "created_at": "2025-01-21T15:00:00-07:00",
-      "updated_at": "2025-01-21T15:00:00-07:00",
+      "created_at": "2025-04-26T15:10:00-06:00",
+      "updated_at": "2025-04-26T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-01-21T15:00:00-07:00",
+          "at": "2025-04-26T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-01-21.txt",
+      "name": "2025_spring_garden_compost_plan.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-03",
-          "at": "2025-01-21T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-17-2025-spring-garden-compost-plan",
+          "at": "2025-04-26T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-04",
+      "id": "file-doc-18-2025-q2-pantry-reconciliation",
       "account_id": "files-gavin",
-      "created_at": "2025-01-28T15:00:00-07:00",
-      "updated_at": "2025-01-28T15:00:00-07:00",
+      "created_at": "2025-06-30T15:10:00-06:00",
+      "updated_at": "2025-06-30T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-01-28T15:00:00-07:00",
+          "at": "2025-06-30T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-01-28.txt",
+      "name": "2025_q2_pantry_reconciliation.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-04",
-          "at": "2025-01-28T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-18-2025-q2-pantry-reconciliation",
+          "at": "2025-06-30T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-05",
+      "id": "file-doc-19-2025-kitchen-pantry-inventory-jul",
       "account_id": "files-gavin",
-      "created_at": "2025-02-03T15:00:00-07:00",
-      "updated_at": "2025-02-03T15:00:00-07:00",
+      "created_at": "2025-07-22T15:10:00-06:00",
+      "updated_at": "2025-07-22T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-02-03T15:00:00-07:00",
+          "at": "2025-07-22T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-02-03.txt",
+      "name": "2025_kitchen_pantry_inventory_jul.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-05",
-          "at": "2025-02-03T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-19-2025-kitchen-pantry-inventory-jul",
+          "at": "2025-07-22T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-06",
+      "id": "file-doc-20-2025-q3-pantry-reconciliation",
       "account_id": "files-gavin",
-      "created_at": "2025-02-09T15:00:00-07:00",
-      "updated_at": "2025-02-09T15:00:00-07:00",
+      "created_at": "2025-09-30T15:10:00-06:00",
+      "updated_at": "2025-09-30T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-02-09T15:00:00-07:00",
+          "at": "2025-09-30T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-02-09.txt",
+      "name": "2025_q3_pantry_reconciliation.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-06",
-          "at": "2025-02-09T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-20-2025-q3-pantry-reconciliation",
+          "at": "2025-09-30T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-07",
+      "id": "file-doc-21-2025-winter-weatherstripping-list",
       "account_id": "files-gavin",
-      "created_at": "2025-02-15T15:00:00-07:00",
-      "updated_at": "2025-02-15T15:00:00-07:00",
+      "created_at": "2025-11-03T15:10:00-07:00",
+      "updated_at": "2025-11-03T15:10:00-07:00",
       "history": [
         {
-          "at": "2025-02-15T15:00:00-07:00",
+          "at": "2025-11-03T15:10:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-02-15.txt",
+      "name": "2025_winter_weatherstripping_list.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-07",
-          "at": "2025-02-15T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-21-2025-winter-weatherstripping-list",
+          "at": "2025-11-03T15:10:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-08",
+      "id": "file-doc-22-2025-q4-pantry-reconciliation",
       "account_id": "files-gavin",
-      "created_at": "2025-02-22T15:00:00-07:00",
-      "updated_at": "2025-02-22T15:00:00-07:00",
+      "created_at": "2025-12-30T15:10:00-07:00",
+      "updated_at": "2025-12-30T15:10:00-07:00",
       "history": [
         {
-          "at": "2025-02-22T15:00:00-07:00",
+          "at": "2025-12-30T15:10:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-02-22.txt",
+      "name": "2025_q4_pantry_reconciliation.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-08",
-          "at": "2025-02-22T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-22-2025-q4-pantry-reconciliation",
+          "at": "2025-12-30T15:10:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-09",
+      "id": "file-doc-23-2026-spring-deep-clean-checklist",
       "account_id": "files-gavin",
-      "created_at": "2025-02-28T15:00:00-07:00",
-      "updated_at": "2025-02-28T15:00:00-07:00",
+      "created_at": "2026-03-19T15:10:00-06:00",
+      "updated_at": "2026-03-19T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-02-28T15:00:00-07:00",
+          "at": "2026-03-19T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-02-28.txt",
+      "name": "2026_spring_deep_clean_checklist.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-09",
-          "at": "2025-02-28T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-23-2026-spring-deep-clean-checklist",
+          "at": "2026-03-19T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-10",
+      "id": "file-doc-24-2026-summer-csa-produce-share",
       "account_id": "files-gavin",
-      "created_at": "2025-03-06T15:00:00-07:00",
-      "updated_at": "2025-03-06T15:00:00-07:00",
+      "created_at": "2026-05-28T15:10:00-06:00",
+      "updated_at": "2026-05-28T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-03-06T15:00:00-07:00",
+          "at": "2026-05-28T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-03-06.txt",
+      "name": "2026_summer_csa_produce_share.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-10",
-          "at": "2025-03-06T15:00:00-07:00",
-          "source": "Household folder"
+          "asset_id": "doc-24-2026-summer-csa-produce-share",
+          "at": "2026-05-28T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-11",
+      "id": "file-doc-25-2026-august-pantry-reconciliation",
       "account_id": "files-gavin",
-      "created_at": "2025-03-12T15:00:00-06:00",
-      "updated_at": "2025-03-12T15:00:00-06:00",
+      "created_at": "2026-08-31T15:10:00-06:00",
+      "updated_at": "2026-08-31T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-03-12T15:00:00-06:00",
+          "at": "2026-08-31T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-03-12.txt",
+      "name": "2026_august_pantry_reconciliation.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-11",
-          "at": "2025-03-12T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-25-2026-august-pantry-reconciliation",
+          "at": "2026-08-31T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-12",
+      "id": "file-doc-26-2026-october-pantry-reconciliation",
       "account_id": "files-gavin",
-      "created_at": "2025-03-19T15:00:00-06:00",
-      "updated_at": "2025-03-19T15:00:00-06:00",
+      "created_at": "2026-10-31T15:10:00-06:00",
+      "updated_at": "2026-10-31T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-03-19T15:00:00-06:00",
+          "at": "2026-10-31T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-03-19.txt",
+      "name": "2026_october_pantry_reconciliation.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-12",
-          "at": "2025-03-19T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-26-2026-october-pantry-reconciliation",
+          "at": "2026-10-31T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-13",
+      "id": "file-doc-27-2025-colfax-brt-signal-memo",
       "account_id": "files-gavin",
-      "created_at": "2025-03-25T15:00:00-06:00",
-      "updated_at": "2025-03-25T15:00:00-06:00",
+      "created_at": "2025-02-04T15:10:00-07:00",
+      "updated_at": "2025-02-04T15:10:00-07:00",
       "history": [
         {
-          "at": "2025-03-25T15:00:00-06:00",
+          "at": "2025-02-04T15:10:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-03-25.txt",
-      "parent_id": "folder-household",
+      "name": "2025_colfax_brt_signal_memo.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-13",
-          "at": "2025-03-25T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-27-2025-colfax-brt-signal-memo",
+          "at": "2025-02-04T15:10:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-14",
+      "id": "file-doc-28-2025-federal-blvd-ridership-q1",
       "account_id": "files-gavin",
-      "created_at": "2025-03-31T15:00:00-06:00",
-      "updated_at": "2025-03-31T15:00:00-06:00",
+      "created_at": "2025-03-24T15:10:00-06:00",
+      "updated_at": "2025-03-24T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-03-31T15:00:00-06:00",
+          "at": "2025-03-24T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-03-31.txt",
-      "parent_id": "folder-household",
+      "name": "2025_federal_blvd_ridership_q1.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-14",
-          "at": "2025-03-31T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-28-2025-federal-blvd-ridership-q1",
+          "at": "2025-03-24T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-15",
+      "id": "file-doc-29-2025-union-station-bus-bay-study",
       "account_id": "files-gavin",
-      "created_at": "2025-04-06T15:00:00-06:00",
-      "updated_at": "2025-04-06T15:00:00-06:00",
+      "created_at": "2025-05-15T15:10:00-06:00",
+      "updated_at": "2025-05-15T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-04-06T15:00:00-06:00",
+          "at": "2025-05-15T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-04-06.txt",
-      "parent_id": "folder-household",
+      "name": "2025_union_station_bus_bay_study.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-15",
-          "at": "2025-04-06T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-29-2025-union-station-bus-bay-study",
+          "at": "2025-05-15T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-16",
+      "id": "file-doc-30-2025-speer-bike-bus-conflict-map",
       "account_id": "files-gavin",
-      "created_at": "2025-04-13T15:00:00-06:00",
-      "updated_at": "2025-04-13T15:00:00-06:00",
+      "created_at": "2025-06-25T15:10:00-06:00",
+      "updated_at": "2025-06-25T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-04-13T15:00:00-06:00",
+          "at": "2025-06-25T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-04-13.txt",
-      "parent_id": "folder-household",
+      "name": "2025_speer_bike_bus_conflict_map.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-16",
-          "at": "2025-04-13T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-30-2025-speer-bike-bus-conflict-map",
+          "at": "2025-06-25T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-17",
+      "id": "file-doc-31-2025-rtd-light-rail-speed-zones",
       "account_id": "files-gavin",
-      "created_at": "2025-04-19T15:00:00-06:00",
-      "updated_at": "2025-04-19T15:00:00-06:00",
+      "created_at": "2025-08-07T15:10:00-06:00",
+      "updated_at": "2025-08-07T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-04-19T15:00:00-06:00",
+          "at": "2025-08-07T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-04-19.txt",
-      "parent_id": "folder-household",
+      "name": "2025_rtd_light_rail_speed_zones.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-17",
-          "at": "2025-04-19T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-31-2025-rtd-light-rail-speed-zones",
+          "at": "2025-08-07T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-18",
+      "id": "file-doc-32-2025-broadway-curb-extension-cad",
       "account_id": "files-gavin",
-      "created_at": "2025-04-25T15:00:00-06:00",
-      "updated_at": "2025-04-25T15:00:00-06:00",
+      "created_at": "2025-09-16T15:10:00-06:00",
+      "updated_at": "2025-09-16T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-04-25T15:00:00-06:00",
+          "at": "2025-09-16T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-04-25.txt",
-      "parent_id": "folder-household",
+      "name": "2025_broadway_curb_extension_cad.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-18",
-          "at": "2025-04-25T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-32-2025-broadway-curb-extension-cad",
+          "at": "2025-09-16T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-19",
+      "id": "file-doc-33-2025-winter-snow-detour-playbook",
       "account_id": "files-gavin",
-      "created_at": "2025-05-01T15:00:00-06:00",
-      "updated_at": "2025-05-01T15:00:00-06:00",
+      "created_at": "2025-11-18T15:10:00-07:00",
+      "updated_at": "2025-11-18T15:10:00-07:00",
       "history": [
         {
-          "at": "2025-05-01T15:00:00-06:00",
+          "at": "2025-11-18T15:10:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-05-01.txt",
-      "parent_id": "folder-household",
+      "name": "2025_winter_snow_detour_playbook.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-19",
-          "at": "2025-05-01T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-33-2025-winter-snow-detour-playbook",
+          "at": "2025-11-18T15:10:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-20",
+      "id": "file-doc-34-2026-vision-zero-pedestrian-audit",
       "account_id": "files-gavin",
-      "created_at": "2025-05-08T15:00:00-06:00",
-      "updated_at": "2025-05-08T15:00:00-06:00",
+      "created_at": "2026-01-22T15:10:00-07:00",
+      "updated_at": "2026-01-22T15:10:00-07:00",
       "history": [
         {
-          "at": "2025-05-08T15:00:00-06:00",
+          "at": "2026-01-22T15:10:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-05-08.txt",
-      "parent_id": "folder-household",
+      "name": "2026_vision_zero_pedestrian_audit.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-20",
-          "at": "2025-05-08T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-34-2026-vision-zero-pedestrian-audit",
+          "at": "2026-01-22T15:10:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-21",
+      "id": "file-doc-35-2026-fta-capital-grant-narrative",
       "account_id": "files-gavin",
-      "created_at": "2025-05-14T15:00:00-06:00",
-      "updated_at": "2025-05-14T15:00:00-06:00",
+      "created_at": "2026-03-11T15:10:00-06:00",
+      "updated_at": "2026-03-11T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-05-14T15:00:00-06:00",
+          "at": "2026-03-11T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-05-14.txt",
-      "parent_id": "folder-household",
+      "name": "2026_fta_capital_grant_narrative.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-21",
-          "at": "2025-05-14T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-35-2026-fta-capital-grant-narrative",
+          "at": "2026-03-11T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-22",
+      "id": "file-doc-36-2026-summer-gtfs-schedule-diff",
       "account_id": "files-gavin",
-      "created_at": "2025-05-20T15:00:00-06:00",
-      "updated_at": "2025-05-20T15:00:00-06:00",
+      "created_at": "2026-06-02T15:10:00-06:00",
+      "updated_at": "2026-06-02T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-05-20T15:00:00-06:00",
+          "at": "2026-06-02T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-05-20.txt",
-      "parent_id": "folder-household",
+      "name": "2026_summer_gtfs_schedule_diff.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-22",
-          "at": "2025-05-20T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-36-2026-summer-gtfs-schedule-diff",
+          "at": "2026-06-02T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-23",
+      "id": "file-doc-37-2026-mobility-hub-wayfinding",
       "account_id": "files-gavin",
-      "created_at": "2025-05-26T15:00:00-06:00",
-      "updated_at": "2025-05-26T15:00:00-06:00",
+      "created_at": "2026-08-26T15:10:00-06:00",
+      "updated_at": "2026-08-26T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-05-26T15:00:00-06:00",
+          "at": "2026-08-26T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-05-26.txt",
-      "parent_id": "folder-household",
+      "name": "2026_mobility_hub_wayfinding.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-23",
-          "at": "2025-05-26T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-37-2026-mobility-hub-wayfinding",
+          "at": "2026-08-26T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-24",
+      "id": "file-doc-38-2026-nov-transit-board-packet",
       "account_id": "files-gavin",
-      "created_at": "2025-06-02T15:00:00-06:00",
-      "updated_at": "2025-06-02T15:00:00-06:00",
+      "created_at": "2026-11-05T15:10:00-07:00",
+      "updated_at": "2026-11-05T15:10:00-07:00",
       "history": [
         {
-          "at": "2025-06-02T15:00:00-06:00",
+          "at": "2026-11-05T15:10:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-06-02.txt",
-      "parent_id": "folder-household",
+      "name": "2026_nov_transit_board_packet.txt",
+      "parent_id": "folder-transit",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-24",
-          "at": "2025-06-02T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-38-2026-nov-transit-board-packet",
+          "at": "2026-11-05T15:10:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-25",
+      "id": "file-doc-39-2025-commuter-bike-build-spec",
       "account_id": "files-gavin",
-      "created_at": "2025-06-08T15:00:00-06:00",
-      "updated_at": "2025-06-08T15:00:00-06:00",
+      "created_at": "2025-01-30T15:10:00-07:00",
+      "updated_at": "2025-01-30T15:10:00-07:00",
       "history": [
         {
-          "at": "2025-06-08T15:00:00-06:00",
+          "at": "2025-01-30T15:10:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-06-08.txt",
-      "parent_id": "folder-household",
+      "name": "2025_commuter_bike_build_spec.txt",
+      "parent_id": "folder-outdoors",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-25",
-          "at": "2025-06-08T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-39-2025-commuter-bike-build-spec",
+          "at": "2025-01-30T15:10:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-26",
+      "id": "file-doc-40-2025-clear-creek-bouldering-log",
       "account_id": "files-gavin",
-      "created_at": "2025-06-14T15:00:00-06:00",
-      "updated_at": "2025-06-14T15:00:00-06:00",
+      "created_at": "2025-04-14T15:10:00-06:00",
+      "updated_at": "2025-04-14T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-06-14T15:00:00-06:00",
+          "at": "2025-04-14T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-06-14.txt",
-      "parent_id": "folder-household",
+      "name": "2025_clear_creek_bouldering_log.txt",
+      "parent_id": "folder-outdoors",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-26",
-          "at": "2025-06-14T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-40-2025-clear-creek-bouldering-log",
+          "at": "2025-04-14T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-27",
+      "id": "file-doc-41-2025-indian-peaks-permit-receipt",
       "account_id": "files-gavin",
-      "created_at": "2025-06-20T15:00:00-06:00",
-      "updated_at": "2025-06-20T15:00:00-06:00",
+      "created_at": "2025-06-18T15:10:00-06:00",
+      "updated_at": "2025-06-18T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-06-20T15:00:00-06:00",
+          "at": "2025-06-18T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-06-20.txt",
-      "parent_id": "folder-household",
+      "name": "2025_indian_peaks_permit_receipt.txt",
+      "parent_id": "folder-outdoors",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-27",
-          "at": "2025-06-20T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-41-2025-indian-peaks-permit-receipt",
+          "at": "2025-06-18T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-28",
+      "id": "file-doc-42-2025-bike-hub-overhaul-receipt",
       "account_id": "files-gavin",
-      "created_at": "2025-06-27T15:00:00-06:00",
-      "updated_at": "2025-06-27T15:00:00-06:00",
+      "created_at": "2025-07-28T15:10:00-06:00",
+      "updated_at": "2025-07-28T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-06-27T15:00:00-06:00",
+          "at": "2025-07-28T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-06-27.txt",
-      "parent_id": "folder-household",
+      "name": "2025_bike_hub_overhaul_receipt.txt",
+      "parent_id": "folder-outdoors",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-28",
-          "at": "2025-06-27T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-42-2025-bike-hub-overhaul-receipt",
+          "at": "2025-07-28T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-29",
+      "id": "file-doc-43-2025-rmnp-timed-entry-pass",
       "account_id": "files-gavin",
-      "created_at": "2025-07-03T15:00:00-06:00",
-      "updated_at": "2025-07-03T15:00:00-06:00",
+      "created_at": "2025-09-07T15:10:00-06:00",
+      "updated_at": "2025-09-07T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-07-03T15:00:00-06:00",
+          "at": "2025-09-07T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-07-03.txt",
-      "parent_id": "folder-household",
+      "name": "2025_rmnp_timed_entry_pass.txt",
+      "parent_id": "folder-outdoors",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-29",
-          "at": "2025-07-03T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-43-2025-rmnp-timed-entry-pass",
+          "at": "2025-09-07T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-30",
+      "id": "file-doc-44-2025-ski-wax-and-edge-tune-notes",
       "account_id": "files-gavin",
-      "created_at": "2025-07-09T15:00:00-06:00",
-      "updated_at": "2025-07-09T15:00:00-06:00",
+      "created_at": "2025-12-14T15:10:00-07:00",
+      "updated_at": "2025-12-14T15:10:00-07:00",
       "history": [
         {
-          "at": "2025-07-09T15:00:00-06:00",
+          "at": "2025-12-14T15:10:00-07:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-07-09.txt",
-      "parent_id": "folder-household",
+      "name": "2025_ski_wax_and_edge_tune_notes.txt",
+      "parent_id": "folder-outdoors",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-30",
-          "at": "2025-07-09T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-44-2025-ski-wax-and-edge-tune-notes",
+          "at": "2025-12-14T15:10:00-07:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-31",
+      "id": "file-doc-45-2026-spring-gravel-century-route",
       "account_id": "files-gavin",
-      "created_at": "2025-07-15T15:00:00-06:00",
-      "updated_at": "2025-07-15T15:00:00-06:00",
+      "created_at": "2026-04-23T15:10:00-06:00",
+      "updated_at": "2026-04-23T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-07-15T15:00:00-06:00",
+          "at": "2026-04-23T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-07-15.txt",
-      "parent_id": "folder-household",
+      "name": "2026_spring_gravel_century_route.txt",
+      "parent_id": "folder-outdoors",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-31",
-          "at": "2025-07-15T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-45-2026-spring-gravel-century-route",
+          "at": "2026-04-23T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-32",
+      "id": "file-doc-46-2026-climbing-shoe-resole-receipt",
       "account_id": "files-gavin",
-      "created_at": "2025-07-22T15:00:00-06:00",
-      "updated_at": "2025-07-22T15:00:00-06:00",
+      "created_at": "2026-06-14T15:10:00-06:00",
+      "updated_at": "2026-06-14T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-07-22T15:00:00-06:00",
+          "at": "2026-06-14T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-07-22.txt",
-      "parent_id": "folder-household",
+      "name": "2026_climbing_shoe_resole_receipt.txt",
+      "parent_id": "folder-outdoors",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-32",
-          "at": "2025-07-22T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-46-2026-climbing-shoe-resole-receipt",
+          "at": "2026-06-14T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-utility-receipt-33",
+      "id": "file-doc-47-2026-san-juan-hut-gear-checklist",
       "account_id": "files-gavin",
-      "created_at": "2025-07-28T15:00:00-06:00",
-      "updated_at": "2025-07-28T15:00:00-06:00",
+      "created_at": "2026-08-09T15:10:00-06:00",
+      "updated_at": "2026-08-09T15:10:00-06:00",
       "history": [
         {
-          "at": "2025-07-28T15:00:00-06:00",
+          "at": "2026-08-09T15:10:00-06:00",
           "action": "seeded"
         }
       ],
-      "name": "duplex_log_2025-07-28.txt",
-      "parent_id": "folder-household",
+      "name": "2026_san_juan_hut_gear_checklist.txt",
+      "parent_id": "folder-outdoors",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "utility-receipt-33",
-          "at": "2025-07-28T15:00:00-06:00",
-          "source": "Household folder"
+          "asset_id": "doc-47-2026-san-juan-hut-gear-checklist",
+          "at": "2026-08-09T15:10:00-06:00",
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-mochi-vet-home-safety-sheet",
+      "id": "file-doc-48-2026-nov-bike-tuneup-booking",
+      "account_id": "files-gavin",
+      "created_at": "2026-11-02T15:10:00-07:00",
+      "updated_at": "2026-11-02T15:10:00-07:00",
+      "history": [
+        {
+          "at": "2026-11-02T15:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_nov_bike_tuneup_booking.txt",
+      "parent_id": "folder-outdoors",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "doc-48-2026-nov-bike-tuneup-booking",
+          "at": "2026-11-02T15:10:00-07:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-broadway-clinic-oct22-receipt",
       "account_id": "files-gavin",
       "created_at": "2026-10-22T16:10:00-06:00",
       "updated_at": "2026-10-22T16:10:00-06:00",
@@ -822,21 +1233,21 @@
           "action": "seeded"
         }
       ],
-      "name": "mochi_vet_home_safety_sheet.txt",
-      "parent_id": "folder-household",
+      "name": "2026_broadway_clinic_oct22_receipt.txt",
+      "parent_id": "folder-personal",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "mochi-vet-home-safety-sheet",
+          "asset_id": "broadway-clinic-oct22-receipt",
           "at": "2026-10-22T16:10:00-06:00",
-          "source": "Household folder"
+          "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-household-pantry-budget-nov2026",
+      "id": "file-november-pantry-budget-2026",
       "account_id": "files-gavin",
       "created_at": "2026-11-01T10:00:00-07:00",
       "updated_at": "2026-11-01T10:00:00-07:00",
@@ -846,16 +1257,16 @@
           "action": "seeded"
         }
       ],
-      "name": "household_pantry_budget_nov2026.txt",
+      "name": "2026_november_pantry_budget.txt",
       "parent_id": "folder-household",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "household-pantry-budget-nov2026",
+          "asset_id": "november-pantry-budget-2026",
           "at": "2026-11-01T10:00:00-07:00",
-          "source": "Household folder"
+          "source": "Workspace archive"
         }
       ]
     }

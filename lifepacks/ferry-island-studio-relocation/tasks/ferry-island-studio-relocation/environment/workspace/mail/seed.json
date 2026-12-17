@@ -1369,15 +1369,15 @@
       "attachments": []
     },
     {
-      "id": "m-upfit-sent-oct14",
-      "thread_id": "thr-van-upfit-2026",
+      "id": "m-clay-pallet-sent-oct14",
+      "thread_id": "thr-clay-pallet-2026",
       "account_id": "mail-clara",
       "from": "clara.jeong@bellingham-clay.example",
       "to": [
-        "service@cascade-upfit.example"
+        "owen@bellingham-haul.example"
       ],
-      "subject": "Re: Permanent kiln-vent roof rack & crate cage completion",
-      "body": "Hi Cascade Upfit team,\n\nConfirming pickup of my cargo van today. Thank you for measuring the final clearance after bolting the permanent steel kiln-vent roof rack and exterior crate cage: total vehicle height is now 7'8\" (92 in) instead of the old 6'10\" stock roof. I'll update my ferry lane declarations accordingly.\n\nThanks,\nClara Jeong",
+      "subject": "Re: Autumn stoneware clay pallet pickup",
+      "body": "Hi Owen,\n\nThanks for helping stack the 24 bags of B-Mix stoneware on the back bench this afternoon. I sealed the damp-box lid before closing up the studio.\n\nThanks,\nClara Jeong",
       "received_at": "2026-10-14T15:40:00-07:00",
       "folder": "sent",
       "read": true,

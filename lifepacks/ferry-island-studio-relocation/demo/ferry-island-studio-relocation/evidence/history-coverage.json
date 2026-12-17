@@ -2,7 +2,7 @@
   "task_id": "ferry-island-studio-relocation",
   "timezone": "America/Los_Angeles",
   "first_session_cutoff": "2026-11-17T09:00:00-08:00",
-  "distinct_pre_s1_dates": 369,
+  "distinct_pre_s1_dates": 367,
   "earliest_date": "2025-01-04",
   "latest_pre_s1_date": "2026-11-12",
   "counts": {
@@ -10,7 +10,7 @@
     "mail_events": 6,
     "calendar": 113,
     "notes": 40,
-    "files": 34,
+    "files": 50,
     "messages": 87,
     "tasks": 38,
     "contacts": 7

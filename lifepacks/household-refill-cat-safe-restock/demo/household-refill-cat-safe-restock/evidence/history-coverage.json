@@ -2,7 +2,7 @@
   "task_id": "household-refill-cat-safe-restock",
   "timezone": "America/Denver",
   "first_session_cutoff": "2026-11-16T09:00:00-07:00",
-  "distinct_pre_s1_dates": 372,
+  "distinct_pre_s1_dates": 376,
   "earliest_date": "2025-01-05",
   "latest_pre_s1_date": "2026-11-12"
 }

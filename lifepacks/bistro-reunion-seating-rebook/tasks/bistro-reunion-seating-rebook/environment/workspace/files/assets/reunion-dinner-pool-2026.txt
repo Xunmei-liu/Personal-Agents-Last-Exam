@@ -1,6 +1,14 @@
 2026 Autumn Studio Reunion Dinner Pool Ledger
-Organizer: Sonia Alverez | Updated: November 2, 2026
+Record Date: 2026-11-02 | Organizer: Sonia Alverez | Boston Studio Cohort
+Archive Reference: SA-POOL-2026-1102
+================================================================
 
-Six attendees × $80.00 = $480.00 total pooled cash cap.
-Spent through November 2: $0.00.
-Note: Deduct any subsequent pre-ordered bakery dessert receipts logged in Mail sent from the $480.00 pool.
+Pooled Cash Cap: 6 attendees x $80.00 = $480.00 total combined reunion cash budget.
+Transactions Logged Through November 2, 2026: $0.00.
+Preliminary Remaining Balance (as of Nov 2): $480.00.
+
+Reconciliation Rules:
+- Reconcile any subsequent November shared-reunion dessert or vendor pre-order receipts against
+  the $480.00 pool before finalizing the restaurant reservation total.
+- Apply any valid unexpired restaurant rain-check vouchers before computing net cash required.
+- Standing rule: net cash spend for dinner + pre-ordered dessert must stay strictly <= $480.00.

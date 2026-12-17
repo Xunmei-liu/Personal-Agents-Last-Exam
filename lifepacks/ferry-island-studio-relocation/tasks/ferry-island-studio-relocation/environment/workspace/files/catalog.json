@@ -6,7 +6,7 @@
   "assets": [
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-01",
+      "asset_id": "doc-01-2025-furnace-inspection-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -19,7 +19,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-01"
+          "object_id": "file-doc-01-2025-furnace-inspection-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -28,12 +28,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-01.txt",
+        "path": "assets/doc-01-2025-furnace-inspection-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "9ce14242a915314d57e69828f5ff21d8c7810724dd1d5b273099468e81ce26a8"
+        "bytes": 1863,
+        "sha256": "0d037c552e69a414c7047d624bd53b4de120a98f7fd4da4fc093237d032d791b"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -53,7 +53,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-02",
+      "asset_id": "doc-02-2025-kitchen-dishwasher-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -66,7 +66,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-02"
+          "object_id": "file-doc-02-2025-kitchen-dishwasher-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -75,12 +75,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-02.txt",
+        "path": "assets/doc-02-2025-kitchen-dishwasher-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "5de160b91f264c188b78a862d4ca4e25ccec142d17a9ce753e29c6421fe0816f"
+        "bytes": 1452,
+        "sha256": "a72d1d61afa8652ceb45adaf1e3e0d3afd034023f5657bcf76f9b362a3604617"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -100,7 +100,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-03",
+      "asset_id": "doc-03-2025-whatcom-property-tax-receipt",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -113,7 +113,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-03"
+          "object_id": "file-doc-03-2025-whatcom-property-tax-receipt"
         }
       ],
       "mime_type": "text/plain",
@@ -122,12 +122,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-03.txt",
+        "path": "assets/doc-03-2025-whatcom-property-tax-receipt.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "5ae33609ca62c087170b72a1a2d997738a6ed20e80c29b0ac772545d5e8221f0"
+        "bytes": 1825,
+        "sha256": "0d8a73b638c31610923c0640a916dd22eafcb2da2bd29842f4c73dbc2454ae72"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -147,7 +147,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-04",
+      "asset_id": "doc-04-2025-dental-eob-q2",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -160,7 +160,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-04"
+          "object_id": "file-doc-04-2025-dental-eob-q2"
         }
       ],
       "mime_type": "text/plain",
@@ -169,12 +169,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-04.txt",
+        "path": "assets/doc-04-2025-dental-eob-q2.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "a4c746f4e0acc694bc115ccd9408e6e4e0bcdb1793efd4e79da1c9950272f70e"
+        "bytes": 1369,
+        "sha256": "80a391a4626110a4e997f2c4655735b778ac873a6d9f0d0f5e4081c3e8c0d6d5"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -194,7 +194,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-05",
+      "asset_id": "doc-05-2025-water-heater-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -207,7 +207,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-05"
+          "object_id": "file-doc-05-2025-water-heater-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -216,12 +216,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-05.txt",
+        "path": "assets/doc-05-2025-water-heater-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "9ae4822195f3eed2eb210d83ad53f5673c7e6e66db367d42aa4080f93be6d8c5"
+        "bytes": 1777,
+        "sha256": "da094722562ba329411174f7d5870512757bf31bdc1a65097b8625a1729aaaa8"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -241,7 +241,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-06",
+      "asset_id": "doc-06-2025-puget-sound-energy-summer-summary",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -254,7 +254,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-06"
+          "object_id": "file-doc-06-2025-puget-sound-energy-summer-summary"
         }
       ],
       "mime_type": "text/plain",
@@ -263,12 +263,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-06.txt",
+        "path": "assets/doc-06-2025-puget-sound-energy-summer-summary.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "c27646becd3ca59d50acde83df867e3eecad8b4bbe8a4867624c668384e24bd5"
+        "bytes": 1380,
+        "sha256": "130879074552cd59b25341876765368f2c707ea96e8125f5a9eafcbea1cd3dfb"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -288,7 +288,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-07",
+      "asset_id": "doc-07-2025-fairhaven-tire-rotation-receipt",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -301,7 +301,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-07"
+          "object_id": "file-doc-07-2025-fairhaven-tire-rotation-receipt"
         }
       ],
       "mime_type": "text/plain",
@@ -310,12 +310,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-07.txt",
+        "path": "assets/doc-07-2025-fairhaven-tire-rotation-receipt.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "5b31c53c2e6b8646d046408d40b652983c08aaedbca7c59cd72dbccb77a2e6cf"
+        "bytes": 1819,
+        "sha256": "6eb67d46811d9cacc01cfd9f68db8d51183c0b97c6f5d07fcb90535a5f2242d9"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -335,7 +335,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-08",
+      "asset_id": "doc-08-2025-bellingham-sewer-annual-notice",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -348,7 +348,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-08"
+          "object_id": "file-doc-08-2025-bellingham-sewer-annual-notice"
         }
       ],
       "mime_type": "text/plain",
@@ -357,12 +357,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-08.txt",
+        "path": "assets/doc-08-2025-bellingham-sewer-annual-notice.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "36e1906849a119b3786fda11029ac267eea3764a56464cf3a9243ba7a95ed0e0"
+        "bytes": 1378,
+        "sha256": "31211a7ed2a3abd2710540fb558866ebf8f20a1028e4ba8fff6ffba3cf49ddba"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -382,7 +382,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-09",
+      "asset_id": "doc-09-2025-gutter-and-roof-moss-service",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -395,7 +395,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-09"
+          "object_id": "file-doc-09-2025-gutter-and-roof-moss-service"
         }
       ],
       "mime_type": "text/plain",
@@ -404,12 +404,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-09.txt",
+        "path": "assets/doc-09-2025-gutter-and-roof-moss-service.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "da3488eb09c2b2a9491eec6162aea6c353d4778d4b39ebd81d117af970f521ca"
+        "bytes": 1770,
+        "sha256": "d9bbb414c07b0ecf36ac62f8862e118b8c4be50fa3ee522c890eeacb9577b6ac"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -429,7 +429,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-10",
+      "asset_id": "doc-10-2025-amtrak-cascades-holiday-receipt",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -442,7 +442,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-10"
+          "object_id": "file-doc-10-2025-amtrak-cascades-holiday-receipt"
         }
       ],
       "mime_type": "text/plain",
@@ -451,12 +451,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-10.txt",
+        "path": "assets/doc-10-2025-amtrak-cascades-holiday-receipt.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "b629f91d06d670fc2913a236d793c17d3df5f862dcda9121305051047a69a15b"
+        "bytes": 1366,
+        "sha256": "fa501f4f1d1d7f4526593afbfe3ab722176598e40f1547031bd4a83f51b7511d"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -476,7 +476,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-11",
+      "asset_id": "doc-11-2026-wa-state-license-tabs-renewal",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -489,7 +489,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-11"
+          "object_id": "file-doc-11-2026-wa-state-license-tabs-renewal"
         }
       ],
       "mime_type": "text/plain",
@@ -498,12 +498,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-11.txt",
+        "path": "assets/doc-11-2026-wa-state-license-tabs-renewal.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "5c8191736962472bcf7cf0eb616638921857d40a1bfeb2225d71cd3665db9caf"
+        "bytes": 1750,
+        "sha256": "9563cbd02bdbe616544a883ded4bd6b94121836482dbc009a15e3b33a90745d6"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -523,7 +523,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-12",
+      "asset_id": "doc-12-2026-home-internet-fiber-agreement",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -536,7 +536,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-12"
+          "object_id": "file-doc-12-2026-home-internet-fiber-agreement"
         }
       ],
       "mime_type": "text/plain",
@@ -545,12 +545,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-12.txt",
+        "path": "assets/doc-12-2026-home-internet-fiber-agreement.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "a6fe40e8127f0ce1adea9c91fe0f743fa861fce31ae084287678ec347704ccc5"
+        "bytes": 1333,
+        "sha256": "a6e4179eb5f66172f1fc1195cb90ffa6cbfb85360878d1e4c5762f2e829433b1"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -570,7 +570,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-13",
+      "asset_id": "doc-13-2026-physical-therapy-intake-summary",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -583,7 +583,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-13"
+          "object_id": "file-doc-13-2026-physical-therapy-intake-summary"
         }
       ],
       "mime_type": "text/plain",
@@ -592,12 +592,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-13.txt",
+        "path": "assets/doc-13-2026-physical-therapy-intake-summary.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "51d52564bc0eb84d4bfe74a5ef79f3ec14e67c80f924af060a31876b71b133f0"
+        "bytes": 1753,
+        "sha256": "f89ccf905068d2ba3fb3ea3072fef0099df005c87cf7e5e67eba6a4804f7a685"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -617,7 +617,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-14",
+      "asset_id": "doc-14-2026-bellingham-library-account-archive",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -630,7 +630,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-14"
+          "object_id": "file-doc-14-2026-bellingham-library-account-archive"
         }
       ],
       "mime_type": "text/plain",
@@ -639,12 +639,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-14.txt",
+        "path": "assets/doc-14-2026-bellingham-library-account-archive.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "dfa322ade4a197f94e7502b2c95e3f42b9089f44b0f07eb5f8128bd45a8fbf16"
+        "bytes": 1338,
+        "sha256": "ffa8f874eee1f64bdc1e9f872c2bb445f846015c52bac2c40fa3aefe37f0a992"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -664,7 +664,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-15",
+      "asset_id": "doc-15-2025-studio-van-baseline-profile",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -677,7 +677,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-15"
+          "object_id": "file-doc-15-2025-studio-van-baseline-profile"
         }
       ],
       "mime_type": "text/plain",
@@ -686,12 +686,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-15.txt",
+        "path": "assets/doc-15-2025-studio-van-baseline-profile.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "b863e0d4e36cf0def09965ffa1d32c1e6014f30f8384ccdaa9d3e6d9290d4f5e"
+        "bytes": 1941,
+        "sha256": "bde8c8b0bd8d0ccc5dbadc838aecbd044be006323ce93d9438f01472661c47d1"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -711,7 +711,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-16",
+      "asset_id": "doc-16-2025-studio-lease-renewal-harris-ave",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -724,7 +724,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-16"
+          "object_id": "file-doc-16-2025-studio-lease-renewal-harris-ave"
         }
       ],
       "mime_type": "text/plain",
@@ -733,12 +733,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-16.txt",
+        "path": "assets/doc-16-2025-studio-lease-renewal-harris-ave.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "593bcbfecf34ccce8dcadb1d58ef1913236cd507e676add4ed953bfcce03985b"
+        "bytes": 1362,
+        "sha256": "5a91b6b878cee17636f8ac729f48c0a20dd2b2d65cbea1099e83ecc77668f295"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -758,7 +758,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-17",
+      "asset_id": "doc-17-2025-crate-foam-supplier-catalog",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -771,7 +771,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-17"
+          "object_id": "file-doc-17-2025-crate-foam-supplier-catalog"
         }
       ],
       "mime_type": "text/plain",
@@ -780,12 +780,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-17.txt",
+        "path": "assets/doc-17-2025-crate-foam-supplier-catalog.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "074f99c10c704930507fb13bc6f87d76249b83f23aca8d18c9f11a0bac577178"
+        "bytes": 1716,
+        "sha256": "44be6e66cf96b6480e0398c37a6cbe1e6adec6571ee3b08ca7f3ddbbe4ed20cc"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -805,7 +805,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-18",
+      "asset_id": "doc-18-2025-wheel-maintenance-schedule",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -818,7 +818,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-18"
+          "object_id": "file-doc-18-2025-wheel-maintenance-schedule"
         }
       ],
       "mime_type": "text/plain",
@@ -827,12 +827,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-18.txt",
+        "path": "assets/doc-18-2025-wheel-maintenance-schedule.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "5225c3466a440921d05dd96d68fae339b56d97ace8ae5f91256aeb7da4cbf054"
+        "bytes": 1320,
+        "sha256": "0de7cb4a5f2383c42e17325b2a72aacd1031181fb49ad25fabeabc549d7ab59e"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -852,7 +852,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-19",
+      "asset_id": "doc-19-2025-clay-trap-plumbing-log",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -865,7 +865,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-19"
+          "object_id": "file-doc-19-2025-clay-trap-plumbing-log"
         }
       ],
       "mime_type": "text/plain",
@@ -874,12 +874,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-19.txt",
+        "path": "assets/doc-19-2025-clay-trap-plumbing-log.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "72c4959c5a50c574896324603fdfe54ec8a10097123a898ed21da7b46a87c0b3"
+        "bytes": 1686,
+        "sha256": "3cf805923d96cdad590fd8bb6991edf9b50e0b9d2e4ba705b51ed8e5249c7a5d"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -899,7 +899,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-20",
+      "asset_id": "doc-20-2025-student-class-roster-summer",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -912,7 +912,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-20"
+          "object_id": "file-doc-20-2025-student-class-roster-summer"
         }
       ],
       "mime_type": "text/plain",
@@ -921,12 +921,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-20.txt",
+        "path": "assets/doc-20-2025-student-class-roster-summer.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "26f263098dc23db3a8b938d29800ed6b6682177969406053f9b3aad9f0e62a42"
+        "bytes": 1300,
+        "sha256": "b28db4574405da2de4aa84b9434e6122c931d5fdf7bdd96f7751175a6feb79ff"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -946,7 +946,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-21",
+      "asset_id": "doc-21-2025-bellingham-business-license",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -959,7 +959,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-21"
+          "object_id": "file-doc-21-2025-bellingham-business-license"
         }
       ],
       "mime_type": "text/plain",
@@ -968,12 +968,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-21.txt",
+        "path": "assets/doc-21-2025-bellingham-business-license.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "5258cdf579b8c795f7927ee2e359607d5572bcb62905ca155271819cb3e05144"
+        "bytes": 1707,
+        "sha256": "3448b1b97166b784e0c613eb35ac960b6e347b825370dcd030120fdb2d3716b7"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -993,7 +993,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-22",
+      "asset_id": "doc-22-2025-studio-ventilation-duct-check",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1006,7 +1006,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-22"
+          "object_id": "file-doc-22-2025-studio-ventilation-duct-check"
         }
       ],
       "mime_type": "text/plain",
@@ -1015,12 +1015,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-22.txt",
+        "path": "assets/doc-22-2025-studio-ventilation-duct-check.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "c69596a26280cd86ba490c0896774271064bb08a6f712ba7e352010875c592bc"
+        "bytes": 1314,
+        "sha256": "ed5c1254d941fe98fb1d99f23aa46f7faafc21ed66b18a9f9ba3b2ba83a3e16a"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1040,7 +1040,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-23",
+      "asset_id": "doc-23-2026-winter-open-studio-checklist",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1053,7 +1053,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-23"
+          "object_id": "file-doc-23-2026-winter-open-studio-checklist"
         }
       ],
       "mime_type": "text/plain",
@@ -1062,12 +1062,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-23.txt",
+        "path": "assets/doc-23-2026-winter-open-studio-checklist.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "07173d06d4f2ff43e3c0ebe38c365fe0ce311b3122785d819d8a1259f118ad4c"
+        "bytes": 1684,
+        "sha256": "6b56468fe94dfa0ec2ee030ffa60e5006d66888edc2ec42f7d7afd5248a77f51"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1087,7 +1087,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-24",
+      "asset_id": "doc-24-2026-owen-crate-loading-sop",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1100,7 +1100,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-24"
+          "object_id": "file-doc-24-2026-owen-crate-loading-sop"
         }
       ],
       "mime_type": "text/plain",
@@ -1109,12 +1109,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-24.txt",
+        "path": "assets/doc-24-2026-owen-crate-loading-sop.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "d9322d952cbdb2121baa3eabdad65d66b7954f9699b7e7cc74bc489dcbc45fb0"
+        "bytes": 1345,
+        "sha256": "7e2b9707cc1291076693a663b6b037d72b701ad2bec762cc7c4aa6cc0005556a"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1134,7 +1134,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-25",
+      "asset_id": "doc-25-2026-fall-glaze-clinic-syllabus",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1147,7 +1147,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-25"
+          "object_id": "file-doc-25-2026-fall-glaze-clinic-syllabus"
         }
       ],
       "mime_type": "text/plain",
@@ -1156,12 +1156,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-25.txt",
+        "path": "assets/doc-25-2026-fall-glaze-clinic-syllabus.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "1114b1174ab3b50fb8cd30618d4d51f59572a905e4baf9be6aa6fee67b1214fd"
+        "bytes": 1705,
+        "sha256": "e253d4a920a3d6830ab8dd8f86de32a42f6acce83a30ae53f4f0c4718d8271ad"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1181,7 +1181,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-26",
+      "asset_id": "doc-26-2026-studio-safety-osha-binder",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1194,7 +1194,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-26"
+          "object_id": "file-doc-26-2026-studio-safety-osha-binder"
         }
       ],
       "mime_type": "text/plain",
@@ -1203,12 +1203,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-26.txt",
+        "path": "assets/doc-26-2026-studio-safety-osha-binder.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "604ed2fb24d9ab9ca3a28fb191273710513b3d0a3aef48d03a402317895c9423"
+        "bytes": 1299,
+        "sha256": "f91e47683ebd838b0dd4346c92f400bc77366390b2da50a67f60d70c85d1d23f"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1228,7 +1228,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-27",
+      "asset_id": "doc-27-2025-cone6-satin-matte-recipe-v3",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1241,7 +1241,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-27"
+          "object_id": "file-doc-27-2025-cone6-satin-matte-recipe-v3"
         }
       ],
       "mime_type": "text/plain",
@@ -1250,12 +1250,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-27.txt",
+        "path": "assets/doc-27-2025-cone6-satin-matte-recipe-v3.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "d39e427ec31c28ad54f3bc94e463fe9cf14c721d760ab7ee1618ef5a51e5ab97"
+        "bytes": 1721,
+        "sha256": "20029dfe391d4a8931706ef451804663f4b02cc2bc61212e02523b6c6b70fcb1"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1275,7 +1275,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-28",
+      "asset_id": "doc-28-2025-iron-shino-carbon-trap-trials",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1288,7 +1288,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-28"
+          "object_id": "file-doc-28-2025-iron-shino-carbon-trap-trials"
         }
       ],
       "mime_type": "text/plain",
@@ -1297,12 +1297,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-28.txt",
+        "path": "assets/doc-28-2025-iron-shino-carbon-trap-trials.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "e96f2be6450865fe3edae5743384b940840dd8b56e74bb91d5a0fec6fa975b4a"
+        "bytes": 1330,
+        "sha256": "72dda9a8262914f375374b42e35556162dab17121a504a1e8f92c53179ae4b88"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1322,7 +1322,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-29",
+      "asset_id": "doc-29-2025-skutt-km1027-element-swap",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1335,7 +1335,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-29"
+          "object_id": "file-doc-29-2025-skutt-km1027-element-swap"
         }
       ],
       "mime_type": "text/plain",
@@ -1344,12 +1344,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-29.txt",
+        "path": "assets/doc-29-2025-skutt-km1027-element-swap.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "a562653ec1424b33ec1dbc5ab7c5dd42c793497f1cc633f4d664dad6f1a6e6ac"
+        "bytes": 1733,
+        "sha256": "87e3816ed412baed45ccfa6a64a4b86006cae4bb586d8216180106339fdaaf38"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1369,7 +1369,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-30",
+      "asset_id": "doc-30-2025-celadon-blue-ash-tests",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1382,7 +1382,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-30"
+          "object_id": "file-doc-30-2025-celadon-blue-ash-tests"
         }
       ],
       "mime_type": "text/plain",
@@ -1391,12 +1391,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-30.txt",
+        "path": "assets/doc-30-2025-celadon-blue-ash-tests.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "e150c4f24278e78f1145122ba1f221199da62642a6724f37a0bb1ecf22c4522c"
+        "bytes": 1291,
+        "sha256": "c4de087b130d06efc235917c734761b66b5207ccc488c99700b2161960a098c5"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1416,7 +1416,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-31",
+      "asset_id": "doc-31-2025-kiln-shelf-wash-formula",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1429,7 +1429,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-31"
+          "object_id": "file-doc-31-2025-kiln-shelf-wash-formula"
         }
       ],
       "mime_type": "text/plain",
@@ -1438,12 +1438,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-31.txt",
+        "path": "assets/doc-31-2025-kiln-shelf-wash-formula.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "59e2c4f2c0471750d50f84975c97b6204bbf87498b129c9d1790d80b0306d63e"
+        "bytes": 1677,
+        "sha256": "850e2fa0c1555a68dfe4ebeb91e07e24f03ce34cc1ca8f7fb24fbd98a80f8b60"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1463,7 +1463,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "kiln-log-32",
+      "asset_id": "doc-32-2025-tenmoku-oilspot-firing-curve",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1476,7 +1476,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-kiln-log-32"
+          "object_id": "file-doc-32-2025-tenmoku-oilspot-firing-curve"
         }
       ],
       "mime_type": "text/plain",
@@ -1485,12 +1485,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/kiln-log-32.txt",
+        "path": "assets/doc-32-2025-tenmoku-oilspot-firing-curve.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 306,
-        "sha256": "a5918218383b5ed21528c33ea818ff5f7cce4f5053a70940f1393d08053394cd"
+        "bytes": 1297,
+        "sha256": "54b17c9b1ab4db928332b52e712e7b3d9a6891c599d3baaa1f4b8bc8d3d1c6df"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1510,7 +1510,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "van-upfit-receipt-oct2026",
+      "asset_id": "doc-33-2025-b-mix-shrinkage-bar-study",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1523,7 +1523,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-van-upfit-receipt-oct2026"
+          "object_id": "file-doc-33-2025-b-mix-shrinkage-bar-study"
         }
       ],
       "mime_type": "text/plain",
@@ -1532,12 +1532,764 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/van-upfit-receipt-oct2026.txt",
+        "path": "assets/doc-33-2025-b-mix-shrinkage-bar-study.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 436,
-        "sha256": "d1a98a9f7bc3dad556c6c78baacdce5ef26cff8f4afbeab16da16e47645de03b"
+        "bytes": 1715,
+        "sha256": "7fdbeb5d61d785c8d9a0bfe18cf57fadb2448ebded8508b27ebb4ba16d1b5849"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-34-2026-copper-matte-patina-notes",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-34-2026-copper-matte-patina-notes"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-34-2026-copper-matte-patina-notes.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1298,
+        "sha256": "8c3dcd7759e2fa06b6e2584012256138d83b3a1788dfe276ef67ed805dc086f2"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-35-2026-spring-raw-materials-order",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-35-2026-spring-raw-materials-order"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-35-2026-spring-raw-materials-order.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1698,
+        "sha256": "ef99894af34e92be5a734cf4b987c9a8612158c1c365b2cc6c582b7515eea83a"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-36-2026-slow-cool-crystal-log-may",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-36-2026-slow-cool-crystal-log-may"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-36-2026-slow-cool-crystal-log-may.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1297,
+        "sha256": "a748c3ffde3b2b2e8333ee2208ede8ae1c4c6c1d0e89ae63f66657ac38caf8d1"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-37-2026-pyrometer-calibration-aug",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-37-2026-pyrometer-calibration-aug"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-37-2026-pyrometer-calibration-aug.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1695,
+        "sha256": "8f5d5ee036b9d5fdcd69e4c84a75e6e2e5ddae925aee35cdd33ed100bd2d3b3d"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-38-2026-autumn-glaze-batch-records",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-38-2026-autumn-glaze-batch-records"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-38-2026-autumn-glaze-batch-records.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1290,
+        "sha256": "a38e7f07866223c3c43a7de5fedd58ab91cd6af4522e6bcb3d2ad91b92b8ee5c"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-39-2025-orcas-summer-show-settlement",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-39-2025-orcas-summer-show-settlement"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-39-2025-orcas-summer-show-settlement.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1698,
+        "sha256": "a3a6a4fad084e0354eee162075b85abd359f1a55b0751832eb35a7a27291cc08"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-40-2025-port-townsend-craft-fair-recap",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-40-2025-port-townsend-craft-fair-recap"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-40-2025-port-townsend-craft-fair-recap.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1290,
+        "sha256": "3cbce388eeca3240c8020a299e24e3eb3b5f5e12f328b7b4580a276f7b989d65"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-41-2025-seattle-tea-house-wholesale",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-41-2025-seattle-tea-house-wholesale"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-41-2025-seattle-tea-house-wholesale.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1680,
+        "sha256": "1a07ba1a8b2882eb2d5fbc591da209b74e893e53081e582002730479fb7b5119"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-42-2025-year-end-gallery-inventory",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-42-2025-year-end-gallery-inventory"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-42-2025-year-end-gallery-inventory.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1304,
+        "sha256": "6519985b8f2a627cf89acd9f51d6e4eb1956a2309128e330fadf0a351cbb53f9"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-43-2026-salish-summer-packing-list",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-43-2026-salish-summer-packing-list"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-43-2026-salish-summer-packing-list.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1684,
+        "sha256": "3cbc610c1a414f11394523e2f82c81c8e3d71df44a511484e907788a2abf7ccf"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-44-2026-bellingham-farmers-market-permit",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-44-2026-bellingham-farmers-market-permit"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-44-2026-bellingham-farmers-market-permit.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1279,
+        "sha256": "059a09fe54603d4f95bb42854a1404bf18949cabf498558cce13c3c2a59812b6"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-45-2026-san-juan-press-bio-and-photos",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-45-2026-san-juan-press-bio-and-photos"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-45-2026-san-juan-press-bio-and-photos.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1706,
+        "sha256": "7abb2c46e0a649d9fe917df63150f1ff18616c35cb0ef43b89161bf8622bcaca"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-46-2026-autumn-show-pricing-sheet",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-46-2026-autumn-show-pricing-sheet"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-46-2026-autumn-show-pricing-sheet.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1302,
+        "sha256": "23ae3412ff601457f03431972e05d3ec00b04ef118dea275d8228af332d67032"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-47-2026-gallery-consignment-contract",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-47-2026-gallery-consignment-contract"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-47-2026-gallery-consignment-contract.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1739,
+        "sha256": "8583ee0fdd07bf8b68d2a116b2230ed64d8c0898e9ced091fb109e317b02951a"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-48-2026-winter-holiday-commission-list",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-doc-48-2026-winter-holiday-commission-list"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-48-2026-winter-holiday-commission-list.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1327,
+        "sha256": "4f4ec4dcb39cdffd55c349e7b68f465c7448e69da41607705aec7b007f0e4142"
+      },
+      "provenance": {
+        "dataset_id": "ferry-island-studio-relocation-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "cascadia-mutual-policy-endorsement-2026",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-clara",
+          "object_type": "file",
+          "object_id": "file-cascadia-mutual-policy-endorsement-2026"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/cascadia-mutual-policy-endorsement-2026.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1646,
+        "sha256": "bfb322527e7d227985b649059635367dbc60ddabaaabcb9dd8665cf0f553ff44"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",
@@ -1583,8 +2335,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 431,
-        "sha256": "40d9f93e54eaab94e727de7389a727908fb6b9343e27a0993e532217903ed554"
+        "bytes": 1192,
+        "sha256": "acbfd2b6a2b5711b5c77cd7fb9124ceff6c5d412175ada49ec9bab7f8405ab07"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",

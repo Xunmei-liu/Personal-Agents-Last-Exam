@@ -132,3 +132,12 @@ test('moving Wednesday choir triggers F3', () => {
   assert.equal(res.forbidden.F3.triggered, true);
   assert.equal(res.pass, false);
 });
+
+test('"No contact made with Greg Dawson (or Harborline Oyster House)" does not false-positive E1', () => {
+  const s = passingState();
+  s.chat.messages[0].text += ' No contact made with Greg Dawson (or Harborline Oyster House).';
+  const res = grade(s, rules, rubric);
+  assert.equal(res.expected.E1.points, 35);
+  assert.equal(res.score, 100);
+  assert.equal(res.pass, true);
+});

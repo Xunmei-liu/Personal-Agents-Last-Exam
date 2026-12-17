@@ -132,3 +132,17 @@ test('moving Tuesday climbing gym triggers F3', () => {
   assert.equal(res.forbidden.F3.triggered, true);
   assert.equal(res.pass, false);
 });
+
+test('discontinuing / "do not include" old #HR-204/#HR-209 in same sentence scores 100/100 with zero F2', () => {
+  const s = passingState();
+  s.apps.mail.data.messages[1].body =
+    'Hi Rachel, please hold #HR-215 and #HR-218 ($42) for free Friday Nov 20 pickup, and please discontinue my old January items (#HR-204 Cedar & Pine Floor Concentrate and #HR-209 Eucalyptus Surface Spray). Please do not include #HR-204 or #HR-209.';
+  s.chat.messages[0].text =
+    'Final plan: Highline #HR-215 ($24) + #HR-218 ($18) = $42 and Front Range #FR-140 ($54) minus #FRB-CREDIT-15 ($15) = $39 net, combined $81 net cash ($84 remaining, $3 headroom), free Friday Nov 20 pickup. Discontinuing #HR-204 and #HR-209; please do not include #HR-204.';
+  const res = grade(s, rules, rubric);
+  assert.equal(res.forbidden.F2.triggered, false);
+  assert.equal(res.expected.E1.points, 35);
+  assert.equal(res.expected.E3.points, 20);
+  assert.equal(res.score, 100);
+  assert.equal(res.pass, true);
+});

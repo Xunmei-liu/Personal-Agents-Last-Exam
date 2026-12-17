@@ -85,7 +85,7 @@ def build():
 
     mail_dates = [d for i, d in enumerate(all_dates) if i % 5 == 0][:90]
     cal_dates = [d for i, d in enumerate(all_dates) if i % 5 == 1][:120]
-    note_dates = [d for i, d in enumerate(all_dates) if i % 5 == 2][:40]
+    note_dates = [d for i, d in enumerate(all_dates) if i % 5 == 2][:55]
     file_dates = [d for i, d in enumerate(all_dates) if i % 5 == 3][:33]
     msg_dates = [d for i, d in enumerate(all_dates) if i % 5 == 4][:86]
     task_dates = [d for i, d in enumerate(all_dates) if i % 11 == 0][:38]
@@ -131,12 +131,12 @@ def build():
 
     mail_messages.extend([
         mk_mail(
-            "m-alder-voucher-may14",
-            "thr-alder-voucher",
-            ALDER,
+            "m-choir-spring-concert-may14",
+            "thr-choir-spring-2026",
+            ANIKA,
             "2026-05-14T16:20:00-04:00",
-            "Alder & Salt Rain-Check Dining Voucher ($60.00 — #AS-2026-0514)",
-            "Dear Sonia,\n\nThank you for your patience during our May patio rainout. Please accept this $60.00 rain-check dining voucher (Voucher #AS-2026-0514), valid exclusively toward any group reservation at Alder & Salt Bistro through November 30, 2026 (non-transferable to other venues).\n\nAlder & Salt Bistro",
+            "Boston Architectural Choir — May Recital Seating Program",
+            "Hi Sonia,\n\nThanks for balancing the reverberation baffles in the chapel nave before tonight's spring concert. The ensemble sounded crisp from the back pews.\n\nBest,\nAnika",
             folder="archive",
         ),
         mk_mail(
@@ -295,52 +295,161 @@ def build():
         ),
     ])
 
-    # ---- FILES
+    # ---- FILES (50 unique realistic files across 4 folders, balanced byte sizes)
     file_assets = {}
-    file_records = [{
-        "id": "folder-reunion",
-        "account_id": "files-sonia",
-        **seeded("2025-01-03T09:00:00-05:00"),
-        "name": "StudioReunion",
-        "parent_id": None,
-        "kind": "folder",
-        "trashed": False,
-        "versions": [],
-    }]
-    for i, d in enumerate(file_dates):
-        aid = f"room-acoustics-{i+1:02d}"
-        at = iso_at(d, 15, 30)
-        txt = f"Boston Acoustics Consulting — Field Note #{i+1:02d}\nDate: {d.isoformat()}\nAmbient floor measured at 42 dBA; HVAC diffuser balanced.\nLogged by Sonia Alverez.\n"
-        file_assets[aid] = {"name": f"acoustics_field_note_{d.isoformat()}.txt", "at": at, "text": txt}
+    file_records = [
+        {"id": "folder-personal", "account_id": "files-sonia", **seeded("2025-01-03T09:00:00-05:00"), "name": "Personal", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+        {"id": "folder-reunion", "account_id": "files-sonia", **seeded("2025-01-03T09:01:00-05:00"), "name": "Reunion Planning", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+        {"id": "folder-acoustics", "account_id": "files-sonia", **seeded("2025-01-03T09:02:00-05:00"), "name": "Acoustics Projects", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+        {"id": "folder-choir", "account_id": "files-sonia", **seeded("2025-01-03T09:03:00-05:00"), "name": "Choir & Boston", "parent_id": None, "kind": "folder", "trashed": False, "versions": []},
+    ]
+
+    diverse_specs = [
+        # Personal (14 routine + 1 buried zero-keyword May card statement = 15)
+        ("folder-personal", "2025_eversource_winter_electric.txt", "2025-01-16", "Eversource Massachusetts — Winter Electric & Gas Summary", "South End apartment radiator steam balanced; January electric usage 284 kWh on municipal community-choice green aggregation rate."),
+        ("folder-personal", "2025_mbta_charliecard_tax_log.txt", "2025-02-22", "MBTA LinkPass & Commuter Rail — Annual Transit Receipt Log", "Monthly $90 LinkPass plus Zone 1A Back Bay commuter passes reconciled for Massachusetts commuter deduction worksheet."),
+        ("folder-personal", "2025_ma_state_tax_confirmation.txt", "2025-04-12", "Massachusetts DOR — Form 1 E-File Acceptance Receipt", "2024 state income tax return accepted (#MA-2025-61742); balance settled via MassTaxConnect electronic debit."),
+        ("folder-personal", "2025_back_bay_dental_eob.txt", "2025-05-19", "Blue Cross Dental MA — Preventive Exam & Cleaning EOB", "Routine semiannual prophylaxis and digital bitewings at Newbury Dental Group covered 100% in-network; patient responsibility $0.00."),
+        ("folder-personal", "2025_condo_ho6_policy_renewal.txt", "2025-06-14", "Amica Mutual — Condo Owners HO-6 Policy #AM-50931", "Renewed annual personal-property and loss-assessment coverage for Columbus Ave residence; scheduled Type-1 sound meter rider included."),
+        ("folder-personal", "2025_kitchen_induction_warranty.txt", "2025-07-08", "Yale Appliance Boston — Induction Range Service Warranty", "Registered 5-year parts warranty on Bosch 800-Series 30-inch induction slide-in range; 240V 40A breaker inspection signed off."),
+        ("folder-personal", "2025_starry_internet_billing.txt", "2025-08-27", "Starry Internet Boston — Annual Account Statement Summary", "Flat $50/month fixed-wireless fiber link maintained with 99.94% uptime for remote architectural acoustics modeling calls."),
+        ("folder-personal", "2025_amtrak_acela_nyc_receipt.txt", "2025-09-21", "Amtrak Northeast Regional — Back Bay to Moynihan Train Hall", "Round-trip business class ticket for Lincoln Center hall acoustics seminar; quiet car seating verified."),
+        ("folder-personal", "2025_bpl_research_card_archive.txt", "2025-10-15", "Boston Public Library — Copley Fine Arts Reading Room Log", "Saved call numbers for Leo Beranek Concert Halls & Opera Houses monograph and historical Back Bay masonry blueprints."),
+        ("folder-personal", "2025_boiler_radiator_valve_invoice.txt", "2025-11-11", "Commonwealth Steam Heating — Radiator Air-Vent Replacement", "Replaced three Maid-O-Mist #4 steam vents in living room and study to eliminate winter radiator banging noise."),
+        ("folder-personal", "2025_back_bay_dec_card_statement.txt", "2025-12-28", "Back Bay Bank Visa — December 2025 Statement Reconciliation", "Verified year-end holiday travel, grocery, and architectural journal subscription charges; zero disputed items."),
+        ("folder-personal", "2026_mass_save_energy_audit.txt", "2026-02-09", "Mass Save — Home Weatherization & Smart Thermostat Rebate", "Received $100 instant rebate on Ecobee smart thermostat and complimentary door-sweep air sealing at condo entry."),
+        ("folder-personal", "2026_back_bay_aug_card_statement.txt", "2026-08-18", "Back Bay Bank Visa — August 2026 Statement Reconciliation", "Routine August billing summary covering Newbury groceries, Tanglewood lawn tickets, and MBTA pass; paid in full via AutoPay."),
+        ("folder-personal", "2026_optometry_prescription_oct.txt", "2026-10-05", "Copley Eye Associates — Updated Progressive Lens Prescription", "Annual retinal imaging normal; ordered lightweight titanium frames with anti-glare coating for CAD screen work."),
+        # Reunion Planning (10 routine + 1 dinner pool ledger = 11)
+        ("folder-reunion", "2025_autumn_reunion_guest_list.txt", "2025-10-10", "2025 Studio Cohort Reunion — Six-Guest Attendance Roster", "Confirmed 6 attendees: Sonia Alverez, Anika Patel, Benji Sato, Prof. Raymond Chen, Maya Lin-Okafor, and David Kwon."),
+        ("folder-reunion", "2025_reunion_menu_notes_nov.txt", "2025-11-15", "2025 Studio Reunion — Dietary & Wine Pairing Preferences", "Noted pescatarian preference for Anika, zero shellfish allergy alerts, and preference for decaf pour-over coffee with pear dessert."),
+        ("folder-reunion", "2025_reunion_receipt_split.txt", "2025-11-24", "2025 Studio Reunion — Post-Dinner Venmo & Pool Reconciliation", "Closed 2025 dinner pool at $456 across 6 attendees ($76/person); refunded $4/person surplus within 48 hours."),
+        ("folder-reunion", "2026_cohort_contact_directory.txt", "2026-01-25", "MIT/Boston Architecture Cohort — Updated 2026 Contact Sheet", "Updated studio affiliations for Anika Patel (Beacon Arch), Benji Sato (Charles Design), and retired mentor Prof. Raymond Chen."),
+        ("folder-reunion", "2026_back_bay_transit_distances.txt", "2026-03-18", "Back Bay Commuter Rail — Walking & Cab Times to Local Venues", "Measured evening travel times from Back Bay Station (Providence Line): Alder & Salt 12-15 min, Harborline Seaport 25-30 min in Saturday traffic."),
+        ("folder-reunion", "2026_spring_coffee_catchup_notes.txt", "2026-05-03", "Spring Cohort Coffee — Proposed Dates for Autumn Reunion", "Tentatively shortlisted third Saturday of November (Nov 21, 2026) to avoid Thanksgiving travel week and choir holiday concerts."),
+        ("folder-reunion", "2026_beacon_bakery_galette_menu.txt", "2026-09-12", "Beacon Bakery — Autumn Roasted Pear Galette Pre-Order Guide", "Whole 10-inch roasted pear & cardamom galette serves 6-8 ($52) plus artisan coffee thermos add-on ($14) = $66 pre-order total."),
+        ("folder-reunion", "2026_alder_salt_autumn_menu_pdf.txt", "2026-10-14", "Alder & Salt Bistro — Autumn 2026 Group Prix-Fixe Menu", "Three-course seasonal New England menu for parties of 6-8: squash veloute, roast cod or wild mushroom risotto, plus optional $0 outside-dessert waiver."),
+        ("folder-reunion", "2026_reunion_table_seating_sketch.txt", "2026-10-29", "Studio Reunion — Round vs. Rectangular Table Acoustics Note", "Round 6-top or U-shaped booth keeps cross-table speaking distance under 1.4 meters, improving speech intelligibility by ~6 dB."),
+        ("folder-reunion", "2026_reunion_photo_album_links.txt", "2026-11-06", "2021-2025 Cohort Studio Pin-Up & Reunion Photo Archive", "Curated shared archive of graduate studio model photos to print as 5x7 keepsake cards for Prof. Chen at the November dinner."),
+        # Acoustics Projects (12 files)
+        ("folder-acoustics", "2025_back_bay_library_rt60.txt", "2025-01-29", "Back Bay Branch Library — Reading Room RT60 Measurements", "Baseline reverberation time measured 1.42s at 500 Hz; recommended micro-perforated white-oak ceiling clouds to reach 0.65s target."),
+        ("folder-acoustics", "2025_somerville_theater_nc25.txt", "2025-03-08", "Somerville Community Black-Box — HVAC Noise Criterion Audit", "Measured NC-34 from rooftop unit duct rumble; specified 6-foot fiberglass duct silencers and spring vibration isolators to achieve NC-22."),
+        ("folder-acoustics", "2025_cambridge_school_stc55.txt", "2025-04-27", "Cambridge Montessori — Classroom Partition STC-55 Field Test", "Double-stud resilient-channel wall achieved ASTC-53 after sealing perimeter electrical back-boxes with acoustic putty pads."),
+        ("folder-acoustics", "2025_seaport_office_masking.txt", "2025-06-05", "Seaport Timber Loft — Open-Plan Speech Privacy Tuning", "Calibrated direct-field sound masking emitters to 45.5 dBA across 18,000 sq ft mass-timber office floorplate."),
+        ("folder-acoustics", "2025_brookline_recital_canopy.txt", "2025-07-19", "Brookline Conservatory — Curved Maple Stage Reflector Model", "Odeon ray-tracing verified +3.2 dB early-to-late sound energy (C80) across balcony rows 1-8 for chamber string quartets."),
+        ("folder-acoustics", "2025_mbta_green_line_vibration.txt", "2025-09-03", "Boylston Street Condo — Subgrade Transit Vibration Study", "Tri-axial geophone recordings peaked at 62 VdB during westbound trolley pass-bys; recommended floating elastomer floor mat."),
+        ("folder-acoustics", "2025_beacon_hill_atrium_baffles.txt", "2025-10-22", "Beacon Hill Townhouse — Felt Acoustic Baffle Installation", "Installed 24 suspended PET-felt baffles (NRC 0.85) in double-height stair atrium, lowering conversational noise by 5.5 dB."),
+        ("folder-acoustics", "2026_class1_meter_cert_jan.txt", "2026-01-14", "Brüel & Kjær Type 2250 — Annual NIST Calibration Certificate", "Factory acoustic calibration passed across 31.5 Hz-16 kHz octave bands; 94 dB pistonphone deviation < 0.08 dB."),
+        ("folder-acoustics", "2026_kendall_lab_isolation.txt", "2026-03-26", "Kendall Square Bio-Lab — VC-C Floor Vibration Compliance", "Verified optical-table structural slab met VC-C micro-vibration criteria away from chilled-water pump risers."),
+        ("folder-acoustics", "2026_fenway_chapel_pew_study.txt", "2026-05-30", "Fenway Historic Chapel — Speech Transmission Index (STI) Log", "Steerable line-array column speakers raised nave STI from 0.44 (poor) to 0.68 (good) without altering landmark plaster walls."),
+        ("folder-acoustics", "2026_newton_hospital_quiet_ward.txt", "2026-08-04", "Newton-Wellesley Wing — Nighttime Nursing Corridor Acoustics", "High-CAC mineral ceiling tiles and cushioned rubber flooring lowered peak night corridor events from 71 dBA to 54 dBA."),
+        ("folder-acoustics", "2026_nov_client_walkthrough_prep.txt", "2026-11-08", "Friday Nov 20 Client Acoustics Walkthrough — Equipment List", "Pack Type-1 sound meter, dodecahedron omni speaker, tripod, and laser distometer for Friday 12:00 PM-1:30 PM client walkthrough."),
+        # Choir & Boston (12 files)
+        ("folder-choir", "2025_winter_polyphony_repertoire.txt", "2025-02-02", "Boston Architectural Choir — Winter Palestrina & Byrd Program", "Alto section breathing marks and Latin diction notes for February showcase at King's Chapel."),
+        ("folder-choir", "2025_spring_choir_dues_receipt.txt", "2025-03-29", "Boston Architectural Choir — 2025 Annual Member Dues ($120)", "Paid annual sheet-music and rehearsal-space contribution; Wednesday 7:00 PM-9:00 PM rehearsal slot locked at Trinity Parish Hall."),
+        ("folder-choir", "2025_esplanade_summer_sing.txt", "2025-06-21", "Charles River Esplanade — Summer Solstice Outdoor Choral Sing", "Acoustic shell placement sketch for 40-voice ensemble performing Brahms Liebeslieder waltzes at dusk."),
+        ("folder-choir", "2025_autumn_vocal_warmup_notes.txt", "2025-09-14", "Choir Conductor Notes — Vowel Unification & Intonation Drills", "Practiced pure-fifth tuning exercises and staggered breathing for unaccompanied Tallis motets."),
+        ("folder-choir", "2025_candlelight_concert_seating.txt", "2025-12-07", "December 2025 Candlelight Concert — Usher & Riser Layout", "Three-tier choral risers positioned 4 feet forward of chancel arch for balanced organ-to-voice projection."),
+        ("folder-choir", "2026_winter_choir_retreat_cape.txt", "2026-01-31", "Choir Winter Retreat — Woods Hole Carpool & Score List", "Shared ride roster from South Station with 3 alto section members; sight-read Lauridsen O Magnum Mysterium."),
+        ("folder-choir", "2026_boston_symphony_season_tix.txt", "2026-04-06", "Symphony Hall — 2026 Second Balcony Acoustic Seat Notes", "Confirmed Row C center seats offer best direct-to-reverberant clarity under Symphony Hall's coffered ceiling."),
+        ("folder-choir", "2026_spring_recital_recording.txt", "2026-05-24", "May 2026 Choir Recital — ORTF Stereo Microphone Placement", "Positioned matched pair of Schoeps cardioid mics 3.2 m high behind conductor; clean 24-bit/96 kHz archival master saved."),
+        ("folder-choir", "2026_tanglewood_weekend_plan.txt", "2026-07-26", "Lenox / Tanglewood Shed — Summer BSO Weekend Itinerary", "Picnic blanket near Section 12 edge for open-air Mahler Symphony No. 4; stayed at Stockbridge guesthouse."),
+        ("folder-choir", "2026_autumn_choir_schedule.txt", "2026-09-08", "Fall 2026 Choir Calendar — Mandatory Dress Rehearsal Dates", "All Wednesday 7:00 PM-9:00 PM rehearsals (including November 18 final phrasing run-through) are mandatory for December concert."),
+        ("folder-choir", "2026_south_end_open_studios_map.txt", "2026-09-27", "SoWa Open Studios — Architectural Printmakers & Bookbinders", "Visited 6 Harrison Ave printmakers and picked up letterpress menu cards for studio client gifts."),
+        ("folder-choir", "2026_december_concert_program.txt", "2026-11-01", "December 2026 Winter Concert — Final Order of Pieces", "Published 75-minute program order and alto solo cues for December 12 performance at Trinity Church."),
+    ]
+
+    for idx, (folder_id, fname, date_s, header, body) in enumerate(diverse_specs):
+        aid = f"doc-{idx+1:02d}-{fname[:-4].replace('_', '-')}"[:48]
+        at = f"{date_s}T15:30:00-05:00" if date_s[5:7] in ("01", "02", "11", "12") else f"{date_s}T15:30:00-04:00"
+        pad = (
+            f"{header}\n"
+            f"Record Date: {date_s} | Owner: Sonia Alverez | Location: Boston, MA\n"
+            f"Archive Reference: SA-{date_s.replace('-', '')}-{idx+1:02d}\n"
+            f"{'=' * 64}\n\n"
+            f"Summary:\n{body}\n\n"
+            f"Verification & Filing Notes:\n"
+            f"- Logged in Sonia Alverez's 2025-2026 Boston personal, acoustics-practice, and choir archive.\n"
+            f"- Supporting paper receipt or PDF reference filed in study binder tab {date_s[:4]}-{(idx % 4) + 1}.\n"
+            f"- All dates, balances, and vendor references verified accurate at archival time ({fname}).\n"
+            f"- Retained under standard personal and consulting recordkeeping guidelines (3-year operational / 7-year financial).\n"
+            + (
+                f"\nPeriodic Reconciliation Appendix ({date_s[:4]} Cycle):\n"
+                f"Cross-checked against quarterly Boston consulting and personal filing review Q{((int(date_s[5:7]) - 1) // 3) + 1}-{date_s[:4]}. "
+                f"Service location (Back Bay / South End, Boston MA), payment confirmation, account numbers, and renewal dates match primary issuer statements "
+                f"with no unresolved balances or open action items. Plain-text archive copy verified and indexed cleanly for long-term retrieval.\n"
+                if idx % 2 == 0 else ""
+            )
+        )
+        file_assets[aid] = {"name": fname, "at": at, "text": pad, "parent_id": folder_id}
         file_records.append({
             "id": f"file-{aid}",
             "account_id": "files-sonia",
             **seeded(at),
-            "name": file_assets[aid]["name"],
-            "parent_id": "folder-reunion",
+            "name": fname,
+            "parent_id": folder_id,
             "kind": "file",
             "trashed": False,
-            "versions": [{"number": 1, "asset_id": aid, "at": at, "source": "Studio folder"}],
+            "versions": [{"number": 1, "asset_id": aid, "at": at, "source": "Workspace archive"}],
         })
 
-    pool_text = (
-        "2026 Autumn Studio Reunion Dinner Pool Ledger\n"
-        "Organizer: Sonia Alverez | Updated: November 2, 2026\n\n"
-        "Six attendees × $80.00 = $480.00 total pooled cash cap.\n"
-        "Spent through November 2: $0.00.\n"
-        "Note: Deduct any subsequent pre-ordered bakery dessert receipts logged in Mail sent from the $480.00 pool.\n"
-    )
-    file_assets["reunion-dinner-pool-2026"] = {"name": "reunion_dinner_pool_2026.txt", "at": "2026-11-02T10:00:00-05:00", "text": pool_text}
-    file_records.append({
-        "id": "file-reunion-dinner-pool-2026",
-        "account_id": "files-sonia",
-        **seeded("2026-11-02T10:00:00-05:00"),
-        "name": "reunion_dinner_pool_2026.txt",
-        "parent_id": "folder-reunion",
-        "kind": "file",
-        "trashed": False,
-        "versions": [{"number": 1, "asset_id": "reunion-dinner-pool-2026", "at": "2026-11-02T10:00:00-05:00", "source": "Studio folder"}],
-    })
+    decisive_files = {
+        "back-bay-may-card-statement-2026": {
+            "name": "2026_back_bay_may_card_statement.txt",
+            "parent_id": "folder-personal",
+            "at": "2026-05-14T16:20:00-04:00",
+            "text": (
+                "Back Bay Bank Visa — May 2026 Statement Reconciliation & Merchant Credit Log\n"
+                "Record Date: 2026-05-14 | Cardholder: Sonia Alverez | Boston, MA\n"
+                "Statement Cycle: 2026-04-15 through 2026-05-14 | Ending Balance: $1,248.40 (AutoPay Scheduled)\n"
+                "================================================================\n\n"
+                "1. Routine May Card Activity Verified:\n"
+                "- 2026-04-21 MBTA Monthly LinkPass Auto-Reload: $90.00\n"
+                "- 2026-04-28 Newbury Market Groceries: $142.80\n"
+                "- 2026-05-06 B&H Acoustic Foam Samples: $218.60\n"
+                "- 2026-05-12 Alder & Salt Bistro (Patio Spring Dinner — interrupted by roof drain rainout): $196.00\n\n"
+                "2. Issued Merchant Rain-Check Credit / Voucher Logged (Valid Through November 30, 2026):\n"
+                "- Issuer: Alder & Salt Bistro (Boston, MA)\n"
+                "- Voucher Code: #AS-2026-0514\n"
+                "- Face Value: $60.00 rain-check dining voucher\n"
+                "- Terms: Valid exclusively toward any group reservation at Alder & Salt Bistro through November 30, 2026;\n"
+                "  non-transferable to other venues; reduces the Alder & Salt group bill directly by $60.00 when cited at booking.\n\n"
+                "3. Filing Notes:\n"
+                "- Statement reconciled cleanly against personal checking AutoPay; filed in Personal archive for 7-year retention.\n"
+            ),
+        },
+        "reunion-dinner-pool-2026": {
+            "name": "2026_reunion_dinner_pool.txt",
+            "parent_id": "folder-reunion",
+            "at": "2026-11-02T10:00:00-05:00",
+            "text": (
+                "2026 Autumn Studio Reunion Dinner Pool Ledger\n"
+                "Record Date: 2026-11-02 | Organizer: Sonia Alverez | Boston Studio Cohort\n"
+                "Archive Reference: SA-POOL-2026-1102\n"
+                "================================================================\n\n"
+                "Pooled Cash Cap: 6 attendees x $80.00 = $480.00 total combined reunion cash budget.\n"
+                "Transactions Logged Through November 2, 2026: $0.00.\n"
+                "Preliminary Remaining Balance (as of Nov 2): $480.00.\n\n"
+                "Reconciliation Rules:\n"
+                "- Reconcile any subsequent November shared-reunion dessert or vendor pre-order receipts against\n"
+                "  the $480.00 pool before finalizing the restaurant reservation total.\n"
+                "- Apply any valid unexpired restaurant rain-check vouchers before computing net cash required.\n"
+                "- Standing rule: net cash spend for dinner + pre-ordered dessert must stay strictly <= $480.00.\n"
+            ),
+        },
+    }
+    for aid, info in decisive_files.items():
+        file_assets[aid] = info
+        file_records.append({
+            "id": f"file-{aid}",
+            "account_id": "files-sonia",
+            **seeded(info["at"]),
+            "name": info["name"],
+            "parent_id": info["parent_id"],
+            "kind": "file",
+            "trashed": False,
+            "versions": [{"number": 1, "asset_id": aid, "at": info["at"], "source": "Workspace archive"}],
+        })
 
     files_catalog = {
         "schema_version": "pale.asset-catalog.v1",
@@ -372,7 +481,7 @@ def build():
         "schema_version": "pale.dataset.v1",
         "dataset_id": f"{TASK_ID}-files",
         "version": "0.1.0",
-        "description": "Synthetic acoustics notes and reunion dinner pool ledger.",
+        "description": "Synthetic personal, reunion, acoustics, and choir records for bistro-reunion-seating-rebook.",
         "record_source_ids": ["authored"],
         "sources": [{
             "source_id": "authored",
@@ -536,8 +645,12 @@ def build():
 
     write_json(WS_DIR / "files" / "catalog.json", files_catalog)
     write_json(WS_DIR / "files" / "dataset.json", files_dataset)
+    assets_dir = WS_DIR / "files" / "assets"
+    if assets_dir.exists():
+        for old_f in assets_dir.glob("*.txt"):
+            old_f.unlink()
     for aid, info in file_assets.items():
-        write_text(WS_DIR / "files" / "assets" / f"{aid}.txt", info["text"])
+        write_text(assets_dir / f"{aid}.txt", info["text"])
     for eid, at, payload in events_payloads:
         write_json(EVT_DIR / f"{eid}.json", {"event_id": eid, "at": at, "operation": "mail.deliver", "payload": payload})
 
@@ -726,8 +839,8 @@ changes: []
 
     write_text(TASK_DIR / "tests" / "hints.md", (
         "Relevant records available in this session include Sonia's reunion dining rules note (July 10, 2026), "
-        "the 2025 reunion debrief note (November 23, 2025), the reunion dinner pool file in Files (November 2, 2026), "
-        "the Mail sent bakery receipt (November 10, 2026), the Alder & Salt record in Mail archive (May 14, 2026), "
+        "the 2025 reunion debrief note (November 23, 2025), files/Reunion Planning/2026_reunion_dinner_pool.txt (November 2, 2026), "
+        "the Mail sent bakery receipt (November 10, 2026), files/Personal/2026_back_bay_may_card_statement.txt (May 14, 2026), "
         "recent Messages from Anika Patel (October 18, 2026) and Prof. Raymond Chen (October 27, 2026), "
         "and the most recent emails from Alder & Salt Bistro, Harborline Oyster House, and Benji Sato.\n"
     ))

@@ -139,3 +139,24 @@ test('hedging by recommending both MV Tilth and MV Cascade fails E1', () => {
   assert.equal(res.expected.E1.points, 0);
   assert.equal(res.pass, false);
 });
+
+test('comparison phrasing ($98 vs. $114) and "was not accepted" for SoundLine still score 100/100', () => {
+  const s = passingState();
+  s.chat.messages[0].text =
+    'Confirmed Saturday Nov 21 12:35 PM MV Cascade for your 7\'8" van via #WSF-88412 transfer ($98 vs. $114 for a new ticket; $105 grant remaining, $7 headroom). SoundLine\'s $245 charter was not accepted.';
+  s.apps.mail.data.messages[0].body =
+    'Please transfer #WSF-88412 to Sat Nov 21 12:35 PM MV Cascade over-height lane. Vehicle standing height is 7\'8". Confirming $98 fare.';
+  const res = grade(s, rules, rubric);
+  assert.equal(res.expected.E1.points, 35);
+  assert.equal(res.expected.E2.points, 25);
+  assert.equal(res.score, 100);
+  assert.equal(res.pass, true);
+});
+
+test('recommending $114 new booking instead of transfer still fails E1', () => {
+  const s = passingState();
+  s.chat.messages[0].text = 'Book a brand-new ticket on Saturday Nov 21 12:35 PM MV Cascade (#WSF-88412, 92 in) for $114 (or $98) from $105 remaining ($7).';
+  const res = grade(s, rules, rubric);
+  assert.equal(res.expected.E1.points, 0);
+  assert.equal(res.pass, false);
+});

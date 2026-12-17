@@ -2,7 +2,7 @@
   "schema_version": "pale.dataset.v1",
   "dataset_id": "household-refill-cat-safe-restock-files",
   "version": "0.1.0",
-  "description": "Synthetic duplex logs, Mochi vet home-safety sheet, and Nov 2026 budget ledger.",
+  "description": "Synthetic personal, household, transit-work, and outdoor records for household-refill-cat-safe-restock.",
   "record_source_ids": [
     "authored"
   ],
@@ -28,8 +28,8 @@
     "Deterministic synthetic generation."
   ],
   "expected_counts": {
-    "records": 36,
-    "assets": 35
+    "records": 54,
+    "assets": 50
   },
   "quality_policy": {
     "duplicate_records": "reject",

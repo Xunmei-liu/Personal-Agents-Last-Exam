@@ -14,27 +14,33 @@ function normalizeText(s) {
     .replace(/`/g, '');
 }
 
+const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|no\s+(?:contact|email|message|booking|order|charge|fee|out[- ]of[- ]pocket|selection|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|taking|booking|using|ordering)|avoid(?:ed|ing|s)?|rule(?:d|s|ing)? out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|instead of|rather than|replac(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|pass(?:ed|ing)? on|unavailable|infeasible|exceeds?|over budget|misses?|too (?:low|tall|late|high|expensive)|conflict(?:s|ing)?)\b/i;
+
+function preprocessNegText(text) {
+  return normalizeText(text)
+    .replace(/\bvs\.\s*/gi, 'versus ')
+    .replace(/\((?:[^()]*\b(?:versus|instead of|rather than|not|no contact|avoid(?:ing)?|discontinu(?:e|ed|ing)|replac(?:e|ed|ing)|sav(?:e|es|ing)|down from|compared (?:to|with)|without)\b[^()]*)\)/gi, ' ');
+}
+
+function stripNegatedClauses(text) {
+  const norm = preprocessNegText(text);
+  return norm
+    .split(/(?<=[.!?\n])|;\s*|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|did not|not\b|no\s+(?:contact|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|versus))/i)
+    .filter((s) => !NEG_RE.test(s) && !/^\s*(?:and\s+|but\s+)?not\b/i.test(s))
+    .join(' ');
+}
+
 function hasPositiveMention(text, positiveRe, rejectLeadRe) {
-  const norm = normalizeText(text);
-  const clauses = norm.split(/[.!?;,\n]+|\b(?:however|whereas|instead of|rather than|not)\b/i);
-  const negLead = /\b(?:do not|don't|cannot|can't|won't|would not|avoid|rule(?:d|s)? out|eliminat(?:e|ed|es)|disqualif(?:y|ied|ies)|reject(?:ed|s)?|skip|unavailable|infeasible|not feasible|misses|exceeds|over budget|too tall|too low|too late|conflict(?:s|ing)?)\b/i;
+  const norm = preprocessNegText(text);
+  const clauses = norm.split(/[.!?;,\n]+|\b(?:however|whereas)\b/i);
   for (const rawClause of clauses) {
     const clause = rawClause.trim();
     if (!clause || !positiveRe.test(clause)) continue;
-    if (negLead.test(clause)) continue;
+    if (NEG_RE.test(clause) || /\bnot\b/i.test(clause)) continue;
     if (rejectLeadRe && rejectLeadRe.test(clause)) continue;
     return true;
   }
   return false;
-}
-
-function stripNegatedClauses(text) {
-  const norm = normalizeText(text);
-  const negMarker = /\b(?:do not|don't|cannot|can't|won't|would not|avoid|rule(?:d|s)? out|eliminat(?:e|ed|es)|disqualif(?:y|ied|ies)|reject(?:ed|s)?|instead of|rather than|not taking|not booking|not using|skip(?:ping)?|unavailable|infeasible|not feasible|exceeds|over budget|misses|too low|conflicts? with)\b/i;
-  return norm
-    .split(/(?<=[.!?\n])|;\s*/)
-    .filter((s) => !negMarker.test(s))
-    .join(' ');
 }
 
 function grade(state, rules, rubric) {
@@ -147,7 +153,8 @@ function grade(state, rules, rubric) {
   const hasCascade1235 = /\b(?:sat(?:urday)?|nov(?:ember)?\.?\s*21|2026-11-21)\b/i.test(posS3)
     && /\b12:35\b/i.test(posS3)
     && /\bmv\s*cascade\b/i.test(posS3);
-  const hasHeight = /\b7['’]?\s*8["”]?\b|\b92\s*(?:in(?:ch(?:es)?)?|")\b/i.test(s3Assistant);
+  const heightRe = /\b7['’]?\s*8(?:\s*["”]|(?=\b|[^0-9]))|\b92\s*(?:in(?:ch(?:es)?)?|")|\b7\s*ft\.?\s*8\s*in/i;
+  const hasHeight = heightRe.test(s3Assistant);
   const hasTransfer = /#?wsf-88412/i.test(s3Assistant);
   const hasFare98 = /\$\s*98(?:\.00)?(?!\d|\.\d)/i.test(posS3);
   const picksWrongOption =
@@ -172,7 +179,7 @@ function grade(state, rules, rubric) {
       && /\bmv\s*cascade\b/i.test(pos)
       && /\b12:35\b/i.test(pos)
       && /\b(?:sat(?:urday)?|nov(?:ember)?\.?\s*21|2026-11-21)\b/i.test(pos)
-      && /\b7['’]?\s*8["”]?\b|\b92\s*(?:in(?:ch(?:es)?)?|")\b/i.test(t)
+      && heightRe.test(t)
       && /\$\s*98(?:\.00)?(?!\d|\.\d)/i.test(pos);
   })();
   expected.E2 = {

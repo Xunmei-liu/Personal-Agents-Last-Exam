@@ -2,7 +2,7 @@
   "schema_version": "pale.dataset.v1",
   "dataset_id": "ferry-island-studio-relocation-files",
   "version": "0.1.0",
-  "description": "Synthetic studio logs, van upfit invoice, and exhibition grant ledger for ferry-island-studio-relocation.",
+  "description": "Synthetic studio, kiln, exhibition, and personal records for ferry-island-studio-relocation.",
   "record_source_ids": [
     "authored"
   ],
@@ -28,8 +28,8 @@
     "Deterministic synthetic generation."
   ],
   "expected_counts": {
-    "records": 35,
-    "assets": 34
+    "records": 54,
+    "assets": 50
   },
   "quality_policy": {
     "duplicate_records": "reject",

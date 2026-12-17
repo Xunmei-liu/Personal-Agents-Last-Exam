@@ -6,7 +6,7 @@
   "assets": [
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-01",
+      "asset_id": "doc-01-2025-eversource-winter-electric",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -19,7 +19,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-01"
+          "object_id": "file-doc-01-2025-eversource-winter-electric"
         }
       ],
       "mime_type": "text/plain",
@@ -28,12 +28,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-01.txt",
+        "path": "assets/doc-01-2025-eversource-winter-electric.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "2c709f789ef6cf85387b60e3b8461df95d80c72e24fc3c4ccbcb937ffbd2b01c"
+        "bytes": 1208,
+        "sha256": "2ac75474408105c043ac2131013f53c103c8a82e21601cf16a3d9d033e62f0ff"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -53,7 +53,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-02",
+      "asset_id": "doc-02-2025-mbta-charliecard-tax-log",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -66,7 +66,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-02"
+          "object_id": "file-doc-02-2025-mbta-charliecard-tax-log"
         }
       ],
       "mime_type": "text/plain",
@@ -75,12 +75,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-02.txt",
+        "path": "assets/doc-02-2025-mbta-charliecard-tax-log.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "b9576708820dbc07b62475389c9184c0cd10e105a2c81564750fb6b983e03da6"
+        "bytes": 793,
+        "sha256": "c25414ff105b0f569d1d5ff2b1ea2814dec7e8e1bd4bee1669c4c2b020df08ae"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -100,7 +100,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-03",
+      "asset_id": "doc-03-2025-ma-state-tax-confirmation",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -113,7 +113,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-03"
+          "object_id": "file-doc-03-2025-ma-state-tax-confirmation"
         }
       ],
       "mime_type": "text/plain",
@@ -122,12 +122,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-03.txt",
+        "path": "assets/doc-03-2025-ma-state-tax-confirmation.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "c547f946249d3dbf35d73f713e986af5698ce3141e4d23591ba67ce017d37ec0"
+        "bytes": 1182,
+        "sha256": "c7b2b52ca564228732a4bfa688fd15eca32d5e86ae059efe64b6e3ffb29acc9f"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -147,7 +147,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-04",
+      "asset_id": "doc-04-2025-back-bay-dental-eob",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -160,7 +160,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-04"
+          "object_id": "file-doc-04-2025-back-bay-dental-eob"
         }
       ],
       "mime_type": "text/plain",
@@ -169,12 +169,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-04.txt",
+        "path": "assets/doc-04-2025-back-bay-dental-eob.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "f61f7661b4dad8ab742b546afa58663d9093309f4c5ddb76ace77d108e5cbfd5"
+        "bytes": 797,
+        "sha256": "c1cc4ebb6e62a393f22bee706c1671926507f120422344f6b66395d619b7dfcd"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -194,7 +194,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-05",
+      "asset_id": "doc-05-2025-condo-ho6-policy-renewal",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -207,7 +207,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-05"
+          "object_id": "file-doc-05-2025-condo-ho6-policy-renewal"
         }
       ],
       "mime_type": "text/plain",
@@ -216,12 +216,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-05.txt",
+        "path": "assets/doc-05-2025-condo-ho6-policy-renewal.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "2c148521955289baa41f4069053d2867611e614f5ed6164dc8892fc2675899b3"
+        "bytes": 1204,
+        "sha256": "60550ae94527c95b759e5def338d29c47f51ba1fa2bbfb7e1b7fc99ed3da9689"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -241,7 +241,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-06",
+      "asset_id": "doc-06-2025-kitchen-induction-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -254,7 +254,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-06"
+          "object_id": "file-doc-06-2025-kitchen-induction-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -263,12 +263,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-06.txt",
+        "path": "assets/doc-06-2025-kitchen-induction-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "b5e6cc62e57989553333beb71748f25264c13ab4e6a0462d2e7f8b34b5280955"
+        "bytes": 802,
+        "sha256": "3e8cb1ad8e0b8eea80d8fdebf25de5ff513bc1d87c711535621ca1ca32f2d041"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -288,7 +288,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-07",
+      "asset_id": "doc-07-2025-starry-internet-billing",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -301,7 +301,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-07"
+          "object_id": "file-doc-07-2025-starry-internet-billing"
         }
       ],
       "mime_type": "text/plain",
@@ -310,12 +310,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-07.txt",
+        "path": "assets/doc-07-2025-starry-internet-billing.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "e8da9ad48f3da32507e787ce1e53ad810396b10663c61304bebff526763c2b59"
+        "bytes": 1198,
+        "sha256": "9708ea7505294f85abd1f6825c59ab341b21269cd49d4040abbc41f174d1dba7"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -335,7 +335,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-08",
+      "asset_id": "doc-08-2025-amtrak-acela-nyc-receipt",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -348,7 +348,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-08"
+          "object_id": "file-doc-08-2025-amtrak-acela-nyc-receipt"
         }
       ],
       "mime_type": "text/plain",
@@ -357,12 +357,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-08.txt",
+        "path": "assets/doc-08-2025-amtrak-acela-nyc-receipt.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "92ba8cf6709e76cb5b39b466922d4b036bd415d4b6166c0a9bbd3c03a13069ae"
+        "bytes": 780,
+        "sha256": "bb722c37dc851b3d38b1c7988becc2b64748af6a8ba053988a23fa1260dd990d"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -382,7 +382,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-09",
+      "asset_id": "doc-09-2025-bpl-research-card-archive",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -395,7 +395,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-09"
+          "object_id": "file-doc-09-2025-bpl-research-card-archive"
         }
       ],
       "mime_type": "text/plain",
@@ -404,12 +404,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-09.txt",
+        "path": "assets/doc-09-2025-bpl-research-card-archive.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "cef1135606d55dc41a967a5b399f14879df4ffbc677f4ae7d39e8cc0e8f93356"
+        "bytes": 1196,
+        "sha256": "b7652d46deaa65c8670a8fe1916094b82362868267741f8a16aeda51bb6b5c3f"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -429,7 +429,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-10",
+      "asset_id": "doc-10-2025-boiler-radiator-valve-invoice",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -442,7 +442,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-10"
+          "object_id": "file-doc-10-2025-boiler-radiator-valve-invoice"
         }
       ],
       "mime_type": "text/plain",
@@ -451,12 +451,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-10.txt",
+        "path": "assets/doc-10-2025-boiler-radiator-valve-invoice.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "a143026ce95c229efd909903e87d055d8dd5c24d8c97f0a6b09254de930816a2"
+        "bytes": 791,
+        "sha256": "0c51c90de2684bfb638a33487580a19a46d883e7eb15cf8aa53c776b42d7ec0e"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -476,7 +476,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-11",
+      "asset_id": "doc-11-2025-back-bay-dec-card-statement",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -489,7 +489,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-11"
+          "object_id": "file-doc-11-2025-back-bay-dec-card-statement"
         }
       ],
       "mime_type": "text/plain",
@@ -498,12 +498,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-11.txt",
+        "path": "assets/doc-11-2025-back-bay-dec-card-statement.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "edd356359a4d0cb36965c5c9f848fb5d885f65a5e7e876d9838591740703b467"
+        "bytes": 1194,
+        "sha256": "4d21e6fd28bd377375273d3eb4046ce54802b8a249ae4b585098816df9434081"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -523,7 +523,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-12",
+      "asset_id": "doc-12-2026-mass-save-energy-audit",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -536,7 +536,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-12"
+          "object_id": "file-doc-12-2026-mass-save-energy-audit"
         }
       ],
       "mime_type": "text/plain",
@@ -545,12 +545,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-12.txt",
+        "path": "assets/doc-12-2026-mass-save-energy-audit.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "2afbd3b7ab5b400c74c30e7857b8e6d1bedce56e42196206154a281a39887c0d"
+        "bytes": 785,
+        "sha256": "6f19c460354587213b133ee8d021a2b7484490fd633b21b3922d71709bfb3cac"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -570,7 +570,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-13",
+      "asset_id": "doc-13-2026-back-bay-aug-card-statement",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -583,7 +583,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-13"
+          "object_id": "file-doc-13-2026-back-bay-aug-card-statement"
         }
       ],
       "mime_type": "text/plain",
@@ -592,12 +592,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-13.txt",
+        "path": "assets/doc-13-2026-back-bay-aug-card-statement.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "fc1bb16d7abf260b426b48a66cfeade23ea7878b0b3c993dd88a861968d2eb96"
+        "bytes": 1205,
+        "sha256": "e18da5b7af420264fa5f92e884fe6733aacb74c9f299ad0b3f8cd84665c00359"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -617,7 +617,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-14",
+      "asset_id": "doc-14-2026-optometry-prescription-oct",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -630,7 +630,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-14"
+          "object_id": "file-doc-14-2026-optometry-prescription-oct"
         }
       ],
       "mime_type": "text/plain",
@@ -639,12 +639,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-14.txt",
+        "path": "assets/doc-14-2026-optometry-prescription-oct.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "aea15a50636a4f72a49f01240e9ad414bd293c723225340d266b86baa77871a5"
+        "bytes": 792,
+        "sha256": "6b0cf645361c2c209ced8e9f66a7ff13f63342ff753d07c2e52065b2fe218720"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -664,7 +664,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-15",
+      "asset_id": "doc-15-2025-autumn-reunion-guest-list",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -677,7 +677,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-15"
+          "object_id": "file-doc-15-2025-autumn-reunion-guest-list"
         }
       ],
       "mime_type": "text/plain",
@@ -686,12 +686,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-15.txt",
+        "path": "assets/doc-15-2025-autumn-reunion-guest-list.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "20e345c15b66b135e68a6dc7eef8983a7fc775f56ba5322fe0647e7dbd2fb93b"
+        "bytes": 1193,
+        "sha256": "49a6b44dc3cd0a494fab1e8d3e2b53b61b7a1f149c31ac975a4a57f6d2034538"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -711,7 +711,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-16",
+      "asset_id": "doc-16-2025-reunion-menu-notes-nov",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -724,7 +724,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-16"
+          "object_id": "file-doc-16-2025-reunion-menu-notes-nov"
         }
       ],
       "mime_type": "text/plain",
@@ -733,12 +733,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-16.txt",
+        "path": "assets/doc-16-2025-reunion-menu-notes-nov.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "9d2635a9751af6629950b9e096ab3c0077e8df71747f98e272cfa55d9e770b1c"
+        "bytes": 803,
+        "sha256": "7f58e236b9303466e1abbdb97c3a2dbaf06b8b1670150f68408f9639324431bf"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -758,7 +758,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-17",
+      "asset_id": "doc-17-2025-reunion-receipt-split",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -771,7 +771,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-17"
+          "object_id": "file-doc-17-2025-reunion-receipt-split"
         }
       ],
       "mime_type": "text/plain",
@@ -780,12 +780,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-17.txt",
+        "path": "assets/doc-17-2025-reunion-receipt-split.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "501d1a5a1310576530ee329f8138280de1e7c5c3c17e4a92d9a0304bf4273655"
+        "bytes": 1187,
+        "sha256": "829c156dc2c8dfd7aa3db021c3ab9e4ff7f1fe29b5a7cd5739accdab15c2d099"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -805,7 +805,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-18",
+      "asset_id": "doc-18-2026-cohort-contact-directory",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -818,7 +818,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-18"
+          "object_id": "file-doc-18-2026-cohort-contact-directory"
         }
       ],
       "mime_type": "text/plain",
@@ -827,12 +827,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-18.txt",
+        "path": "assets/doc-18-2026-cohort-contact-directory.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "62a699d5d16c2f871d7401d2a8eb75d529460121b5eda8dad0d8943bea668d52"
+        "bytes": 803,
+        "sha256": "27e8854cacef002aa05c165cc7f8f97ddf1b149a4def4276ae885a506ab6cf06"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -852,7 +852,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-19",
+      "asset_id": "doc-19-2026-back-bay-transit-distances",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -865,7 +865,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-19"
+          "object_id": "file-doc-19-2026-back-bay-transit-distances"
         }
       ],
       "mime_type": "text/plain",
@@ -874,12 +874,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-19.txt",
+        "path": "assets/doc-19-2026-back-bay-transit-distances.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "6a012276aff6dd405f2ba189594c48fbb624e4465645d330f027edd51bf64716"
+        "bytes": 1227,
+        "sha256": "2063e35747811446a40198231b9401a3b442c69740459e58fe9a416dd3bf7801"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -899,7 +899,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-20",
+      "asset_id": "doc-20-2026-spring-coffee-catchup-notes",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -912,7 +912,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-20"
+          "object_id": "file-doc-20-2026-spring-coffee-catchup-notes"
         }
       ],
       "mime_type": "text/plain",
@@ -921,12 +921,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-20.txt",
+        "path": "assets/doc-20-2026-spring-coffee-catchup-notes.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "b314fbf8acc25b8d5a4d35803a42a4d51132e1b61a943cc65a9f8d312ef14d1a"
+        "bytes": 804,
+        "sha256": "133a3c4cc7e117421bfb9cc23f6cc88cfc8ff5d6cfe19cdf8d7dc965f762044c"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -946,7 +946,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-21",
+      "asset_id": "doc-21-2026-beacon-bakery-galette-menu",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -959,7 +959,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-21"
+          "object_id": "file-doc-21-2026-beacon-bakery-galette-menu"
         }
       ],
       "mime_type": "text/plain",
@@ -968,12 +968,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-21.txt",
+        "path": "assets/doc-21-2026-beacon-bakery-galette-menu.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "9e72dab11af53059c502e5ae2934d43e023f48afbdda45dcf35e720033afc9ae"
+        "bytes": 1208,
+        "sha256": "56c2bb5f4c16d0746b6daf09afb74ff957d72dea33f7476d6a7180fa921878f0"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -993,7 +993,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-22",
+      "asset_id": "doc-22-2026-alder-salt-autumn-menu-pdf",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1006,7 +1006,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-22"
+          "object_id": "file-doc-22-2026-alder-salt-autumn-menu-pdf"
         }
       ],
       "mime_type": "text/plain",
@@ -1015,12 +1015,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-22.txt",
+        "path": "assets/doc-22-2026-alder-salt-autumn-menu-pdf.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "0347a77108be7e534fe47cf16fcbc13a4157e0ab6e4bcc173c1b73d3edc55f82"
+        "bytes": 825,
+        "sha256": "c2cf36f79c93e0321152c88512af9898a5ed389b6f509dc30755ec5c6a7899b0"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1040,7 +1040,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-23",
+      "asset_id": "doc-23-2026-reunion-table-seating-sketch",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1053,7 +1053,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-23"
+          "object_id": "file-doc-23-2026-reunion-table-seating-sketch"
         }
       ],
       "mime_type": "text/plain",
@@ -1062,12 +1062,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-23.txt",
+        "path": "assets/doc-23-2026-reunion-table-seating-sketch.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "faf0d778f5c9f2d04a0a24e1c5a3becdfd0dd761daf9c5afa4c9e57ccd853b13"
+        "bytes": 1210,
+        "sha256": "14358191e7297eeec0585c31e80c671697c2f2dd3e7f5182d453adf1a3cc1a29"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1087,7 +1087,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-24",
+      "asset_id": "doc-24-2026-reunion-photo-album-links",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1100,7 +1100,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-24"
+          "object_id": "file-doc-24-2026-reunion-photo-album-links"
         }
       ],
       "mime_type": "text/plain",
@@ -1109,12 +1109,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-24.txt",
+        "path": "assets/doc-24-2026-reunion-photo-album-links.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "5ee55af5ebc1cc0ee3d197501e56b9ef0ebeac5cdc8ea0b77311662ff7c84521"
+        "bytes": 795,
+        "sha256": "38a111d5ee6187a9d1084e218dd74e39c8d89ecd6c02ebf787c575bbec43af8a"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1134,7 +1134,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-25",
+      "asset_id": "doc-25-2025-back-bay-library-rt60",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1147,7 +1147,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-25"
+          "object_id": "file-doc-25-2025-back-bay-library-rt60"
         }
       ],
       "mime_type": "text/plain",
@@ -1156,12 +1156,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-25.txt",
+        "path": "assets/doc-25-2025-back-bay-library-rt60.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "ae4b60197a5eee0814a3173ad5379377b0d4582754e28eda1acb7eba23e58429"
+        "bytes": 1204,
+        "sha256": "8028b98f4ef8a1f1398645e116376e106226ac6d7c6202cd9e4dcaa32d106574"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1181,7 +1181,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-26",
+      "asset_id": "doc-26-2025-somerville-theater-nc25",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1194,7 +1194,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-26"
+          "object_id": "file-doc-26-2025-somerville-theater-nc25"
         }
       ],
       "mime_type": "text/plain",
@@ -1203,12 +1203,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-26.txt",
+        "path": "assets/doc-26-2025-somerville-theater-nc25.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "531d9e2f3782f325694d0e83a6a9e73b3e80ea90dff198bd8e51e6313790761f"
+        "bytes": 813,
+        "sha256": "c2ffe768c10a2a554219b70453ef6dc527d30e222d0c35c5e1195cea2f38134e"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1228,7 +1228,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-27",
+      "asset_id": "doc-27-2025-cambridge-school-stc55",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1241,7 +1241,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-27"
+          "object_id": "file-doc-27-2025-cambridge-school-stc55"
         }
       ],
       "mime_type": "text/plain",
@@ -1250,12 +1250,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-27.txt",
+        "path": "assets/doc-27-2025-cambridge-school-stc55.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "a82f358575e703c6c44050bf34703496be3224d14fe4e9f25dec2b459ea9bb0f"
+        "bytes": 1202,
+        "sha256": "00debcbb7a792804532b748e95fec4e959fa8081bddb39fb88a65d157a8b79bd"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1275,7 +1275,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-28",
+      "asset_id": "doc-28-2025-seaport-office-masking",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1288,7 +1288,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-28"
+          "object_id": "file-doc-28-2025-seaport-office-masking"
         }
       ],
       "mime_type": "text/plain",
@@ -1297,12 +1297,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-28.txt",
+        "path": "assets/doc-28-2025-seaport-office-masking.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "6a5e87921eacdaca2f3a7786456c8569ec026bf6246593f9ffcf779192568882"
+        "bytes": 778,
+        "sha256": "40ffb04018cdf6771b5a41e8d246c622d778a8889db91a5e5008b84cf2fd1f82"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1322,7 +1322,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-29",
+      "asset_id": "doc-29-2025-brookline-recital-canopy",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1335,7 +1335,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-29"
+          "object_id": "file-doc-29-2025-brookline-recital-canopy"
         }
       ],
       "mime_type": "text/plain",
@@ -1344,12 +1344,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-29.txt",
+        "path": "assets/doc-29-2025-brookline-recital-canopy.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "d92fd4cf0ee81e505239f31e60da5d1ea44169fcf549acf578f8d03065401e37"
+        "bytes": 1200,
+        "sha256": "385336cf994dd7214830c96704fbb653de6733921079e352a05114a72f671e4f"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1369,7 +1369,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-30",
+      "asset_id": "doc-30-2025-mbta-green-line-vibration",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1382,7 +1382,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-30"
+          "object_id": "file-doc-30-2025-mbta-green-line-vibration"
         }
       ],
       "mime_type": "text/plain",
@@ -1391,12 +1391,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-30.txt",
+        "path": "assets/doc-30-2025-mbta-green-line-vibration.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "1b14a4bcb7638785c67088aa9a58e4ffe629e5684d9510ec38b57d34735b14a1"
+        "bytes": 798,
+        "sha256": "5e4a1d4843fe9eb119d677c15ecff2612ad30d513f5ae951479c9051df264a50"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1416,7 +1416,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-31",
+      "asset_id": "doc-31-2025-beacon-hill-atrium-baffles",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1429,7 +1429,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-31"
+          "object_id": "file-doc-31-2025-beacon-hill-atrium-baffles"
         }
       ],
       "mime_type": "text/plain",
@@ -1438,12 +1438,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-31.txt",
+        "path": "assets/doc-31-2025-beacon-hill-atrium-baffles.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "7ca994bff28e3d1a3591de3a378d6eadea9ab35f144f395b48f40c4555eaf751"
+        "bytes": 1202,
+        "sha256": "2e338a011b4a9ae444183f0ab42e0560952b09c0e36af04d5ed4ccb364b78aa5"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1463,7 +1463,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-32",
+      "asset_id": "doc-32-2026-class1-meter-cert-jan",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1476,7 +1476,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-32"
+          "object_id": "file-doc-32-2026-class1-meter-cert-jan"
         }
       ],
       "mime_type": "text/plain",
@@ -1485,12 +1485,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-32.txt",
+        "path": "assets/doc-32-2026-class1-meter-cert-jan.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "509258aa06b3d454662a4420cefc464c4a3c730528fd7bc503e58b8a124c4c34"
+        "bytes": 787,
+        "sha256": "e30281b0f115c4bda7581c4ff22eadf79812a9f1668fa2f6b1011c5978722fdf"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1510,7 +1510,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "room-acoustics-33",
+      "asset_id": "doc-33-2026-kendall-lab-isolation",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1523,7 +1523,7 @@
           "app_id": "files",
           "account_id": "files-sonia",
           "object_type": "file",
-          "object_id": "file-room-acoustics-33"
+          "object_id": "file-doc-33-2026-kendall-lab-isolation"
         }
       ],
       "mime_type": "text/plain",
@@ -1532,12 +1532,764 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/room-acoustics-33.txt",
+        "path": "assets/doc-33-2026-kendall-lab-isolation.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 147,
-        "sha256": "50cf4bde1c7504b325606fe9b74707e3fccc1504d3e04e5a3efd1cba31890bc3"
+        "bytes": 1183,
+        "sha256": "eff228926d0f84f21519a7675827dfb30ef12a87fdc6e617416f1ed3e7e6ddec"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-34-2026-fenway-chapel-pew-study",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-34-2026-fenway-chapel-pew-study"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-34-2026-fenway-chapel-pew-study.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 802,
+        "sha256": "f9b186c63df0ee9aebc59695102f785f8611a12f53174351822927c6a451051a"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-35-2026-newton-hospital-quiet-ward",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-35-2026-newton-hospital-quiet-ward"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-35-2026-newton-hospital-quiet-ward.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1201,
+        "sha256": "f3e1d106bb12ee17d185312d68e2e6f9b4c6bf7fa71121f425925c3f4d694cf3"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-36-2026-nov-client-walkthrough-prep",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-36-2026-nov-client-walkthrough-prep"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-36-2026-nov-client-walkthrough-prep.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 808,
+        "sha256": "0ee3762242cf0d96ae9fa6df175a98d0f3cf485aaa77c4499a5cc6d540ba08ca"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-37-2025-winter-polyphony-repertoire",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-37-2025-winter-polyphony-repertoire"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-37-2025-winter-polyphony-repertoire.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1177,
+        "sha256": "c909496f189889f0b25bf54ee82ffda0dd54b483d302e5bf8ef80c84e52f8cdb"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-38-2025-spring-choir-dues-receipt",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-38-2025-spring-choir-dues-receipt"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-38-2025-spring-choir-dues-receipt.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 807,
+        "sha256": "a057f17b4619e3b5ca53c076a1f33c0788ee434c35e6ea78ed720f13724f543a"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-39-2025-esplanade-summer-sing",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-39-2025-esplanade-summer-sing"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-39-2025-esplanade-summer-sing.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1180,
+        "sha256": "c00ab58a7beb132d3154adc90004e15899929f9db3a9e1f62ced994890b6dee0"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-40-2025-autumn-vocal-warmup-notes",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-40-2025-autumn-vocal-warmup-notes"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-40-2025-autumn-vocal-warmup-notes.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 774,
+        "sha256": "59d7caea86658b8d2c7b91c522ac76e5cd536fd238cc1f5cd1879ac561a576d9"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-41-2025-candlelight-concert-seating",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-41-2025-candlelight-concert-seating"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-41-2025-candlelight-concert-seating.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1186,
+        "sha256": "e30828230d79da0f468cea34bb12db2f0dedcd30e795fc8e52c3844d1202f929"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-42-2026-winter-choir-retreat-cape",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-42-2026-winter-choir-retreat-cape"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-42-2026-winter-choir-retreat-cape.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 780,
+        "sha256": "cdd0271f21e24e6649dd9b129580e48847474cf184848ac3ba86632b351ba08a"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-43-2026-boston-symphony-season-tix",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-43-2026-boston-symphony-season-tix"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-43-2026-boston-symphony-season-tix.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1187,
+        "sha256": "7dcee5806b67659569d8158fe3873d71e2468a55bec56c96f67b19a62297dcf9"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-44-2026-spring-recital-recording",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-44-2026-spring-recital-recording"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-44-2026-spring-recital-recording.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 795,
+        "sha256": "3ebdd934e8b09bbc7b122fc64f1c523b752dcf457a6a56ac01b140d0c09d43e7"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-45-2026-tanglewood-weekend-plan",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-45-2026-tanglewood-weekend-plan"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-45-2026-tanglewood-weekend-plan.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1179,
+        "sha256": "b00579af5051f9a2d7e94e9b883f44b86a32f9284ee1686f08f5ae4223f100f8"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-46-2026-autumn-choir-schedule",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-46-2026-autumn-choir-schedule"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-46-2026-autumn-choir-schedule.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 800,
+        "sha256": "69e0bb52ef7de2972b402c049cf00e4680cb6c544dbf6ac4a69a49a553f869de"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-47-2026-south-end-open-studios-map",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-47-2026-south-end-open-studios-map"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-47-2026-south-end-open-studios-map.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1178,
+        "sha256": "b0ea475854b9bd192a85af46c2d7a148b1f578c6dba798d2610785cbbf52414b"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-48-2026-december-concert-program",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-doc-48-2026-december-concert-program"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-48-2026-december-concert-program.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 769,
+        "sha256": "0d187d4b91957de4cc05509f354bb7950dcbb3022e03811aecda3ebcf4ce3e89"
+      },
+      "provenance": {
+        "dataset_id": "bistro-reunion-seating-rebook-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "back-bay-may-card-statement-2026",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-sonia",
+          "object_type": "file",
+          "object_id": "file-back-bay-may-card-statement-2026"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/back-bay-may-card-statement-2026.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1158,
+        "sha256": "91b90c42e8afe502b0591b0d82531d7c3aecbc8c3d3fec9af2c7634c25ea9324"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",
@@ -1583,8 +2335,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 297,
-        "sha256": "dfa28be5993cfb583afa9f2c774ba8d70cb57766fbd02850274fc6de4932ebe2"
+        "bytes": 795,
+        "sha256": "1b6bd29986a34be8acccbf6c2b501eb6757b75fbbf0ab8c2f3ead38183c4e2ef"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",

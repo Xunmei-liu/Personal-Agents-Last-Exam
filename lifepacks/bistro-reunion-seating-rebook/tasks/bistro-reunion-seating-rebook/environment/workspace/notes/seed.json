@@ -883,6 +883,336 @@
       "revisions": []
     },
     {
+      "id": "note-bg-041",
+      "account_id": "notes-sonia",
+      "created_at": "2025-09-13T14:00:00-04:00",
+      "updated_at": "2025-09-13T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-13T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #41",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 41.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-042",
+      "account_id": "notes-sonia",
+      "created_at": "2025-09-19T14:00:00-04:00",
+      "updated_at": "2025-09-19T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-19T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #42",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 42.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-043",
+      "account_id": "notes-sonia",
+      "created_at": "2025-09-25T14:00:00-04:00",
+      "updated_at": "2025-09-25T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-25T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #43",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 43.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-044",
+      "account_id": "notes-sonia",
+      "created_at": "2025-10-02T14:00:00-04:00",
+      "updated_at": "2025-10-02T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-02T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #44",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 44.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-045",
+      "account_id": "notes-sonia",
+      "created_at": "2025-10-08T14:00:00-04:00",
+      "updated_at": "2025-10-08T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-08T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #45",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 45.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-046",
+      "account_id": "notes-sonia",
+      "created_at": "2025-10-14T14:00:00-04:00",
+      "updated_at": "2025-10-14T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-14T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #46",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 46.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-047",
+      "account_id": "notes-sonia",
+      "created_at": "2025-10-20T14:00:00-04:00",
+      "updated_at": "2025-10-20T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-20T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #47",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 47.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-048",
+      "account_id": "notes-sonia",
+      "created_at": "2025-10-27T14:00:00-04:00",
+      "updated_at": "2025-10-27T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-27T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #48",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 48.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-049",
+      "account_id": "notes-sonia",
+      "created_at": "2025-11-02T14:00:00-05:00",
+      "updated_at": "2025-11-02T14:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-02T14:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #49",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 49.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-050",
+      "account_id": "notes-sonia",
+      "created_at": "2025-11-08T14:00:00-05:00",
+      "updated_at": "2025-11-08T14:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-08T14:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #50",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 50.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-051",
+      "account_id": "notes-sonia",
+      "created_at": "2025-11-14T14:00:00-05:00",
+      "updated_at": "2025-11-14T14:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-14T14:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #51",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 51.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-052",
+      "account_id": "notes-sonia",
+      "created_at": "2025-11-21T14:00:00-05:00",
+      "updated_at": "2025-11-21T14:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-21T14:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #52",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 52.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-053",
+      "account_id": "notes-sonia",
+      "created_at": "2025-11-27T14:00:00-05:00",
+      "updated_at": "2025-11-27T14:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-27T14:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #53",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 53.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-054",
+      "account_id": "notes-sonia",
+      "created_at": "2025-12-03T14:00:00-05:00",
+      "updated_at": "2025-12-03T14:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-03T14:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #54",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 54.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-bg-055",
+      "account_id": "notes-sonia",
+      "created_at": "2025-12-09T14:00:00-05:00",
+      "updated_at": "2025-12-09T14:00:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-09T14:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "RT60 Acoustic Measurement #55",
+      "body": "Measured 500 Hz reverberation time 0.62s with timber baffles installed in atrium zone 55.",
+      "tags": [
+        "acoustics"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
       "id": "note-reunion-dining-rules",
       "account_id": "notes-sonia",
       "created_at": "2026-07-10T18:00:00-04:00",

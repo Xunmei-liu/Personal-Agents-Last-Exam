@@ -1,0 +1,18 @@
+November 2026 Shared Household Pantry & Refill Budget Ledger
+Record Date: 2026-11-01 | Household: Gavin Kowalski & Caleb Ortiz (Denver, CO)
+Archive Reference: GK-BUDGET-2026-1101
+================================================================
+
+Monthly Combined Cash Cap (Shared Pantry + Cleaning Refills): $160.00
+
+Transactions Logged Through November 1, 2026:
+- 2026-11-01 Produce, Dairy & Bread Market Run: $52.00
+Subtotal Spent Through Nov 1: $52.00
+Preliminary Remaining Balance (before any mid-month shared receipts): $108.00
+
+Reconciliation Rules:
+- Reconcile any subsequent November shared-household purchase receipts against the $160.00 cap
+  before finalizing monthly refill and bulk-pantry orders.
+- Standing duplex rule: combined net cash checkout for the rest of November must stay strictly
+  at or below the true remaining balance after all mid-month shared receipts.
+- Apply any valid unexpired vendor store credits before calculating net cash spend.

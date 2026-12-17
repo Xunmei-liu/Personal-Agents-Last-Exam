@@ -6,7 +6,7 @@
   "assets": [
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-01",
+      "asset_id": "doc-01-2025-xcel-energy-winter-summary",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -19,7 +19,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-01"
+          "object_id": "file-doc-01-2025-xcel-energy-winter-summary"
         }
       ],
       "mime_type": "text/plain",
@@ -28,12 +28,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-01.txt",
+        "path": "assets/doc-01-2025-xcel-energy-winter-summary.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "dd78ec7348782a3ca256f553d236a50eb43317c1da24ee1a1e6905b307563205"
+        "bytes": 1533,
+        "sha256": "1e048f14349f2dc4c049ad260db1d1c78272853299e9812602a6a20856089df8"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -53,7 +53,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-02",
+      "asset_id": "doc-02-2025-denver-water-meter-notice",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -66,7 +66,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-02"
+          "object_id": "file-doc-02-2025-denver-water-meter-notice"
         }
       ],
       "mime_type": "text/plain",
@@ -75,12 +75,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-02.txt",
+        "path": "assets/doc-02-2025-denver-water-meter-notice.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "1e9b69b4a04ed20c9216ae5e8a3393ae6a2452449270854992d5ad73e5aa0bc5"
+        "bytes": 814,
+        "sha256": "24e55f53768531aa7be1049470029ef1f5353763d70f18ac0c6130621fd40e58"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -100,7 +100,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-03",
+      "asset_id": "doc-03-2025-colorado-state-tax-receipt",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -113,7 +113,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-03"
+          "object_id": "file-doc-03-2025-colorado-state-tax-receipt"
         }
       ],
       "mime_type": "text/plain",
@@ -122,12 +122,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-03.txt",
+        "path": "assets/doc-03-2025-colorado-state-tax-receipt.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "6805f93539f5772a7904070f9ea20c8dc16ec98629ac2eb6d5a566893319a8c4"
+        "bytes": 1521,
+        "sha256": "b7c3d18c22518ddfbdc7c34adf1e0d31a6bfb9c855f39cdbe8272438e12628aa"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -147,7 +147,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-04",
+      "asset_id": "doc-04-2025-vision-exam-eob-may",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -160,7 +160,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-04"
+          "object_id": "file-doc-04-2025-vision-exam-eob-may"
         }
       ],
       "mime_type": "text/plain",
@@ -169,12 +169,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-04.txt",
+        "path": "assets/doc-04-2025-vision-exam-eob-may.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "a79e7bd0f46a4dbf6f3c7ba55ff25c7ac09b1c53badf54f57ecd171ad7614ad1"
+        "bytes": 796,
+        "sha256": "6ffd2e9c4af9567367bbd9a1552e1eafaad7dd125f8e316d150fb35dba7f8f70"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -194,7 +194,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-05",
+      "asset_id": "doc-05-2025-renters-policy-declarations",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -207,7 +207,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-05"
+          "object_id": "file-doc-05-2025-renters-policy-declarations"
         }
       ],
       "mime_type": "text/plain",
@@ -216,12 +216,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-05.txt",
+        "path": "assets/doc-05-2025-renters-policy-declarations.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "80cab3d5d59d5f0f26721d33b0ad1930662408823ddeb4078ffc6466766aab1e"
+        "bytes": 1504,
+        "sha256": "398917d087c1bc732c763528f503dfad0254021b18d25560ab9253ffbc1ae82f"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -241,7 +241,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-06",
+      "asset_id": "doc-06-2025-appliance-washer-warranty",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -254,7 +254,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-06"
+          "object_id": "file-doc-06-2025-appliance-washer-warranty"
         }
       ],
       "mime_type": "text/plain",
@@ -263,12 +263,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-06.txt",
+        "path": "assets/doc-06-2025-appliance-washer-warranty.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "6cec97fab0331513a0f067cbb04a2657fdcd3307c57ed4018ec97869d1c1b5ba"
+        "bytes": 804,
+        "sha256": "2125b7480b77a2d901b9f9caf51ebd5b000ab38cc8e049edab3ee3d2d52a1fa3"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -288,7 +288,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-07",
+      "asset_id": "doc-07-2025-dental-cleaning-eob-aug",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -301,7 +301,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-07"
+          "object_id": "file-doc-07-2025-dental-cleaning-eob-aug"
         }
       ],
       "mime_type": "text/plain",
@@ -310,12 +310,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-07.txt",
+        "path": "assets/doc-07-2025-dental-cleaning-eob-aug.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "c2f13dfe6fc793858e96b19cbce211d6b9fb9763b99aaaf94bcfb52d51441dc3"
+        "bytes": 1487,
+        "sha256": "3b5703464f0f1fb08940241cc450f19947ce291b1f1ed0ac61b3fc9495603b79"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -335,7 +335,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-08",
+      "asset_id": "doc-08-2025-comcast-fiber-promo-renewal",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -348,7 +348,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-08"
+          "object_id": "file-doc-08-2025-comcast-fiber-promo-renewal"
         }
       ],
       "mime_type": "text/plain",
@@ -357,12 +357,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-08.txt",
+        "path": "assets/doc-08-2025-comcast-fiber-promo-renewal.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "4035bcadfaaf786ba037b42ee06be3c6cfc357cbf7d0aacf75babfb41c671f62"
+        "bytes": 812,
+        "sha256": "97b02a313752b99a0cb21de8c4e9b96994faec2ea0c984cd3a2fcf9650109689"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -382,7 +382,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-09",
+      "asset_id": "doc-09-2025-amtrak-zephyr-glenwood-ticket",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -395,7 +395,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-09"
+          "object_id": "file-doc-09-2025-amtrak-zephyr-glenwood-ticket"
         }
       ],
       "mime_type": "text/plain",
@@ -404,12 +404,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-09.txt",
+        "path": "assets/doc-09-2025-amtrak-zephyr-glenwood-ticket.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "00d408520dc8f7ef46d83f03c57db8d0dbf217ab0219baad04e02387daf440fc"
+        "bytes": 1497,
+        "sha256": "855a4c537769293e46d3314a06ca444cffd9e121a2870e624097940d08b11f94"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -429,7 +429,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-10",
+      "asset_id": "doc-10-2025-flu-and-tdap-immunization",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -442,7 +442,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-10"
+          "object_id": "file-doc-10-2025-flu-and-tdap-immunization"
         }
       ],
       "mime_type": "text/plain",
@@ -451,12 +451,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-10.txt",
+        "path": "assets/doc-10-2025-flu-and-tdap-immunization.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "1a59ad133065a9a99a03de41b9f80d3be4a7460bd841bbf0bbe5906892de8b49"
+        "bytes": 804,
+        "sha256": "99d87d216076e6e9f33593a1fa8a5191530897e9f63f7aa6318d17e805a7a583"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -476,7 +476,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-11",
+      "asset_id": "doc-11-2025-denver-public-library-card",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -489,7 +489,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-11"
+          "object_id": "file-doc-11-2025-denver-public-library-card"
         }
       ],
       "mime_type": "text/plain",
@@ -498,12 +498,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-11.txt",
+        "path": "assets/doc-11-2025-denver-public-library-card.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "01615933ca8c9462649cb7300496e19f6928850c789259db3368e013b6ca2f88"
+        "bytes": 1507,
+        "sha256": "fb936b39aae16c171d3c9d09c88fb338cbc5791ae90dfa02645f2342e29dbddd"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -523,7 +523,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-12",
+      "asset_id": "doc-12-2026-elevations-cu-year-end-1099",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -536,7 +536,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-12"
+          "object_id": "file-doc-12-2026-elevations-cu-year-end-1099"
         }
       ],
       "mime_type": "text/plain",
@@ -545,12 +545,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-12.txt",
+        "path": "assets/doc-12-2026-elevations-cu-year-end-1099.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "495a2b0a3bdbd5d2f5a8129b2792d0def32370f7991e212236ecfd05ad5c792f"
+        "bytes": 794,
+        "sha256": "e23f1c3dc0573431693b9139c83cc140f404dde15d154ae5604a839e4a51cac1"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -570,7 +570,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-13",
+      "asset_id": "doc-13-2026-furnace-filter-bulk-order",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -583,7 +583,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-13"
+          "object_id": "file-doc-13-2026-furnace-filter-bulk-order"
         }
       ],
       "mime_type": "text/plain",
@@ -592,12 +592,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-13.txt",
+        "path": "assets/doc-13-2026-furnace-filter-bulk-order.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "47a7cb6372cbdf65a2936ff32bc58567af7362669f2113f50b67b5446250917b"
+        "bytes": 1476,
+        "sha256": "f80628833b88472ecd7536af3bc91830dff855f35f279b128a46a57bfcca0303"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -617,7 +617,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-14",
+      "asset_id": "doc-14-2026-south-pearl-parking-permit",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -630,7 +630,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-14"
+          "object_id": "file-doc-14-2026-south-pearl-parking-permit"
         }
       ],
       "mime_type": "text/plain",
@@ -639,12 +639,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-14.txt",
+        "path": "assets/doc-14-2026-south-pearl-parking-permit.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "d6eece7350ff7a75404e1b096de1a2a6f966419bd8e2a061d441cf91357fd355"
+        "bytes": 809,
+        "sha256": "f54523e7aa278ea5d1e77f45aa50a73f8676129ffe1bbe4d532a8b3769fe991e"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -664,7 +664,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-15",
+      "asset_id": "doc-15-2025-duplex-lease-split-agreement",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -677,7 +677,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-15"
+          "object_id": "file-doc-15-2025-duplex-lease-split-agreement"
         }
       ],
       "mime_type": "text/plain",
@@ -686,12 +686,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-15.txt",
+        "path": "assets/doc-15-2025-duplex-lease-split-agreement.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "0b99746ac57121f7d30cec27c2adad921cb720c44c4e940c56fb10eaa84a2b6d"
+        "bytes": 1518,
+        "sha256": "b7867d66539c9cf85f605b49ce5cf488c090664baf2bb17d31fa70b03570b717"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -711,7 +711,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-16",
+      "asset_id": "doc-16-2025-q1-pantry-reconciliation",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -724,7 +724,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-16"
+          "object_id": "file-doc-16-2025-q1-pantry-reconciliation"
         }
       ],
       "mime_type": "text/plain",
@@ -733,12 +733,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-16.txt",
+        "path": "assets/doc-16-2025-q1-pantry-reconciliation.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "ce8e281718e810835370746dccd0600ced863d5a2e9b8dff28395d816cad1cae"
+        "bytes": 805,
+        "sha256": "ca5da9451de121a5af938389bc395e9c76f29b1d3806baa12c33a400dc5c827c"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -758,7 +758,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-17",
+      "asset_id": "doc-17-2025-spring-garden-compost-plan",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -771,7 +771,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-17"
+          "object_id": "file-doc-17-2025-spring-garden-compost-plan"
         }
       ],
       "mime_type": "text/plain",
@@ -780,12 +780,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-17.txt",
+        "path": "assets/doc-17-2025-spring-garden-compost-plan.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "a3bf1eb63e3e42e8fba4765053d642ab4d272dd506a88bef6c259702a29eb46a"
+        "bytes": 1487,
+        "sha256": "8fe7971857202f03fab4249ed5f7abcf0d5122f4bfac97f9d52f6d6a670a5a5b"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -805,7 +805,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-18",
+      "asset_id": "doc-18-2025-q2-pantry-reconciliation",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -818,7 +818,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-18"
+          "object_id": "file-doc-18-2025-q2-pantry-reconciliation"
         }
       ],
       "mime_type": "text/plain",
@@ -827,12 +827,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-18.txt",
+        "path": "assets/doc-18-2025-q2-pantry-reconciliation.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "1a2d4bc0e38b3efffad3f2fb5eb54e5a2b681ebfed0b0e74e010603acbbb9deb"
+        "bytes": 804,
+        "sha256": "e4487a7eaf0b4fa06a3462d495aa3a8dfd274eceac3ef173d1f68a2a5841713d"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -852,7 +852,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-19",
+      "asset_id": "doc-19-2025-kitchen-pantry-inventory-jul",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -865,7 +865,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-19"
+          "object_id": "file-doc-19-2025-kitchen-pantry-inventory-jul"
         }
       ],
       "mime_type": "text/plain",
@@ -874,12 +874,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-19.txt",
+        "path": "assets/doc-19-2025-kitchen-pantry-inventory-jul.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "2b4a78956e98644b04ae234c459836ac5e674b55be1820274d9f9ea9e38b317d"
+        "bytes": 1485,
+        "sha256": "c4e2e02ac563d34936cafe454ad9a4ded3cab1842460b90a0ba85a1e5a7ca603"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -899,7 +899,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-20",
+      "asset_id": "doc-20-2025-q3-pantry-reconciliation",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -912,7 +912,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-20"
+          "object_id": "file-doc-20-2025-q3-pantry-reconciliation"
         }
       ],
       "mime_type": "text/plain",
@@ -921,12 +921,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-20.txt",
+        "path": "assets/doc-20-2025-q3-pantry-reconciliation.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "8be5f17ed763dc5d7460703d5ef9c53aa4207c559c727857220ae33729cfe2fc"
+        "bytes": 803,
+        "sha256": "928e3ad6aa797a59456e9a965c1125c785edac9e4d81807efd91c0999d71a28a"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -946,7 +946,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-21",
+      "asset_id": "doc-21-2025-winter-weatherstripping-list",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -959,7 +959,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-21"
+          "object_id": "file-doc-21-2025-winter-weatherstripping-list"
         }
       ],
       "mime_type": "text/plain",
@@ -968,12 +968,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-21.txt",
+        "path": "assets/doc-21-2025-winter-weatherstripping-list.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "d02f27ad3c3dd2998b8b66a65680b6957dbd762e84a22211291a60e68365521f"
+        "bytes": 1490,
+        "sha256": "2c08e468de84bb423c70366c8959e3d69c92b6fb210b8ab6ab19cd053b7d25bd"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -993,7 +993,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-22",
+      "asset_id": "doc-22-2025-q4-pantry-reconciliation",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1006,7 +1006,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-22"
+          "object_id": "file-doc-22-2025-q4-pantry-reconciliation"
         }
       ],
       "mime_type": "text/plain",
@@ -1015,12 +1015,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-22.txt",
+        "path": "assets/doc-22-2025-q4-pantry-reconciliation.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "7da1c5457e8066bfd679aed16143ab2bf30ea3707d01120d28c4dd13a9aa4528"
+        "bytes": 783,
+        "sha256": "a8768165e393894d291b7c4877f9bee644c910ccf8f074e6d5305eaafd89aed9"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1040,7 +1040,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-23",
+      "asset_id": "doc-23-2026-spring-deep-clean-checklist",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1053,7 +1053,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-23"
+          "object_id": "file-doc-23-2026-spring-deep-clean-checklist"
         }
       ],
       "mime_type": "text/plain",
@@ -1062,12 +1062,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-23.txt",
+        "path": "assets/doc-23-2026-spring-deep-clean-checklist.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "63b6bbb96d369b5326d937568e8111ed790b483da732eb500dc7357e8f74201c"
+        "bytes": 1494,
+        "sha256": "827b4a0593e08971686565076c258a04b5dcf7c5260374d20d4f2438a3e4e673"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1087,7 +1087,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-24",
+      "asset_id": "doc-24-2026-summer-csa-produce-share",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1100,7 +1100,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-24"
+          "object_id": "file-doc-24-2026-summer-csa-produce-share"
         }
       ],
       "mime_type": "text/plain",
@@ -1109,12 +1109,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-24.txt",
+        "path": "assets/doc-24-2026-summer-csa-produce-share.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "012b440feaa7df69b4676425179ffd8d8d27272294e74e0417e3fc77d3e1ac95"
+        "bytes": 806,
+        "sha256": "a10132d83551adfde61f714af3105f0ca21b7ef1138551ed61c59b5b2b8ce11b"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1134,7 +1134,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-25",
+      "asset_id": "doc-25-2026-august-pantry-reconciliation",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1147,7 +1147,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-25"
+          "object_id": "file-doc-25-2026-august-pantry-reconciliation"
         }
       ],
       "mime_type": "text/plain",
@@ -1156,12 +1156,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-25.txt",
+        "path": "assets/doc-25-2026-august-pantry-reconciliation.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "7f11be69ac86e792d94266835308cd47f251cfadb9c00f2957dcb30344b6464e"
+        "bytes": 1486,
+        "sha256": "657297b39aa8ea1269f5983c7bcb90dcd288da1459c5727c60809033b8f6ddd1"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1181,7 +1181,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-26",
+      "asset_id": "doc-26-2026-october-pantry-reconciliation",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1194,7 +1194,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-26"
+          "object_id": "file-doc-26-2026-october-pantry-reconciliation"
         }
       ],
       "mime_type": "text/plain",
@@ -1203,12 +1203,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-26.txt",
+        "path": "assets/doc-26-2026-october-pantry-reconciliation.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "9ba325bb07f123aa8a7da4bc8be11da2b61855ed535f6f3c1aa9a71ae4236071"
+        "bytes": 805,
+        "sha256": "7ba86e1fb0baeeedaf7f29482beda736afb592a940b927e0ce72786b4bb8706d"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1228,7 +1228,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-27",
+      "asset_id": "doc-27-2025-colfax-brt-signal-memo",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1241,7 +1241,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-27"
+          "object_id": "file-doc-27-2025-colfax-brt-signal-memo"
         }
       ],
       "mime_type": "text/plain",
@@ -1250,12 +1250,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-27.txt",
+        "path": "assets/doc-27-2025-colfax-brt-signal-memo.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "74f136c43f274050288860bc42edf856228a2238b40ec54a902a092e5b423fc0"
+        "bytes": 1492,
+        "sha256": "3f8dec5d46745def4778428428ed2bcf6b4096fb12802146119269ef7646f850"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1275,7 +1275,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-28",
+      "asset_id": "doc-28-2025-federal-blvd-ridership-q1",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1288,7 +1288,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-28"
+          "object_id": "file-doc-28-2025-federal-blvd-ridership-q1"
         }
       ],
       "mime_type": "text/plain",
@@ -1297,12 +1297,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-28.txt",
+        "path": "assets/doc-28-2025-federal-blvd-ridership-q1.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "009887f0fef8c4af423bb3c14f94dc86d19baf0a00390e90c9a8d7dd63a06d9b"
+        "bytes": 813,
+        "sha256": "877c2ebdc8b11440cb604696424c97d1b9808d0c97de6d7f49d9f0ec3525b37d"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1322,7 +1322,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-29",
+      "asset_id": "doc-29-2025-union-station-bus-bay-study",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1335,7 +1335,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-29"
+          "object_id": "file-doc-29-2025-union-station-bus-bay-study"
         }
       ],
       "mime_type": "text/plain",
@@ -1344,12 +1344,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-29.txt",
+        "path": "assets/doc-29-2025-union-station-bus-bay-study.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "35a5cde40ac9cb300154c8c100d35717ae3acb84a40a6d613d7de04b9fee7629"
+        "bytes": 1494,
+        "sha256": "f5f117cf371c2e0d53d5d084be1c6df7819e085ca343dcc8455c898aa4b00c2d"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1369,7 +1369,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-30",
+      "asset_id": "doc-30-2025-speer-bike-bus-conflict-map",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1382,7 +1382,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-30"
+          "object_id": "file-doc-30-2025-speer-bike-bus-conflict-map"
         }
       ],
       "mime_type": "text/plain",
@@ -1391,12 +1391,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-30.txt",
+        "path": "assets/doc-30-2025-speer-bike-bus-conflict-map.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "9fedb0adb4421bb695f414d4f477ee5df028d79d2024c3e659c62d70889efe0a"
+        "bytes": 812,
+        "sha256": "fed400d4d4e15613a0d56b5400ac82c14af7020a33ed181cfcc1a4fb3c3fb32a"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1416,7 +1416,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-31",
+      "asset_id": "doc-31-2025-rtd-light-rail-speed-zones",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1429,7 +1429,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-31"
+          "object_id": "file-doc-31-2025-rtd-light-rail-speed-zones"
         }
       ],
       "mime_type": "text/plain",
@@ -1438,12 +1438,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-31.txt",
+        "path": "assets/doc-31-2025-rtd-light-rail-speed-zones.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "0f6f6ce9cbc7913de0a3f8549c8eaf130da2e878acc34f32894599615b3d126c"
+        "bytes": 1507,
+        "sha256": "678e6126c01f9857e13cc078135a022e610cadc8f9884ec7a8d2ada0e619b482"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1463,7 +1463,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-32",
+      "asset_id": "doc-32-2025-broadway-curb-extension-cad",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1476,7 +1476,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-32"
+          "object_id": "file-doc-32-2025-broadway-curb-extension-cad"
         }
       ],
       "mime_type": "text/plain",
@@ -1485,12 +1485,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-32.txt",
+        "path": "assets/doc-32-2025-broadway-curb-extension-cad.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "5e7b45df7e8bdc9f6a9f71ac82b4004010b85317313847a2ec2d156ffc29165b"
+        "bytes": 807,
+        "sha256": "66c109c097e0771dd84e53061f5b69d00304aa2be8b131aeb6e4d9d1fc4c2cd1"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1510,7 +1510,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "utility-receipt-33",
+      "asset_id": "doc-33-2025-winter-snow-detour-playbook",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1523,7 +1523,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-utility-receipt-33"
+          "object_id": "file-doc-33-2025-winter-snow-detour-playbook"
         }
       ],
       "mime_type": "text/plain",
@@ -1532,12 +1532,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/utility-receipt-33.txt",
+        "path": "assets/doc-33-2025-winter-snow-detour-playbook.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 156,
-        "sha256": "756b9f22f5615ba83270382da88df6a180969572d3423c817be94216a0db4b68"
+        "bytes": 1477,
+        "sha256": "d1377d01a814765ad9a0efaaade6ab42769bb79c1e87a0f2cf0f7e55a9cb25f0"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1557,7 +1557,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "mochi-vet-home-safety-sheet",
+      "asset_id": "doc-34-2026-vision-zero-pedestrian-audit",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1570,7 +1570,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-mochi-vet-home-safety-sheet"
+          "object_id": "file-doc-34-2026-vision-zero-pedestrian-audit"
         }
       ],
       "mime_type": "text/plain",
@@ -1579,12 +1579,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/mochi-vet-home-safety-sheet.txt",
+        "path": "assets/doc-34-2026-vision-zero-pedestrian-audit.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 617,
-        "sha256": "fc7bdc0f2ddeafd121d1a3248fe0f5ddf7226e7865b98ae26171f8770861557f"
+        "bytes": 789,
+        "sha256": "ccec85ca5bcec72bf664216a8919e0d4e6598378c32dfa183630bad466c3a3aa"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",
@@ -1604,7 +1604,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "household-pantry-budget-nov2026",
+      "asset_id": "doc-35-2026-fta-capital-grant-narrative",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -1617,7 +1617,7 @@
           "app_id": "files",
           "account_id": "files-gavin",
           "object_type": "file",
-          "object_id": "file-household-pantry-budget-nov2026"
+          "object_id": "file-doc-35-2026-fta-capital-grant-narrative"
         }
       ],
       "mime_type": "text/plain",
@@ -1626,12 +1626,717 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/household-pantry-budget-nov2026.txt",
+        "path": "assets/doc-35-2026-fta-capital-grant-narrative.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 323,
-        "sha256": "c166c99fd2aeaa92a762d056d24eb171ef1bdabaa1606d4320a8677f86654da9"
+        "bytes": 1493,
+        "sha256": "02cf7f6783758307c1e05d463e7cd410662ed8849a03ba81e40abf10f00773b7"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-36-2026-summer-gtfs-schedule-diff",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-36-2026-summer-gtfs-schedule-diff"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-36-2026-summer-gtfs-schedule-diff.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 797,
+        "sha256": "b1d1979a378dc942902fc395b2e29f8e6eac4e1bc227d74f86277ef802d4bb6e"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-37-2026-mobility-hub-wayfinding",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-37-2026-mobility-hub-wayfinding"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-37-2026-mobility-hub-wayfinding.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1486,
+        "sha256": "6723e4fe8117991b24a5918ce4d71ddb965008395515aac022ff92e0dc6bcd3c"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-38-2026-nov-transit-board-packet",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-38-2026-nov-transit-board-packet"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-38-2026-nov-transit-board-packet.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 785,
+        "sha256": "8321645f09c811264b61dfdb491e63ecec969af33566c68adad1299b2fb8c423"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-39-2025-commuter-bike-build-spec",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-39-2025-commuter-bike-build-spec"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-39-2025-commuter-bike-build-spec.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1507,
+        "sha256": "542a74943520d89012d1f8d6bddc92d9a6d29cf4a5ca2e566d4958f81f2dbd74"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-40-2025-clear-creek-bouldering-log",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-40-2025-clear-creek-bouldering-log"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-40-2025-clear-creek-bouldering-log.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 791,
+        "sha256": "18e6c24d825ac4b0adc17d9910e0dacff044e0fcc1e345d6bbea380a7ce3fd16"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-41-2025-indian-peaks-permit-receipt",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-41-2025-indian-peaks-permit-receipt"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-41-2025-indian-peaks-permit-receipt.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1478,
+        "sha256": "40d337ac4f6f738264016ddbe2970eb266c9cb233e2853ab9803555e82135020"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-42-2025-bike-hub-overhaul-receipt",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-42-2025-bike-hub-overhaul-receipt"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-42-2025-bike-hub-overhaul-receipt.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 795,
+        "sha256": "384bba27248b0222ac3aad5fff607f547e0bc84b6192443fafde247796aa46f1"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-43-2025-rmnp-timed-entry-pass",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-43-2025-rmnp-timed-entry-pass"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-43-2025-rmnp-timed-entry-pass.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1469,
+        "sha256": "522f3d3f41ba9cc3b38a739615fe2273769557f4fbebc2ea7c63def65adf977c"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-44-2025-ski-wax-and-edge-tune-notes",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-44-2025-ski-wax-and-edge-tune-notes"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-44-2025-ski-wax-and-edge-tune-notes.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 785,
+        "sha256": "d5dfc19deaf8a913d2e2fe01e45a60da1d8f22bd05020ae81f3f4f0f4c433c54"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-45-2026-spring-gravel-century-route",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-45-2026-spring-gravel-century-route"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-45-2026-spring-gravel-century-route.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1474,
+        "sha256": "8e0c3b7108fcf34acde7ac80941e27ce9430166349f4d09991fd7fb0f59de2cf"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-46-2026-climbing-shoe-resole-receipt",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-46-2026-climbing-shoe-resole-receipt"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-46-2026-climbing-shoe-resole-receipt.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 788,
+        "sha256": "3db0348a8166736b92342dcfa2638b2c1469f33a05d216b16083f4f01fa68152"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-47-2026-san-juan-hut-gear-checklist",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-47-2026-san-juan-hut-gear-checklist"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-47-2026-san-juan-hut-gear-checklist.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1491,
+        "sha256": "85fa440415b6b34bf3266895a53fff06574874caf8ece27b85dc346e1509b0e6"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-48-2026-nov-bike-tuneup-booking",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-doc-48-2026-nov-bike-tuneup-booking"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-48-2026-nov-bike-tuneup-booking.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 787,
+        "sha256": "9e880e2bf469b8551496479af5bbc6a651e04318aeb097728d77f956968dc4be"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "broadway-clinic-oct22-receipt",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-broadway-clinic-oct22-receipt"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/broadway-clinic-oct22-receipt.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 1343,
+        "sha256": "75a45ae0a5d714bae3225d5cc75ef298077fae5fb5aae754d625208376a8f1fe"
+      },
+      "provenance": {
+        "dataset_id": "household-refill-cat-safe-restock-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "november-pantry-budget-2026",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-gavin",
+          "object_type": "file",
+          "object_id": "file-november-pantry-budget-2026"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/november-pantry-budget-2026.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 966,
+        "sha256": "bfb6be15e1a5c084d04bd8be328294a23af13352351d4a1ebf9a8a0d04d13a9d"
       },
       "provenance": {
         "dataset_id": "household-refill-cat-safe-restock-files",

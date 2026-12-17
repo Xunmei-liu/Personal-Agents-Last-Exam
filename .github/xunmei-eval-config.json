@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "agent": "gemini-cli",
+  "tasks": [
+    "ferry-island-studio-relocation",
+    "household-refill-cat-safe-restock",
+    "bistro-reunion-seating-rebook"
+  ],
+  "runs": [
+    { "name": "hinted-1", "hinted": true },
+    { "name": "unhinted-1", "hinted": false }
+  ]
+}

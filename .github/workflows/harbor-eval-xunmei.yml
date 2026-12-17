@@ -1,0 +1,144 @@
+name: Evaluate Xunmei LifePacks (Harbor 0.27.0 + gemini-cli)
+
+on:
+  push:
+    branches: [harbor-eval-xunmei]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    outputs:
+      tasks: ${{ steps.cfg.outputs.tasks }}
+      model: ${{ steps.cfg.outputs.model }}
+      agent: ${{ steps.cfg.outputs.agent }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - id: cfg
+        run: |
+          node -e '
+          const fs = require("node:fs");
+          const cfg = JSON.parse(fs.readFileSync(".github/xunmei-eval-config.json", "utf8"));
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, `tasks=${JSON.stringify(cfg.tasks)}\n`);
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, `model=${cfg.model}\n`);
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, `agent=${cfg.agent}\n`);
+          console.log("Eval config:", JSON.stringify(cfg, null, 2));
+          '
+
+  evaluate:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        task: ${{ fromJson(needs.prepare.outputs.tasks) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify GEMINI_API_KEY secret is configured
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::GEMINI_API_KEY repository secret is missing. Add it under Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+          echo "GEMINI_API_KEY secret is configured (length=${#GEMINI_API_KEY})."
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install Harbor 0.27.0
+        run: python -m pip install 'harbor==0.27.0'
+      - name: Check LifePack manifest integrity
+        run: node scripts/lifepack/manifest.cjs "lifepacks/${{ matrix.task }}" --check
+      - name: Build normal and hinted Harbor packages
+        run: |
+          node scripts/lifepack/to-harbor.cjs "lifepacks/${{ matrix.task }}/tasks/${{ matrix.task }}" --out ".artifacts/lifepack/${{ matrix.task }}" --force
+          node scripts/lifepack/to-harbor.cjs "lifepacks/${{ matrix.task }}/tasks/${{ matrix.task }}" --out ".artifacts/lifepack/${{ matrix.task }}.hinted" --hinted --force
+      - name: Run Harbor 0.27.0 model evaluations sequentially (record all attempts)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TASK_SLUG: ${{ matrix.task }}
+        run: |
+          node -e '
+          const fs = require("node:fs");
+          const path = require("node:path");
+          const { spawnSync } = require("node:child_process");
+
+          const cfg = JSON.parse(fs.readFileSync(".github/xunmei-eval-config.json", "utf8"));
+          const slug = process.env.TASK_SLUG;
+          const jobsDir = `.artifacts/eval-${slug}`;
+          fs.mkdirSync(jobsDir, { recursive: true });
+
+          const summary = [];
+          for (const run of cfg.runs) {
+            const taskPath = run.hinted
+              ? `.artifacts/lifepack/${slug}.hinted`
+              : `.artifacts/lifepack/${slug}`;
+            const args = [
+              "run",
+              "-p", taskPath,
+              "-a", cfg.agent,
+              "-m", cfg.model,
+              "--jobs-dir", jobsDir,
+              "--job-name", run.name,
+            ];
+            console.log(`\n=== Running ${slug} / ${run.name} (${cfg.agent} / ${cfg.model}, hinted=${run.hinted}) ===`);
+            const t0 = Date.now();
+            const r = spawnSync("harbor", args, { stdio: "inherit", env: process.env });
+            const sec = ((Date.now() - t0) / 1000).toFixed(1);
+
+            const jobPath = path.join(jobsDir, run.name);
+            let finalOutcome = null;
+            if (fs.existsSync(jobPath)) {
+              const trials = fs.readdirSync(jobPath, { withFileTypes: true })
+                .filter((e) => e.isDirectory() && fs.existsSync(path.join(jobPath, e.name, "steps")));
+              if (trials.length > 0) {
+                const ocPath = path.join(jobPath, trials[0].name, "steps", "s3", "verifier", "outcome.json");
+                if (fs.existsSync(ocPath)) {
+                  finalOutcome = JSON.parse(fs.readFileSync(ocPath, "utf8"));
+                }
+              }
+            }
+            const row = {
+              task: slug,
+              run: run.name,
+              hinted: run.hinted,
+              exit_code: r.status,
+              duration_sec: Number(sec),
+              score: finalOutcome ? finalOutcome.score : null,
+              max_score: finalOutcome ? finalOutcome.max_score : null,
+              pass: finalOutcome ? finalOutcome.pass : false,
+              forbidden: finalOutcome
+                ? Object.entries(finalOutcome.forbidden || {}).filter(([, v]) => v.triggered).map(([k]) => k)
+                : null,
+            };
+            summary.push(row);
+            console.log("RESULT:", JSON.stringify(row));
+          }
+          fs.writeFileSync(path.join(jobsDir, "eval-summary.json"), JSON.stringify({ model: cfg.model, agent: cfg.agent, results: summary }, null, 2) + "\n");
+          console.log("\n=== FINAL SUMMARY ===");
+          console.table(summary);
+          '
+      - name: Upload Harbor 0.27.0 evaluation artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: harbor-eval-${{ matrix.task }}-${{ github.run_id }}
+          path: |
+            .artifacts/eval-${{ matrix.task }}/
+            .artifacts/lifepack/*/lifepack-build.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 30

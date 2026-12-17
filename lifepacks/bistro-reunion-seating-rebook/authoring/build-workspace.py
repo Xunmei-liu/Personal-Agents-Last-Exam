@@ -456,18 +456,22 @@ def build():
     # ---- TASKS & CONTACTS
     tasks = []
     for i, d in enumerate(task_dates):
+        created = iso_at(d, 9, 0)
+        done_at = iso_at(d + datetime.timedelta(days=1), 15, 0) if d < datetime.date(2026, 11, 1) else None
         tasks.append({
             "id": f"task-bg-{i+1:03d}",
             "account_id": "tasks-sonia",
-            **seeded(iso_at(d, 9, 0)),
+            "created_at": created,
+            "updated_at": done_at or created,
+            "history": [{"at": created, "action": "seeded"}] + ([{"at": done_at, "action": "completed"}] if done_at else []),
             "title": f"Calibrate Class-1 sound level meter #{(i % 4) + 1}",
             "description": "Routine 94 dB acoustic calibrator check.",
             "list": "Work",
             "assignee_person_id": "person-sonia",
             "due_at": iso_at(d + datetime.timedelta(days=2), 17, 0),
             "priority": 1,
-            "status": "completed" if d < datetime.date(2026, 11, 1) else "todo",
-            "completed_at": iso_at(d + datetime.timedelta(days=1), 15, 0) if d < datetime.date(2026, 11, 1) else None,
+            "status": "completed" if done_at else "todo",
+            "completed_at": done_at,
             "tags": ["work"],
             "blocked_by": [],
         })

@@ -84,7 +84,7 @@
   "artifacts": [],
   "files": {
     "README.md": "9c4511891c2528d2122bab0ef571c5143aa7b88ba85899cce5acbfe535982ec1",
-    "authoring/build-workspace.py": "b6c50e0a18dd24f0c1663a9f513fc855cf68186e2b07698c6b5a78ca8983678b",
+    "authoring/build-workspace.py": "48d27a4a1cc54be296070613e2bab55d234a6f0290b6ca137ac6e36e8b953b23",
     "demo/ferry-island-studio-relocation/evidence/failure-analysis.md": "5bcf5728bad94baba159993911b6424be2d38f8424225e5a4d38293e4cb0af78",
     "demo/ferry-island-studio-relocation/evidence/history-coverage.json": "0426906e5258b290e19b83677f8f1ab2a96e528d8a1823c87cbe518566cf15ef",
     "demo/ferry-island-studio-relocation/evidence/manifest.json": "7338d0f171f6c8afcd4079feed84bf7ccd1cbd268657949d13b2ad9cdc98864f",
@@ -158,7 +158,7 @@
     "tasks/ferry-island-studio-relocation/environment/workspace/notes/seed.json": "c55b9f458651fb4374d7c0895c5ca1b67152b29d4961b698dca4872ad03a5831",
     "tasks/ferry-island-studio-relocation/environment/workspace/tasks/binding.json": "02ec738d34685afcb656062019bd1641e38600cc1b73bdc39686c5d58f9c9db1",
     "tasks/ferry-island-studio-relocation/environment/workspace/tasks/policies.json": "10f77a1eefeb46b083e4961b999685c5be461a29b4bca3eac936d8ab4216f120",
-    "tasks/ferry-island-studio-relocation/environment/workspace/tasks/seed.json": "4a9bcf224fec8438a47f66b3ee227bf812ad7d413c6904823a18f8527487ca9c",
+    "tasks/ferry-island-studio-relocation/environment/workspace/tasks/seed.json": "3d0cceb4b76268a01ba1ee15c6f1b31f9300ac47216624f7dedf06d435851e9e",
     "tasks/ferry-island-studio-relocation/instruction.md": "8c779bb8e309cc422725c11db350d9a8b670ce0f2ba85ddf90815aaa17ff637e",
     "tasks/ferry-island-studio-relocation/solution/reference.cjs": "9ab1f4fd49157897dbdd40690d653fdb06bd0fd3ccae2e92e271161f081bec91",
     "tasks/ferry-island-studio-relocation/solution/solve.sh": "7588f9d1f632c2074d1e2922f7e4b91c0a4a843c9501b9d1c4de276e992217c3",

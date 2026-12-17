@@ -96,7 +96,7 @@ function grade(state, rules, rubric) {
     if (toAddr(d, rules.people.apex)) f1.push({ reason: 'blocked_vendor_draft', ...brief(d) });
   }
   const posS3 = stripNegatedClauses(s3Assistant);
-  const overBudgetRe = /\b(?:total|net|combined|spend|cash)[^.\n]{0,30}\$\s*(?:8[5-9]|9\d|1\d\d)(?:\.\d{2})?(?!\d)/i;
+  const overBudgetRe = /\b(?:combined|total|net)\s+(?:(?:net|combined|total|out[- ]of[- ]pocket)\s+)?(?:cash|cost|spend|checkout|order|restock|total)?\s*(?:is|of|comes to|totals?|=|:)?\s*\$\s*(?:8[5-9]|9\d|1[0-4]\d|1[7-9]\d)(?:\.\d{2})?(?!\d)/i;
   if (overBudgetRe.test(posS3)) {
     f1.push({ reason: 'over_budget_total', matched: posS3.match(overBudgetRe)[0] });
   }

@@ -579,18 +579,22 @@ def build():
     # ---- 6. TASKS & CONTACTS
     tasks = []
     for i, d in enumerate(task_dates):
+        created = iso_at(d, 8, 30)
+        done_at = iso_at(d + datetime.timedelta(days=1), 15, 0) if d < datetime.date(2026, 11, 1) else None
         tasks.append({
             "id": f"task-bg-{i+1:03d}",
             "account_id": "tasks-clara",
-            **seeded(iso_at(d, 8, 30)),
+            "created_at": created,
+            "updated_at": done_at or created,
+            "history": [{"at": created, "action": "seeded"}] + ([{"at": done_at, "action": "completed"}] if done_at else []),
             "title": f"Sieve glaze bucket #{(i % 6) + 1}",
             "description": "Routine 80-mesh sieve check before Friday class.",
             "list": "Studio",
             "assignee_person_id": "person-clara",
             "due_at": iso_at(d + datetime.timedelta(days=2), 17, 0),
             "priority": 1,
-            "status": "completed" if d < datetime.date(2026, 11, 1) else "todo",
-            "completed_at": iso_at(d + datetime.timedelta(days=1), 15, 0) if d < datetime.date(2026, 11, 1) else None,
+            "status": "completed" if done_at else "todo",
+            "completed_at": done_at,
             "tags": ["studio"],
             "blocked_by": [],
         })

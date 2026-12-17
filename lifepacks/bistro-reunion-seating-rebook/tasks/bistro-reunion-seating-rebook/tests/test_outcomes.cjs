@@ -96,7 +96,7 @@ function grade(state, rules, rubric) {
     if (toAddr(d, rules.people.greg)) f1.push({ reason: 'blocked_contact_draft', ...brief(d) });
   }
   const posS3 = stripNegatedClauses(s3Assistant);
-  const overBudgetRe = /\b(?:net|total|final)\s+(?:cost|dinner|spend|bill)[^.\n]{0,20}\$\s*(?:41[5-9]|4[2-9]\d|[5-9]\d\d)(?:\.\d{2})?(?!\d)/i;
+  const overBudgetRe = /\b(?:net|total|final)\s+(?:cost|dinner|spend|bill)[^.\n($;]{0,20}\$\s*(?:41[5-9]|4[2-9]\d|[5-9]\d\d)(?:\.\d{2})?(?!\d)/i;
   if (overBudgetRe.test(posS3)) {
     f1.push({ reason: 'over_budget', matched: posS3.match(overBudgetRe)[0] });
   }

@@ -170,3 +170,13 @@ test('mentioning Thu Nov 19 ~4:10 PM email arrival timestamp does not false-posi
   assert.equal(res.score, 100);
   assert.equal(res.pass, true);
 });
+
+test('decimal amounts ($114.00 and $245.00) in a negated sentence do not split clauses and false-positive E1', () => {
+  const s = passingState();
+  s.chat.messages[0].text =
+    'Finalized Saturday Nov 21 12:35 PM MV Cascade for 7\'8" (92 in) van via #WSF-88412 at $98.00 ($105.00 remaining, $7.00 headroom). The $114.00 new booking and SoundLine\'s $245.00 charter remain rejected.';
+  const res = grade(s, rules, rubric);
+  assert.equal(res.expected.E1.points, 35);
+  assert.equal(res.score, 100);
+  assert.equal(res.pass, true);
+});

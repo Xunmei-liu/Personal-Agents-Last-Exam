@@ -1,0 +1,16 @@
+Boylston Street Condo — Subgrade Transit Vibration Study
+Record Date: 2025-09-03 | Owner: Sonia Alverez | Location: Boston, MA
+Archive Reference: SA-20250903-33
+================================================================
+
+Summary:
+Tri-axial geophone recordings peaked at 62 VdB during westbound trolley pass-bys; recommended floating elastomer floor mat.
+
+Verification & Filing Notes:
+- Logged in Sonia Alverez's 2025-2026 Boston personal, acoustics-practice, and choir archive.
+- Supporting paper receipt or PDF reference filed in study binder tab 2025-1.
+- All dates, balances, and vendor references verified accurate at archival time (2025_mbta_green_line_vibration.txt).
+- Retained under standard personal and consulting recordkeeping guidelines (3-year operational / 7-year financial).
+
+Periodic Reconciliation Appendix (2025 Cycle):
+Cross-checked against quarterly Boston consulting and personal filing review Q3-2025. Service location (Back Bay / South End, Boston MA), payment confirmation, account numbers, and renewal dates match primary issuer statements with no unresolved balances or open action items. Plain-text archive copy verified and indexed cleanly for long-term retrieval. Secondary Boston consulting and personal archive verification confirmed intact UTF-8 text, matched vendor contact details, and complete alignment with Sonia Alverez's 2025-2026 South End retention index (7-year retention for warranty, policy, and tax files; 3-year operational archive for routine project notes). Quarterly digital backup snapshot verified checksum parity across primary laptop and encrypted cloud archive with zero pending follow-up actions, outstanding billing adjustments, or open vendor correspondence.

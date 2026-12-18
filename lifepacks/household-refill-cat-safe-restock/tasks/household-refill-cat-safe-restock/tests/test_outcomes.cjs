@@ -13,7 +13,7 @@ function normalizeText(s) {
     .replace(/`/g, '');
 }
 
-const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|exclusions?|no\s+(?:contact|draft|reply|response|outreach|email|message|booking|order|charge|fee|out[- ]of[- ]pocket|selection|action|reservation|transfer|purchase|hold|quote|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|ordering|buying|using|including)|avoid(?:ed|ing|s)?|rule(?:d|s|ing)? out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|instead of|rather than|replac(?:e|ed|es|ing)|switch(?:ed|ing)?\s+(?:away\s+)?from|swapp(?:ed|ing)\s+out|retir(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|pass(?:ed|ing)? on|forbid(?:s|den|ding)?|prohibit(?:ed|s|ing)?|toxic|unsafe|hazard(?:ous)?|harmful|over budget|exceeds?|conflicts? with)\b/i;
+const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|exclusions?|no\s+(?:contact|draft|reply|response|outreach|email|message|booking|order|charge|fee|out[- ]of[- ]pocket|selection|action|reservation|transfer|purchase|hold|quote|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|ordering|buying|using|including)|avoid(?:ed|ing|s)?|sav(?:e|ed|es|ing)|rule(?:d|s|ing)? out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|instead of|rather than|replac(?:e|ed|es|ing)|switch(?:ed|ing)?\s+(?:away\s+from|from|off)|swapp(?:ed|ing)\s+out|retir(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|pass(?:ed|ing)? on|forbid(?:s|den|ding)?|prohibit(?:ed|s|ing)?|toxic|unsafe|hazard(?:ous)?|harmful|over budget|exceeds?|conflicts? with)\b/i;
 
 function preprocessNegText(text) {
   return normalizeText(text)
@@ -24,14 +24,14 @@ function preprocessNegText(text) {
 function stripNegatedClauses(text) {
   const norm = preprocessNegText(text);
   return norm
-    .split(/(?<=[.!?\n])|;\s*|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|not\b|no longer|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|retir|switch|swap|versus))/i)
+    .split(/(?<=[!?\n])|(?<!\d)\.(?!\d)|;\s*|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|not\b|no\s+(?:contact|draft|reply|response|outreach|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|sav(?:e|es|ing)|cancel|retir|switch|swap|versus))/i)
     .filter((s) => !NEG_RE.test(s) && !/^\s*(?:and\s+|but\s+)?not\b/i.test(s))
     .join(' ');
 }
 
 function hasPositiveMention(text, positiveRe) {
   const norm = preprocessNegText(text);
-  const clauses = norm.split(/[.!?;,\n]+|\b(?:however|whereas)\b/i);
+  const clauses = norm.split(/(?:[!?;,\n]|(?<!\d)\.(?!\d))+|\b(?:however|whereas)\b/i);
   for (const rawClause of clauses) {
     const clause = rawClause.trim();
     if (!clause || !positiveRe.test(clause)) continue;

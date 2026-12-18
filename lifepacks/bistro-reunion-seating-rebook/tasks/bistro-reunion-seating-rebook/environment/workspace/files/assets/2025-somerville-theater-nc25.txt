@@ -1,0 +1,13 @@
+Somerville Community Black-Box — HVAC Noise Criterion Audit
+Record Date: 2025-03-08 | Owner: Sonia Alverez | Location: Boston, MA
+Archive Reference: SA-20250308-30
+================================================================
+
+Summary:
+Measured NC-34 from rooftop unit duct rumble; specified 6-foot fiberglass duct silencers and spring vibration isolators to achieve NC-22.
+
+Verification & Filing Notes:
+- Logged in Sonia Alverez's 2025-2026 Boston personal, acoustics-practice, and choir archive.
+- Supporting paper receipt or PDF reference filed in study binder tab 2025-2.
+- All dates, balances, and vendor references verified accurate at archival time (2025_somerville_theater_nc25.txt).
+- Retained under standard personal and consulting recordkeeping guidelines (3-year operational / 7-year financial).

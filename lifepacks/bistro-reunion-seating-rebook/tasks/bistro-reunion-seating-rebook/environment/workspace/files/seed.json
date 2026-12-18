@@ -71,13 +71,13 @@
       "versions": []
     },
     {
-      "id": "file-doc-01-2025-furnace-burner-warranty",
+      "id": "file-2025-furnace-burner-warranty",
       "account_id": "files-sonia",
-      "created_at": "2025-01-16T15:30:00-05:00",
-      "updated_at": "2025-01-16T15:30:00-05:00",
+      "created_at": "2025-01-16T11:40:00-05:00",
+      "updated_at": "2025-01-16T11:40:00-05:00",
       "history": [
         {
-          "at": "2025-01-16T15:30:00-05:00",
+          "at": "2025-01-16T11:40:00-05:00",
           "action": "seeded"
         }
       ],
@@ -88,572 +88,20 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-01-2025-furnace-burner-warranty",
-          "at": "2025-01-16T15:30:00-05:00",
+          "asset_id": "2025-furnace-burner-warranty",
+          "at": "2025-01-16T11:40:00-05:00",
           "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-doc-02-2025-dishwasher-tub-warranty",
+      "id": "file-2025-back-bay-library-rt60",
       "account_id": "files-sonia",
-      "created_at": "2025-02-22T15:30:00-05:00",
-      "updated_at": "2025-02-22T15:30:00-05:00",
+      "created_at": "2025-01-29T16:15:00-05:00",
+      "updated_at": "2025-01-29T16:15:00-05:00",
       "history": [
         {
-          "at": "2025-02-22T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_dishwasher_tub_warranty.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-02-2025-dishwasher-tub-warranty",
-          "at": "2025-02-22T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-03-2025-ma-state-tax-confirmation",
-      "account_id": "files-sonia",
-      "created_at": "2025-04-12T15:30:00-04:00",
-      "updated_at": "2025-04-12T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-04-12T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_ma_state_tax_confirmation.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-03-2025-ma-state-tax-confirmation",
-          "at": "2025-04-12T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-04-2025-refrigerator-compressor-warranty",
-      "account_id": "files-sonia",
-      "created_at": "2025-05-19T15:30:00-04:00",
-      "updated_at": "2025-05-19T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-05-19T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_refrigerator_compressor_warranty.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-04-2025-refrigerator-compressor-warranty",
-          "at": "2025-05-19T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-05-2025-condo-ho6-policy-renewal",
-      "account_id": "files-sonia",
-      "created_at": "2025-06-14T15:30:00-04:00",
-      "updated_at": "2025-06-14T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-06-14T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_condo_ho6_policy_renewal.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-05-2025-condo-ho6-policy-renewal",
-          "at": "2025-06-14T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-06-2025-kitchen-induction-warranty",
-      "account_id": "files-sonia",
-      "created_at": "2025-07-08T15:30:00-04:00",
-      "updated_at": "2025-07-08T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-07-08T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_kitchen_induction_warranty.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-06-2025-kitchen-induction-warranty",
-          "at": "2025-07-08T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-07-2025-washer-dryer-warranty",
-      "account_id": "files-sonia",
-      "created_at": "2025-08-27T15:30:00-04:00",
-      "updated_at": "2025-08-27T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-08-27T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_washer_dryer_warranty.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-07-2025-washer-dryer-warranty",
-          "at": "2025-08-27T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-08-2025-amtrak-acela-nyc-receipt",
-      "account_id": "files-sonia",
-      "created_at": "2025-09-21T15:30:00-04:00",
-      "updated_at": "2025-09-21T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-09-21T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_amtrak_acela_nyc_receipt.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-08-2025-amtrak-acela-nyc-receipt",
-          "at": "2025-09-21T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-09-2025-bpl-research-card-archive",
-      "account_id": "files-sonia",
-      "created_at": "2025-10-15T15:30:00-04:00",
-      "updated_at": "2025-10-15T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-10-15T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_bpl_research_card_archive.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-09-2025-bpl-research-card-archive",
-          "at": "2025-10-15T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-10-2025-storm-door-warranty",
-      "account_id": "files-sonia",
-      "created_at": "2025-11-11T15:30:00-05:00",
-      "updated_at": "2025-11-11T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2025-11-11T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_storm_door_warranty.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-10-2025-storm-door-warranty",
-          "at": "2025-11-11T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-11-2025-back-bay-dec-card-statement",
-      "account_id": "files-sonia",
-      "created_at": "2025-12-28T15:30:00-05:00",
-      "updated_at": "2025-12-28T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2025-12-28T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_back_bay_dec_card_statement.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-11-2025-back-bay-dec-card-statement",
-          "at": "2025-12-28T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-12-2026-mass-save-energy-audit",
-      "account_id": "files-sonia",
-      "created_at": "2026-02-09T15:30:00-05:00",
-      "updated_at": "2026-02-09T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2026-02-09T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_mass_save_energy_audit.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-12-2026-mass-save-energy-audit",
-          "at": "2026-02-09T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-13-2026-back-bay-aug-card-statement",
-      "account_id": "files-sonia",
-      "created_at": "2026-08-18T15:30:00-04:00",
-      "updated_at": "2026-08-18T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-08-18T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_back_bay_aug_card_statement.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-13-2026-back-bay-aug-card-statement",
-          "at": "2026-08-18T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-14-2026-optometry-prescription-oct",
-      "account_id": "files-sonia",
-      "created_at": "2026-10-05T15:30:00-04:00",
-      "updated_at": "2026-10-05T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-10-05T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_optometry_prescription_oct.txt",
-      "parent_id": "folder-personal",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-14-2026-optometry-prescription-oct",
-          "at": "2026-10-05T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-15-2025-autumn-reunion-guest-list",
-      "account_id": "files-sonia",
-      "created_at": "2025-10-10T15:30:00-04:00",
-      "updated_at": "2025-10-10T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-10-10T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_autumn_reunion_guest_list.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-15-2025-autumn-reunion-guest-list",
-          "at": "2025-10-10T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-16-2025-reunion-menu-notes-nov",
-      "account_id": "files-sonia",
-      "created_at": "2025-11-15T15:30:00-05:00",
-      "updated_at": "2025-11-15T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2025-11-15T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_reunion_menu_notes_nov.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-16-2025-reunion-menu-notes-nov",
-          "at": "2025-11-15T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-17-2025-reunion-receipt-split",
-      "account_id": "files-sonia",
-      "created_at": "2025-11-24T15:30:00-05:00",
-      "updated_at": "2025-11-24T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2025-11-24T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_reunion_receipt_split.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-17-2025-reunion-receipt-split",
-          "at": "2025-11-24T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-18-2026-cohort-contact-directory",
-      "account_id": "files-sonia",
-      "created_at": "2026-01-25T15:30:00-05:00",
-      "updated_at": "2026-01-25T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2026-01-25T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_cohort_contact_directory.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-18-2026-cohort-contact-directory",
-          "at": "2026-01-25T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-19-2026-back-bay-transit-distances",
-      "account_id": "files-sonia",
-      "created_at": "2026-03-18T15:30:00-04:00",
-      "updated_at": "2026-03-18T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-03-18T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_back_bay_transit_distances.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-19-2026-back-bay-transit-distances",
-          "at": "2026-03-18T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-20-2026-spring-coffee-catchup-notes",
-      "account_id": "files-sonia",
-      "created_at": "2026-05-03T15:30:00-04:00",
-      "updated_at": "2026-05-03T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-05-03T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_spring_coffee_catchup_notes.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-20-2026-spring-coffee-catchup-notes",
-          "at": "2026-05-03T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-21-2026-beacon-bakery-galette-menu",
-      "account_id": "files-sonia",
-      "created_at": "2026-09-12T15:30:00-04:00",
-      "updated_at": "2026-09-12T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-09-12T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_beacon_bakery_galette_menu.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-21-2026-beacon-bakery-galette-menu",
-          "at": "2026-09-12T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-22-2026-alder-salt-autumn-menu-pdf",
-      "account_id": "files-sonia",
-      "created_at": "2026-10-14T15:30:00-04:00",
-      "updated_at": "2026-10-14T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-10-14T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_alder_salt_autumn_menu_pdf.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-22-2026-alder-salt-autumn-menu-pdf",
-          "at": "2026-10-14T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-23-2026-reunion-table-seating-sketch",
-      "account_id": "files-sonia",
-      "created_at": "2026-10-29T15:30:00-04:00",
-      "updated_at": "2026-10-29T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-10-29T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_reunion_table_seating_sketch.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-23-2026-reunion-table-seating-sketch",
-          "at": "2026-10-29T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-24-2026-reunion-photo-album-links",
-      "account_id": "files-sonia",
-      "created_at": "2026-11-06T15:30:00-05:00",
-      "updated_at": "2026-11-06T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2026-11-06T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_reunion_photo_album_links.txt",
-      "parent_id": "folder-reunion",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-24-2026-reunion-photo-album-links",
-          "at": "2026-11-06T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-25-2025-back-bay-library-rt60",
-      "account_id": "files-sonia",
-      "created_at": "2025-01-29T15:30:00-05:00",
-      "updated_at": "2025-01-29T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2025-01-29T15:30:00-05:00",
+          "at": "2025-01-29T16:15:00-05:00",
           "action": "seeded"
         }
       ],
@@ -664,284 +112,20 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-25-2025-back-bay-library-rt60",
-          "at": "2025-01-29T15:30:00-05:00",
+          "asset_id": "2025-back-bay-library-rt60",
+          "at": "2025-01-29T16:15:00-05:00",
           "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-doc-26-2025-somerville-theater-nc25",
+      "id": "file-2025-winter-polyphony-repertoire",
       "account_id": "files-sonia",
-      "created_at": "2025-03-08T15:30:00-04:00",
-      "updated_at": "2025-03-08T15:30:00-04:00",
+      "created_at": "2025-02-02T09:10:00-05:00",
+      "updated_at": "2025-02-02T09:10:00-05:00",
       "history": [
         {
-          "at": "2025-03-08T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_somerville_theater_nc25.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-26-2025-somerville-theater-nc25",
-          "at": "2025-03-08T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-27-2025-cambridge-school-stc55",
-      "account_id": "files-sonia",
-      "created_at": "2025-04-27T15:30:00-04:00",
-      "updated_at": "2025-04-27T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-04-27T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_cambridge_school_stc55.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-27-2025-cambridge-school-stc55",
-          "at": "2025-04-27T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-28-2025-seaport-office-masking",
-      "account_id": "files-sonia",
-      "created_at": "2025-06-05T15:30:00-04:00",
-      "updated_at": "2025-06-05T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-06-05T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_seaport_office_masking.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-28-2025-seaport-office-masking",
-          "at": "2025-06-05T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-29-2025-brookline-recital-canopy",
-      "account_id": "files-sonia",
-      "created_at": "2025-07-19T15:30:00-04:00",
-      "updated_at": "2025-07-19T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-07-19T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_brookline_recital_canopy.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-29-2025-brookline-recital-canopy",
-          "at": "2025-07-19T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-30-2025-mbta-green-line-vibration",
-      "account_id": "files-sonia",
-      "created_at": "2025-09-03T15:30:00-04:00",
-      "updated_at": "2025-09-03T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-09-03T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_mbta_green_line_vibration.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-30-2025-mbta-green-line-vibration",
-          "at": "2025-09-03T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-31-2025-beacon-hill-atrium-baffles",
-      "account_id": "files-sonia",
-      "created_at": "2025-10-22T15:30:00-04:00",
-      "updated_at": "2025-10-22T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2025-10-22T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2025_beacon_hill_atrium_baffles.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-31-2025-beacon-hill-atrium-baffles",
-          "at": "2025-10-22T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-32-2026-class1-meter-cert-jan",
-      "account_id": "files-sonia",
-      "created_at": "2026-01-14T15:30:00-05:00",
-      "updated_at": "2026-01-14T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2026-01-14T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_class1_meter_cert_jan.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-32-2026-class1-meter-cert-jan",
-          "at": "2026-01-14T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-33-2026-kendall-lab-isolation",
-      "account_id": "files-sonia",
-      "created_at": "2026-03-26T15:30:00-04:00",
-      "updated_at": "2026-03-26T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-03-26T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_kendall_lab_isolation.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-33-2026-kendall-lab-isolation",
-          "at": "2026-03-26T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-34-2026-fenway-chapel-pew-study",
-      "account_id": "files-sonia",
-      "created_at": "2026-05-30T15:30:00-04:00",
-      "updated_at": "2026-05-30T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-05-30T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_fenway_chapel_pew_study.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-34-2026-fenway-chapel-pew-study",
-          "at": "2026-05-30T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-35-2026-newton-hospital-quiet-ward",
-      "account_id": "files-sonia",
-      "created_at": "2026-08-04T15:30:00-04:00",
-      "updated_at": "2026-08-04T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-08-04T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_newton_hospital_quiet_ward.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-35-2026-newton-hospital-quiet-ward",
-          "at": "2026-08-04T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-36-2026-nov-client-walkthrough-prep",
-      "account_id": "files-sonia",
-      "created_at": "2026-11-08T15:30:00-05:00",
-      "updated_at": "2026-11-08T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2026-11-08T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_nov_client_walkthrough_prep.txt",
-      "parent_id": "folder-acoustics",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-36-2026-nov-client-walkthrough-prep",
-          "at": "2026-11-08T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-37-2025-winter-polyphony-repertoire",
-      "account_id": "files-sonia",
-      "created_at": "2025-02-02T15:30:00-05:00",
-      "updated_at": "2025-02-02T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2025-02-02T15:30:00-05:00",
+          "at": "2025-02-02T09:10:00-05:00",
           "action": "seeded"
         }
       ],
@@ -952,20 +136,68 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-37-2025-winter-polyphony-repertoire",
-          "at": "2025-02-02T15:30:00-05:00",
+          "asset_id": "2025-winter-polyphony-repertoire",
+          "at": "2025-02-02T09:10:00-05:00",
           "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-doc-38-2025-spring-choir-dues-receipt",
+      "id": "file-2025-dishwasher-tub-warranty",
       "account_id": "files-sonia",
-      "created_at": "2025-03-29T15:30:00-04:00",
-      "updated_at": "2025-03-29T15:30:00-04:00",
+      "created_at": "2025-02-22T17:10:00-05:00",
+      "updated_at": "2025-02-22T17:10:00-05:00",
       "history": [
         {
-          "at": "2025-03-29T15:30:00-04:00",
+          "at": "2025-02-22T17:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_dishwasher_tub_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-dishwasher-tub-warranty",
+          "at": "2025-02-22T17:10:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-somerville-theater-nc25",
+      "account_id": "files-sonia",
+      "created_at": "2025-03-08T13:15:00-04:00",
+      "updated_at": "2025-03-08T13:15:00-04:00",
+      "history": [
+        {
+          "at": "2025-03-08T13:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_somerville_theater_nc25.txt",
+      "parent_id": "folder-acoustics",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-somerville-theater-nc25",
+          "at": "2025-03-08T13:15:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-spring-choir-dues-receipt",
+      "account_id": "files-sonia",
+      "created_at": "2025-03-29T15:05:00-04:00",
+      "updated_at": "2025-03-29T15:05:00-04:00",
+      "history": [
+        {
+          "at": "2025-03-29T15:05:00-04:00",
           "action": "seeded"
         }
       ],
@@ -976,20 +208,116 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-38-2025-spring-choir-dues-receipt",
-          "at": "2025-03-29T15:30:00-04:00",
+          "asset_id": "2025-spring-choir-dues-receipt",
+          "at": "2025-03-29T15:05:00-04:00",
           "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-doc-39-2025-esplanade-summer-sing",
+      "id": "file-2025-ma-state-tax-confirmation",
       "account_id": "files-sonia",
-      "created_at": "2025-06-21T15:30:00-04:00",
-      "updated_at": "2025-06-21T15:30:00-04:00",
+      "created_at": "2025-04-12T14:55:00-04:00",
+      "updated_at": "2025-04-12T14:55:00-04:00",
       "history": [
         {
-          "at": "2025-06-21T15:30:00-04:00",
+          "at": "2025-04-12T14:55:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_ma_state_tax_confirmation.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-ma-state-tax-confirmation",
+          "at": "2025-04-12T14:55:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-cambridge-school-stc55",
+      "account_id": "files-sonia",
+      "created_at": "2025-04-27T09:35:00-04:00",
+      "updated_at": "2025-04-27T09:35:00-04:00",
+      "history": [
+        {
+          "at": "2025-04-27T09:35:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_cambridge_school_stc55.txt",
+      "parent_id": "folder-acoustics",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-cambridge-school-stc55",
+          "at": "2025-04-27T09:35:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-refrigerator-compressor-warranty",
+      "account_id": "files-sonia",
+      "created_at": "2025-05-19T10:25:00-04:00",
+      "updated_at": "2025-05-19T10:25:00-04:00",
+      "history": [
+        {
+          "at": "2025-05-19T10:25:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_refrigerator_compressor_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-refrigerator-compressor-warranty",
+          "at": "2025-05-19T10:25:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-condo-ho6-policy-renewal",
+      "account_id": "files-sonia",
+      "created_at": "2025-06-14T16:35:00-04:00",
+      "updated_at": "2025-06-14T16:35:00-04:00",
+      "history": [
+        {
+          "at": "2025-06-14T16:35:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_condo_ho6_policy_renewal.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-condo-ho6-policy-renewal",
+          "at": "2025-06-14T16:35:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-esplanade-summer-sing",
+      "account_id": "files-sonia",
+      "created_at": "2025-06-21T12:05:00-04:00",
+      "updated_at": "2025-06-21T12:05:00-04:00",
+      "history": [
+        {
+          "at": "2025-06-21T12:05:00-04:00",
           "action": "seeded"
         }
       ],
@@ -1000,20 +328,116 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-39-2025-esplanade-summer-sing",
-          "at": "2025-06-21T15:30:00-04:00",
+          "asset_id": "2025-esplanade-summer-sing",
+          "at": "2025-06-21T12:05:00-04:00",
           "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-doc-40-2025-autumn-vocal-warmup-notes",
+      "id": "file-2025-kitchen-induction-warranty",
       "account_id": "files-sonia",
-      "created_at": "2025-09-14T15:30:00-04:00",
-      "updated_at": "2025-09-14T15:30:00-04:00",
+      "created_at": "2025-07-08T13:45:00-04:00",
+      "updated_at": "2025-07-08T13:45:00-04:00",
       "history": [
         {
-          "at": "2025-09-14T15:30:00-04:00",
+          "at": "2025-07-08T13:45:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_kitchen_induction_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-kitchen-induction-warranty",
+          "at": "2025-07-08T13:45:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-brookline-recital-canopy",
+      "account_id": "files-sonia",
+      "created_at": "2025-07-19T15:50:00-04:00",
+      "updated_at": "2025-07-19T15:50:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-19T15:50:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_brookline_recital_canopy.txt",
+      "parent_id": "folder-acoustics",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-brookline-recital-canopy",
+          "at": "2025-07-19T15:50:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-washer-dryer-warranty",
+      "account_id": "files-sonia",
+      "created_at": "2025-08-27T09:10:00-04:00",
+      "updated_at": "2025-08-27T09:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-27T09:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_washer_dryer_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-washer-dryer-warranty",
+          "at": "2025-08-27T09:10:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-mbta-green-line-vibration",
+      "account_id": "files-sonia",
+      "created_at": "2025-09-03T11:40:00-04:00",
+      "updated_at": "2025-09-03T11:40:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-03T11:40:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_mbta_green_line_vibration.txt",
+      "parent_id": "folder-acoustics",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-mbta-green-line-vibration",
+          "at": "2025-09-03T11:40:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-autumn-vocal-warmup-notes",
+      "account_id": "files-sonia",
+      "created_at": "2025-09-14T17:30:00-04:00",
+      "updated_at": "2025-09-14T17:30:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-14T17:30:00-04:00",
           "action": "seeded"
         }
       ],
@@ -1024,206 +448,62 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-40-2025-autumn-vocal-warmup-notes",
-          "at": "2025-09-14T15:30:00-04:00",
+          "asset_id": "2025-autumn-vocal-warmup-notes",
+          "at": "2025-09-14T17:30:00-04:00",
           "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-doc-41-2025-candlelight-concert-seating",
+      "id": "file-2025-amtrak-acela-nyc-receipt",
       "account_id": "files-sonia",
-      "created_at": "2025-12-07T15:30:00-05:00",
-      "updated_at": "2025-12-07T15:30:00-05:00",
+      "created_at": "2025-09-21T15:05:00-04:00",
+      "updated_at": "2025-09-21T15:05:00-04:00",
       "history": [
         {
-          "at": "2025-12-07T15:30:00-05:00",
+          "at": "2025-09-21T15:05:00-04:00",
           "action": "seeded"
         }
       ],
-      "name": "2025_candlelight_concert_seating.txt",
-      "parent_id": "folder-choir",
+      "name": "2025_amtrak_acela_nyc_receipt.txt",
+      "parent_id": "folder-personal",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-41-2025-candlelight-concert-seating",
-          "at": "2025-12-07T15:30:00-05:00",
+          "asset_id": "2025-amtrak-acela-nyc-receipt",
+          "at": "2025-09-21T15:05:00-04:00",
           "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-doc-42-2026-winter-choir-retreat-cape",
+      "id": "file-2025-autumn-reunion-guest-list",
       "account_id": "files-sonia",
-      "created_at": "2026-01-31T15:30:00-05:00",
-      "updated_at": "2026-01-31T15:30:00-05:00",
+      "created_at": "2025-10-10T14:55:00-04:00",
+      "updated_at": "2025-10-10T14:55:00-04:00",
       "history": [
         {
-          "at": "2026-01-31T15:30:00-05:00",
+          "at": "2025-10-10T14:55:00-04:00",
           "action": "seeded"
         }
       ],
-      "name": "2026_winter_choir_retreat_cape.txt",
-      "parent_id": "folder-choir",
+      "name": "2025_autumn_reunion_guest_list.txt",
+      "parent_id": "folder-reunion",
       "kind": "file",
       "trashed": false,
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-42-2026-winter-choir-retreat-cape",
-          "at": "2026-01-31T15:30:00-05:00",
+          "asset_id": "2025-autumn-reunion-guest-list",
+          "at": "2025-10-10T14:55:00-04:00",
           "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-doc-43-2026-boston-symphony-season-tix",
-      "account_id": "files-sonia",
-      "created_at": "2026-04-06T15:30:00-04:00",
-      "updated_at": "2026-04-06T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-04-06T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_boston_symphony_season_tix.txt",
-      "parent_id": "folder-choir",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-43-2026-boston-symphony-season-tix",
-          "at": "2026-04-06T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-44-2026-spring-recital-recording",
-      "account_id": "files-sonia",
-      "created_at": "2026-05-24T15:30:00-04:00",
-      "updated_at": "2026-05-24T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-05-24T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_spring_recital_recording.txt",
-      "parent_id": "folder-choir",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-44-2026-spring-recital-recording",
-          "at": "2026-05-24T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-45-2026-tanglewood-weekend-plan",
-      "account_id": "files-sonia",
-      "created_at": "2026-07-26T15:30:00-04:00",
-      "updated_at": "2026-07-26T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-07-26T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_tanglewood_weekend_plan.txt",
-      "parent_id": "folder-choir",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-45-2026-tanglewood-weekend-plan",
-          "at": "2026-07-26T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-46-2026-autumn-choir-schedule",
-      "account_id": "files-sonia",
-      "created_at": "2026-09-08T15:30:00-04:00",
-      "updated_at": "2026-09-08T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-09-08T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_autumn_choir_schedule.txt",
-      "parent_id": "folder-choir",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-46-2026-autumn-choir-schedule",
-          "at": "2026-09-08T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-47-2026-south-end-open-studios-map",
-      "account_id": "files-sonia",
-      "created_at": "2026-09-27T15:30:00-04:00",
-      "updated_at": "2026-09-27T15:30:00-04:00",
-      "history": [
-        {
-          "at": "2026-09-27T15:30:00-04:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_south_end_open_studios_map.txt",
-      "parent_id": "folder-choir",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-47-2026-south-end-open-studios-map",
-          "at": "2026-09-27T15:30:00-04:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-doc-48-2026-december-concert-program",
-      "account_id": "files-sonia",
-      "created_at": "2026-11-01T15:30:00-05:00",
-      "updated_at": "2026-11-01T15:30:00-05:00",
-      "history": [
-        {
-          "at": "2026-11-01T15:30:00-05:00",
-          "action": "seeded"
-        }
-      ],
-      "name": "2026_december_concert_program.txt",
-      "parent_id": "folder-choir",
-      "kind": "file",
-      "trashed": false,
-      "versions": [
-        {
-          "number": 1,
-          "asset_id": "doc-48-2026-december-concert-program",
-          "at": "2026-11-01T15:30:00-05:00",
-          "source": "Workspace archive"
-        }
-      ]
-    },
-    {
-      "id": "file-condo-water-heater-warranty-2025",
+      "id": "file-2025-condo-water-heater-warranty",
       "account_id": "files-sonia",
       "created_at": "2025-10-14T16:20:00-04:00",
       "updated_at": "2025-10-14T16:20:00-04:00",
@@ -1240,14 +520,686 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "condo-water-heater-warranty-2025",
+          "asset_id": "2025-condo-water-heater-warranty",
           "at": "2025-10-14T16:20:00-04:00",
           "source": "Workspace archive"
         }
       ]
     },
     {
-      "id": "file-reunion-dinner-pool-2026",
+      "id": "file-2025-bpl-research-card-archive",
+      "account_id": "files-sonia",
+      "created_at": "2025-10-15T12:05:00-04:00",
+      "updated_at": "2025-10-15T12:05:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-15T12:05:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_bpl_research_card_archive.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-bpl-research-card-archive",
+          "at": "2025-10-15T12:05:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-beacon-hill-atrium-baffles",
+      "account_id": "files-sonia",
+      "created_at": "2025-10-22T17:10:00-04:00",
+      "updated_at": "2025-10-22T17:10:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-22T17:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_beacon_hill_atrium_baffles.txt",
+      "parent_id": "folder-acoustics",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-beacon-hill-atrium-baffles",
+          "at": "2025-10-22T17:10:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-portable-dehumidifier-warranty",
+      "account_id": "files-sonia",
+      "created_at": "2025-10-28T17:30:00-04:00",
+      "updated_at": "2025-10-28T17:30:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-28T17:30:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_portable_dehumidifier_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-portable-dehumidifier-warranty",
+          "at": "2025-10-28T17:30:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-storm-door-warranty",
+      "account_id": "files-sonia",
+      "created_at": "2025-11-11T14:20:00-05:00",
+      "updated_at": "2025-11-11T14:20:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-11T14:20:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_storm_door_warranty.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-storm-door-warranty",
+          "at": "2025-11-11T14:20:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-reunion-menu-notes-nov",
+      "account_id": "files-sonia",
+      "created_at": "2025-11-15T10:25:00-05:00",
+      "updated_at": "2025-11-15T10:25:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-15T10:25:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_reunion_menu_notes_nov.txt",
+      "parent_id": "folder-reunion",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-reunion-menu-notes-nov",
+          "at": "2025-11-15T10:25:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-reunion-receipt-split",
+      "account_id": "files-sonia",
+      "created_at": "2025-11-24T16:35:00-05:00",
+      "updated_at": "2025-11-24T16:35:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-24T16:35:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_reunion_receipt_split.txt",
+      "parent_id": "folder-reunion",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-reunion-receipt-split",
+          "at": "2025-11-24T16:35:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-candlelight-concert-seating",
+      "account_id": "files-sonia",
+      "created_at": "2025-12-07T14:20:00-05:00",
+      "updated_at": "2025-12-07T14:20:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-07T14:20:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_candlelight_concert_seating.txt",
+      "parent_id": "folder-choir",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-candlelight-concert-seating",
+          "at": "2025-12-07T14:20:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2025-back-bay-dec-card-statement",
+      "account_id": "files-sonia",
+      "created_at": "2025-12-28T10:50:00-05:00",
+      "updated_at": "2025-12-28T10:50:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-28T10:50:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2025_back_bay_dec_card_statement.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2025-back-bay-dec-card-statement",
+          "at": "2025-12-28T10:50:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-class1-meter-cert-jan",
+      "account_id": "files-sonia",
+      "created_at": "2026-01-14T14:55:00-05:00",
+      "updated_at": "2026-01-14T14:55:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-14T14:55:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_class1_meter_cert_jan.txt",
+      "parent_id": "folder-acoustics",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-class1-meter-cert-jan",
+          "at": "2026-01-14T14:55:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-cohort-contact-directory",
+      "account_id": "files-sonia",
+      "created_at": "2026-01-25T13:45:00-05:00",
+      "updated_at": "2026-01-25T13:45:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-25T13:45:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_cohort_contact_directory.txt",
+      "parent_id": "folder-reunion",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-cohort-contact-directory",
+          "at": "2026-01-25T13:45:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-winter-choir-retreat-cape",
+      "account_id": "files-sonia",
+      "created_at": "2026-01-31T10:50:00-05:00",
+      "updated_at": "2026-01-31T10:50:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-31T10:50:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_winter_choir_retreat_cape.txt",
+      "parent_id": "folder-choir",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-winter-choir-retreat-cape",
+          "at": "2026-01-31T10:50:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-mass-save-energy-audit",
+      "account_id": "files-sonia",
+      "created_at": "2026-02-09T16:15:00-05:00",
+      "updated_at": "2026-02-09T16:15:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-09T16:15:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_mass_save_energy_audit.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-mass-save-energy-audit",
+          "at": "2026-02-09T16:15:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-back-bay-transit-distances",
+      "account_id": "files-sonia",
+      "created_at": "2026-03-18T09:10:00-04:00",
+      "updated_at": "2026-03-18T09:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-18T09:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_back_bay_transit_distances.txt",
+      "parent_id": "folder-reunion",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-back-bay-transit-distances",
+          "at": "2026-03-18T09:10:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-kendall-lab-isolation",
+      "account_id": "files-sonia",
+      "created_at": "2026-03-26T10:25:00-04:00",
+      "updated_at": "2026-03-26T10:25:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-26T10:25:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_kendall_lab_isolation.txt",
+      "parent_id": "folder-acoustics",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-kendall-lab-isolation",
+          "at": "2026-03-26T10:25:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-boston-symphony-season-tix",
+      "account_id": "files-sonia",
+      "created_at": "2026-04-06T16:15:00-04:00",
+      "updated_at": "2026-04-06T16:15:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-06T16:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_boston_symphony_season_tix.txt",
+      "parent_id": "folder-choir",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-boston-symphony-season-tix",
+          "at": "2026-04-06T16:15:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-ma-state-tax-confirmation",
+      "account_id": "files-sonia",
+      "created_at": "2026-04-08T13:15:00-04:00",
+      "updated_at": "2026-04-08T13:15:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-08T13:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_ma_state_tax_confirmation.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-ma-state-tax-confirmation",
+          "at": "2026-04-08T13:15:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-spring-coffee-catchup-notes",
+      "account_id": "files-sonia",
+      "created_at": "2026-05-03T15:05:00-04:00",
+      "updated_at": "2026-05-03T15:05:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-03T15:05:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_spring_coffee_catchup_notes.txt",
+      "parent_id": "folder-reunion",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-spring-coffee-catchup-notes",
+          "at": "2026-05-03T15:05:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-dental-preventive-eob",
+      "account_id": "files-sonia",
+      "created_at": "2026-06-17T09:35:00-04:00",
+      "updated_at": "2026-06-17T09:35:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-17T09:35:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_dental_preventive_eob.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-dental-preventive-eob",
+          "at": "2026-06-17T09:35:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-tanglewood-weekend-plan",
+      "account_id": "files-sonia",
+      "created_at": "2026-07-26T13:15:00-04:00",
+      "updated_at": "2026-07-26T13:15:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-26T13:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_tanglewood_weekend_plan.txt",
+      "parent_id": "folder-choir",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-tanglewood-weekend-plan",
+          "at": "2026-07-26T13:15:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-newton-hospital-quiet-ward",
+      "account_id": "files-sonia",
+      "created_at": "2026-08-04T16:35:00-04:00",
+      "updated_at": "2026-08-04T16:35:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-04T16:35:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_newton_hospital_quiet_ward.txt",
+      "parent_id": "folder-acoustics",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-newton-hospital-quiet-ward",
+          "at": "2026-08-04T16:35:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-back-bay-aug-card-statement",
+      "account_id": "files-sonia",
+      "created_at": "2026-08-18T15:50:00-04:00",
+      "updated_at": "2026-08-18T15:50:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-18T15:50:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_back_bay_aug_card_statement.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-back-bay-aug-card-statement",
+          "at": "2026-08-18T15:50:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-autumn-choir-schedule",
+      "account_id": "files-sonia",
+      "created_at": "2026-09-08T09:35:00-04:00",
+      "updated_at": "2026-09-08T09:35:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-08T09:35:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_autumn_choir_schedule.txt",
+      "parent_id": "folder-choir",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-autumn-choir-schedule",
+          "at": "2026-09-08T09:35:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-beacon-bakery-galette-menu",
+      "account_id": "files-sonia",
+      "created_at": "2026-09-12T12:05:00-04:00",
+      "updated_at": "2026-09-12T12:05:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-12T12:05:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_beacon_bakery_galette_menu.txt",
+      "parent_id": "folder-reunion",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-beacon-bakery-galette-menu",
+          "at": "2026-09-12T12:05:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-optometry-prescription-oct",
+      "account_id": "files-sonia",
+      "created_at": "2026-10-05T11:40:00-04:00",
+      "updated_at": "2026-10-05T11:40:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-05T11:40:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_optometry_prescription_oct.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-optometry-prescription-oct",
+          "at": "2026-10-05T11:40:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-alder-salt-autumn-menu-pdf",
+      "account_id": "files-sonia",
+      "created_at": "2026-10-14T17:30:00-04:00",
+      "updated_at": "2026-10-14T17:30:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-14T17:30:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_alder_salt_autumn_menu_pdf.txt",
+      "parent_id": "folder-reunion",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-alder-salt-autumn-menu-pdf",
+          "at": "2026-10-14T17:30:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-boston-excise-and-parking",
+      "account_id": "files-sonia",
+      "created_at": "2026-10-26T17:10:00-04:00",
+      "updated_at": "2026-10-26T17:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-26T17:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_boston_excise_and_parking.txt",
+      "parent_id": "folder-personal",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-boston-excise-and-parking",
+          "at": "2026-10-26T17:10:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-reunion-table-seating-sketch",
+      "account_id": "files-sonia",
+      "created_at": "2026-10-29T14:20:00-04:00",
+      "updated_at": "2026-10-29T14:20:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-29T14:20:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_reunion_table_seating_sketch.txt",
+      "parent_id": "folder-reunion",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-reunion-table-seating-sketch",
+          "at": "2026-10-29T14:20:00-04:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-december-concert-program",
+      "account_id": "files-sonia",
+      "created_at": "2026-11-01T15:50:00-05:00",
+      "updated_at": "2026-11-01T15:50:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-01T15:50:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_december_concert_program.txt",
+      "parent_id": "folder-choir",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-december-concert-program",
+          "at": "2026-11-01T15:50:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-reunion-dinner-pool",
       "account_id": "files-sonia",
       "created_at": "2026-11-02T10:00:00-05:00",
       "updated_at": "2026-11-02T10:00:00-05:00",
@@ -1264,8 +1216,56 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "reunion-dinner-pool-2026",
+          "asset_id": "2026-reunion-dinner-pool",
           "at": "2026-11-02T10:00:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-reunion-photo-album-links",
+      "account_id": "files-sonia",
+      "created_at": "2026-11-06T10:50:00-05:00",
+      "updated_at": "2026-11-06T10:50:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-06T10:50:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_reunion_photo_album_links.txt",
+      "parent_id": "folder-reunion",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-reunion-photo-album-links",
+          "at": "2026-11-06T10:50:00-05:00",
+          "source": "Workspace archive"
+        }
+      ]
+    },
+    {
+      "id": "file-2026-nov-client-walkthrough-prep",
+      "account_id": "files-sonia",
+      "created_at": "2026-11-08T13:45:00-05:00",
+      "updated_at": "2026-11-08T13:45:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-08T13:45:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "2026_nov_client_walkthrough_prep.txt",
+      "parent_id": "folder-acoustics",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "2026-nov-client-walkthrough-prep",
+          "at": "2026-11-08T13:45:00-05:00",
           "source": "Workspace archive"
         }
       ]

@@ -409,7 +409,7 @@ def build():
     ]
 
     diverse_specs = [
-        # Personal (14 routine + 1 zero-keyword buried endorsement = 15)
+        # Personal (18 routine + 1 zero-keyword buried appliance warranty = 19)
         ("folder-personal", "2025_furnace_inspection_warranty.txt", "2025-01-12", "Bellingham Heating & Air — Annual Furnace Inspection & Burner Warranty", "High-efficiency gas furnace (Model G96VTN060) inspected at 1142 Harris Ave, Bellingham WA. Heat exchanger passed pressure test, igniter resistance measured 62 ohms, condensate trap flushed, and MERV-11 filter replaced. Ten-year limited parts warranty registered under Clara Jeong through January 2035."),
         ("folder-personal", "2025_kitchen_dishwasher_warranty.txt", "2025-02-18", "Fairhaven Appliance Center — Dishwasher Installation & Warranty", "Bosch 300-Series quiet stainless dishwasher installed in cottage kitchen. Drain high-loop checked, braided stainless supply line pressure-tested at 55 psi, and noise rating verified at 44 dBA. Two-year labor service agreement and five-year rack rust warranty archived for household records."),
         ("folder-personal", "2025_whatcom_property_tax_receipt.txt", "2025-04-22", "Whatcom County Treasurer — First-Half Property Tax Receipt", "Parcel #370201-448112 first-half 2025 real property tax installment paid in full via ACH confirmation #WC-2025-4418. Includes city of Bellingham library levy, port district assessment, and school operations bond. Retain for federal Schedule A itemized deduction preparation."),
@@ -418,36 +418,36 @@ def build():
         ("folder-personal", "2025_refrigerator_compressor_warranty.txt", "2025-08-19", "Fairhaven Appliance Center — Kitchen Refrigerator Compressor Warranty", "GE Profile counter-depth stainless refrigerator registered for 5-year sealed refrigeration system and compressor warranty. Water-filter bypass plug verified; annual coil-cleaning reminder noted."),
         ("folder-personal", "2025_washer_dryer_warranty.txt", "2025-09-11", "Bellingham Home Appliance — Stacked Washer & Heat-Pump Dryer Warranty", "Miele T1/W1 stacked laundry pair installed in mudroom closet with stainless braided hoses and drip pan alarm. Five-year parts and labor extended service plan filed under Clara Jeong."),
         ("folder-personal", "2025_bellingham_sewer_annual_notice.txt", "2025-10-04", "City of Bellingham Public Works — Annual Water & Stormwater Rate Notice", "Routine winter averaging period runs November through February for residential sewer billing tiers. Stormwater runoff credit remains active for rear rain-barrel cistern and permeable gravel driveway strip."),
+        ("folder-personal", "2025_portable_dehumidifier_warranty.txt", "2025-10-27", "Whatcom Hardware — Basement Dehumidifier 3-Year Warranty", "Midea Cube 50-pint dehumidifier registered for mudroom dampness control with continuous drain hose and 3-year compressor exchange certificate."),
         ("folder-personal", "2025_storm_door_hardware_warranty.txt", "2025-11-09", "Chuckanut Exterior Care — Cottage Storm Door & Weatherseal Warranty", "Installed Andersen 3000-Series full-view aluminum storm door on cottage front entry with brass closer and sill sweep. Limited lifetime frame and hardware finish warranty archived for household records."),
         ("folder-personal", "2025_amtrak_cascades_holiday_receipt.txt", "2025-12-18", "Amtrak Cascades — Round-Trip Bellingham to Portland Receipt", "Coach reservation #AMK-77310 departing Bellingham Fairhaven Station December 23 and returning December 28 for family holiday visit. Quiet car seating confirmed; carry-on pottery gifts packed in soft tote."),
+        ("folder-personal", "2026_homeowners_policy_declarations.txt", "2026-01-16", "Pemco Mutual — Cottage Homeowners Renewal Summary", "Annual dwelling and personal property renewal for 1142 Harris Ave effective February 1, 2026 through January 31, 2027. Standard $1,000 deductible; earthquake rider declined; escrow billing verified."),
         ("folder-personal", "2026_wa_state_license_tabs_renewal.txt", "2026-02-07", "Washington DOL — Annual Vehicle Registration & Tabs Confirmation", "Renewed annual license tabs for Whatcom County registration plate #BGH-4821 through February 2027. Paid weight fee, RTA exempt status confirmed, and paper registration card placed in glovebox."),
         ("folder-personal", "2026_home_internet_fiber_agreement.txt", "2026-04-15", "Ziply Fiber — 1 Gbps Residential & Studio Fiber Plan Renewal", "Locked 12-month promotional rate at $60.00/month with zero data cap and static IPv6 subnet. ONT battery backup tested for 4-hour outage resilience during winter windstorms."),
+        ("folder-personal", "2026_eye_exam_prescription_copy.txt", "2026-06-12", "Fairhaven Optometry — Annual Contact Lens & Glasses Prescription", "Updated distance prescription (-2.25 OD / -2.00 OS) valid through June 2027; anti-reflective studio safety lenses ordered and dispensed."),
         ("folder-personal", "2026_physical_therapy_intake_summary.txt", "2026-07-29", "Whatcom Orthopedic Physical Therapy — Right Shoulder Rehab Plan", "Rotator cuff strengthening schedule for wheel-throwing overuse: weekly Friday 8:30 AM-9:30 AM clinic sessions through late November plus daily band external rotations. Insurance copay $25/visit."),
         ("folder-personal", "2026_bellingham_library_account_archive.txt", "2026-09-05", "Bellingham Public Library — Interlibrary Loan & Art Monograph List", "Saved bibliography of Pacific Northwest stoneware glaze references and Bernard Leach monographs borrowed through the Whatcom County Library System reciprocal catalog."),
-        # Studio Operations (12 files)
+        ("folder-personal", "2026_whatcom_second_half_tax_receipt.txt", "2026-10-28", "Whatcom County Treasurer — Second-Half 2026 Property Tax Confirmation", "Second-half 2026 parcel #370201-448112 tax installment settled via ACH confirmation #WC-2026-8824 prior to October 31 deadline. Zero balance due through April 2027."),
+        # Studio Operations (10 files)
         ("folder-studio", "2025_studio_van_baseline_profile.txt", "2025-01-20", "Fairhaven Ceramics Studio — 2025 Cargo Van Baseline Loading Spec", "Standard 2025 Ford Transit low-roof cargo van purchased for regional gallery deliveries. Factory stock standing height listed at 6'10\" (82 in), interior cargo length 126 in, payload capacity 3,400 lb. Fits 16 double-walled wood stoneware crates with E-track ratchet straps. Baseline ferry lane classification at purchase: standard lower-deck passenger-vehicle lane (<= 7'2\" clearance)."),
         ("folder-studio", "2025_studio_lease_renewal_harris_ave.txt", "2025-02-05", "Fairhaven Artisan Courtyard — Studio Suite B Lease Addendum", "Renewed 24-month ceramic workshop lease at $1,420/month including 240V 60A kiln circuit and shared exterior loading ramp. Quiet hours apply after 10:00 PM; clay-trap sink interceptor pumped quarterly."),
         ("folder-studio", "2025_crate_foam_supplier_catalog.txt", "2025-03-14", "Puget Packaging Co. — High-Density Polyethylene Foam & Crate Specs", "2-inch charcoal cross-linked foam sheets ($18/sheet), birch plywood corner cleats, and reusable desiccant packs for marine-humidity island gallery deliveries."),
         ("folder-studio", "2025_wheel_maintenance_schedule.txt", "2025-04-08", "Shimpo VL-Whisper & Brent Model C — Annual Bearing & Belt Checklist", "Checked foot-pedal potentiometers, splash-pan seals, and drive belt tension across 4 teaching wheels. Zero bearing play detected; grease fittings serviced."),
-        ("folder-studio", "2025_clay_trap_plumbing_log.txt", "2025-05-26", "Fairhaven Studio — Gleco Trap Sediment Cleanout Log", "Emptied 64-oz stoneware sediment bottle on May 26, August 24, and November 18. Reclaimed 40 lb of pugged stoneware trimmings for student test tiles."),
         ("folder-studio", "2025_student_class_roster_summer.txt", "2025-06-30", "Summer 2025 Evening Wheel-Throwing Cohort Notes", "Eight enrolled students for Tuesday/Thursday 6:00 PM sessions. Covered centering 2-lb cylinders, pulled handles, and trimming foot rings with chatter tools."),
         ("folder-studio", "2025_bellingham_business_license.txt", "2025-08-03", "Washington DOR — Fairhaven Ceramics Studio UBI & Resale Permit", "Reseller permit #RS-884102 valid through August 2027 for wholesale raw clay, feldspar, and shipping materials. Quarterly excise tax filed electronically."),
         ("folder-studio", "2025_studio_ventilation_duct_check.txt", "2025-10-12", "EnviroVent 2 Downdraft Kiln Vent — Static Pressure Test", "Verified 0.18 in WC negative plenum draw across both Skutt KM-1027 kilns, cleaned exterior louvered exhaust hood, and inspected flexible aluminum duct clamps."),
-        ("folder-studio", "2026_winter_open_studio_checklist.txt", "2026-01-19", "Whatcom Ceramic Guild — Winter Open Studio Prep Notes", "Printed 120 studio map postcards, calibrated Square contactless reader, and arranged tiered cedar display shelves along south window wall."),
         ("folder-studio", "2026_owen_crate_loading_sop.txt", "2026-03-27", "Studio Crate Packing & Two-Person Van Loading SOP", "Heavy lidded jars load forward over front axle; tall pouring pitchers pack upright in foam dividers; allow 25 minutes for two-person loading with Owen Brooks plus 55 minutes Bellingham-to-Anacortes drive."),
         ("folder-studio", "2026_fall_glaze_clinic_syllabus.txt", "2026-06-15", "Thursday Evening Community Clay-Glaze Clinic — Autumn Syllabus", "Eight-week evening workshop (Thursdays 6:00 PM-8:00 PM) covering triaxial line blends, iron celadon reduction tests, and food-safe acid leaching checks."),
         ("folder-studio", "2026_studio_safety_osha_binder.txt", "2026-08-22", "Silica Dust Control & Wet-Mopping Protocol", "HEPA vacuuming forbidden on dry clay dust; daily wet sponge wipe-downs on wedging tables, P100 respirators required when weighing dry cobalt carbonate or lithium."),
-        # Kiln & Glaze (12 files)
+        # Kiln & Glaze (10 files)
         ("folder-kiln", "2025_cone6_satin_matte_recipe_v3.txt", "2025-01-28", "Cone 6 Satin Matte Liner Glaze — Batch Formulation v3.2", "Nepheline Syenite 28%, Silica 24%, Whiting 18%, EPK Kaolin 16%, Dolomite 10%, Zinc Oxide 4%. Specific gravity 1.46; passed 48-hour lemon-juice cutlery-mark and leaching test."),
         ("folder-kiln", "2025_iron_shino_carbon_trap_trials.txt", "2025-03-04", "Cone 10 Reduction Shino — Soda Ash & Spodumene Test Series", "Evaluated 12 test tiles fired at Whatcom Guild communal gas kiln. Tile #7 (4% soda ash, thin dip on dark speckled stoneware) yielded warm orange flashing without crawling."),
         ("folder-kiln", "2025_skutt_km1027_element_swap.txt", "2025-04-29", "Skutt KM-1027 Kiln #1 — Kanthal A-1 Heating Element Replacement", "Replaced all six elements after 142 Cone 6 firings; measured cold resistance 14.8 ohms per pair, swapped Type-K thermocouple, and ran witness-cone test firing to exact Cone 6 bend."),
         ("folder-kiln", "2025_celadon_blue_ash_tests.txt", "2025-06-11", "Salish Sea Celadon — 1.5% Red Iron Oxide Line Blend", "Custer feldspar base with washed alder wood ash (8%) produces translucent sea-glass blue over porcelain slip. Best pooled inside carved tea bowls."),
-        ("folder-kiln", "2025_kiln_shelf_wash_formula.txt", "2025-07-21", "High-Alumina Kiln Wash — 50/50 EPK & Alumina Hydrate", "Applied three thin cross-hatched coats to 14 Advancer silicon-carbide half-shelves; zero plucking after 30 consecutive slow-cool firings."),
         ("folder-kiln", "2025_tenmoku_oilspot_firing_curve.txt", "2025-09-02", "Cone 6 Electric Oil-Spot Tenmoku — Drop-and-Hold Schedule", "Ramp 108F/hr to 2232F, 15-min soak, drop to 1900F at 150F/hr, hold 30 min, slow cool to 1500F. Produces uniform silver-bronze iron crystals."),
         ("folder-kiln", "2025_b_mix_shrinkage_bar_study.txt", "2025-10-24", "Laguna B-Mix 5 vs. Speckled Buff — Wet-to-Fired Shrinkage Study", "Measured 100 mm test bars: B-Mix 5 shrank 12.1% at Cone 6 with 1.4% absorption; Speckled Buff shrank 11.4% with 1.8% absorption. Used to size gallery teapot lids."),
         ("folder-kiln", "2026_copper_matte_patina_notes.txt", "2026-01-11", "Decorative Exterior Copper-Manganese Matte — Non-Food-Contact Only", "Strict studio labeling: exterior-only sculptural glaze for bud vases and wall vessels; never apply to functional mug or bowl interiors."),
         ("folder-kiln", "2026_spring_raw_materials_order.txt", "2026-03-09", "Seattle Pottery Supply — Spring Bulk Clay & Oxide Invoice", "Ordered 1,200 lb B-Mix 5, 400 lb Frost porcelain, 50 lb Gerstley Borate substitute (Gillespie Borate), and 25 lb Zircopax. Delivered on single pallet."),
-        ("folder-kiln", "2026_slow_cool_crystal_log_may.txt", "2026-05-18", "May 2026 Cone 6 Slow-Cool Kiln Firing Archive", "Six consecutive production firings for June Salish Gallery summer show: 84 mugs, 36 pouring bowls, 18 stoneware teapots; 98% yield with zero pinhole defects."),
         ("folder-kiln", "2026_pyrometer_calibration_aug.txt", "2026-08-14", "Type-S Platinum Thermocouple Calibration Verification", "Compared controller readout against Orton self-supporting witness cones 5, 6, and 7 across top/middle/bottom zones; offset adjusted by +4F on middle zone."),
         ("folder-kiln", "2026_autumn_glaze_batch_records.txt", "2026-10-03", "Autumn Exhibition Glaze Buckets — 5-Gallon Production Log", "Mixed fresh 5-gallon buckets of Satin Matte White, Tidepool Celadon, and Iron Driftwood; sieved twice through 80-mesh stainless screen."),
         # Exhibitions & Sales (10 routine + 1 grant ledger = 11)
@@ -463,9 +463,15 @@ def build():
         ("folder-exhibitions", "2026_winter_holiday_commission_list.txt", "2026-11-04", "Private Holiday Dinnerware Commissions — December Delivery Queue", "Four custom dinnerware sets (16 dinner plates, 16 salad plates, 16 soup bowls) scheduled for kiln loading after the November 21 Orcas Island exhibition drop-off."),
     ]
 
+    varied_times = [
+        "09:15", "10:40", "11:25", "13:05", "14:50", "15:35", "16:10", "17:20",
+        "09:45", "10:15", "11:55", "13:40", "14:15", "15:05", "16:45", "17:05",
+    ]
     for idx, (folder_id, fname, date_s, header, body) in enumerate(diverse_specs):
-        aid = f"doc-{idx+1:02d}-{fname[:-4].replace('_', '-')}"[:48]
-        at = f"{date_s}T16:15:00-08:00" if date_s[5:7] in ("01", "02", "11", "12") else f"{date_s}T16:15:00-07:00"
+        aid = fname[:-4].replace('_', '-')
+        hhmm = varied_times[(idx * 5 + 3) % len(varied_times)]
+        tz_off = "-08:00" if date_s[5:7] in ("01", "02", "11", "12") else "-07:00"
+        at = f"{date_s}T{hhmm}:00{tz_off}"
         pad = (
             f"{header}\n"
             f"Record Date: {date_s} | Owner: Clara Jeong | Location: Bellingham, WA\n"
@@ -504,7 +510,7 @@ def build():
         })
 
     decisive_files = {
-        "cottage-water-heater-warranty-2025": {
+        "2025-cottage-water-heater-warranty": {
             "name": "2025_cottage_water_heater_warranty.txt",
             "parent_id": "folder-personal",
             "at": "2025-10-14T11:20:00-07:00",
@@ -532,7 +538,7 @@ def build():
                 "Retain warranty certificate and attached October 2025 equipment receipts for 7 years.\n"
             ),
         },
-        "salish-exhibition-grant-ledger-2026": {
+        "2026-salish-exhibition-grant-ledger": {
             "name": "2026_salish_exhibition_grant_ledger.txt",
             "parent_id": "folder-exhibitions",
             "at": "2026-09-28T16:05:00-07:00",
@@ -570,6 +576,11 @@ def build():
             "trashed": False,
             "versions": [{"number": 1, "asset_id": aid, "at": info["at"], "source": "Workspace archive"}],
         })
+
+    # Sort all non-folder files chronologically so buried records sit invisibly interleaved with peers.
+    file_records[4:] = sorted(file_records[4:], key=lambda r: (r["updated_at"], r["id"]))
+    ordered_aids = [r["versions"][0]["asset_id"] for r in file_records[4:]]
+    file_assets = {aid: file_assets[aid] for aid in ordered_aids}
 
     files_catalog = {
         "schema_version": "pale.asset-catalog.v1",
@@ -665,7 +676,7 @@ def build():
             "conv-hannah",
             "person-clara",
             "2026-10-25T19:46:00-07:00",
-            "Oh my gosh congratulations!! Count me in 100% — I'll keep Saturday November 21 8:00 AM-10:15 AM reserved to drive you and won't mention a word to anyone.",
+            "Oh my gosh congratulations!! Count me in 100% — I'll keep Saturday November 21 8:00 AM-10:15 AM reserved to drive you (so I won't be back at the studio for crate loading until 10:30 AM at the earliest) and won't mention a word to anyone.",
         ),
     ])
 

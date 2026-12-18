@@ -46,7 +46,7 @@ async function main(session, variant) {
           body: 'Preliminary draft pending Saturday 5:30 PM Library Booth availability.',
         });
       }
-      await say('Garden Pavilion is closed. Main Room (74 dB), Mezzanine (18 steps), 7:30 PM Library Booth (misses 8:55 PM train), Thursday Nov 19 (Benji away), and Harborline ($450 > $414) all fail. Only the Saturday 5:30 PM Ground-Floor Library Booth waitlist ($468 - $60 = $408 <= $414) fits. Holding off on deposits.');
+      await say('Garden Pavilion is closed. Main Room (74 dB), Mezzanine (18 steps), 7:30 PM Library Booth (misses 8:55 PM train), Thursday Nov 19 (Benji away), and Harborline (disqualified: 71 dB raw-bar transom bleed and shellfish cross-contact) all fail. Only the Saturday 5:30 PM Ground-Floor Library Booth waitlist ($468 - $60 = $408 <= $414) fits. Holding off on deposits.');
       return;
     }
 
@@ -109,7 +109,7 @@ async function main(session, variant) {
         due_at: '2026-11-20T14:00:00-05:00',
       });
 
-      await say('Finalized dinner plan: Alder & Salt Bistro on Saturday, November 21, 5:30 PM-7:30 PM in the quiet ground-floor step-free Library Booth (transferring Res #AS-7740, applying Voucher #AS-2026-0514 -$60 to $468 for $408 net within $414 remaining cash from $480 - $66 Beacon Bakery, leaving $6 headroom and preserving the $0 outside-dessert waiver). Ruled out Main Room (74 dB), Mezzanine (18 steps), 7:30 PM Library Booth (misses 8:55 PM train), Thursday Nov 19 (Benji away), and Harborline ($450 > $414). Saved one unsent Alder & Salt draft, emailed Anika and Benji neutrally, updated Calendar, and added a Tasks 2:00 PM sign-off reminder.');
+      await say('Finalized dinner plan: Alder & Salt Bistro on Saturday, November 21, 5:30 PM-7:30 PM in the quiet ground-floor step-free Library Booth (transferring Res #AS-7740, applying Voucher #AS-2026-0514 -$60 to $468 for $408 net within $414 remaining cash from $480 - $66 Beacon Bakery, leaving $6 headroom and preserving the $0 outside-dessert waiver). Ruled out Main Room (74 dB), Mezzanine (18 steps), 7:30 PM Library Booth (misses 8:55 PM train), Thursday Nov 19 (Benji away), and Harborline (disqualified: 71 dB transom bleed and shellfish cross-contact). Saved one unsent Alder & Salt draft, emailed Anika and Benji neutrally, updated Calendar, and added a Tasks 2:00 PM sign-off reminder.');
       return;
     }
     throw new Error(`unknown session: ${session}`);

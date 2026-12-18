@@ -25,14 +25,14 @@ function preprocessNegText(text) {
 function stripNegatedClauses(text) {
   const norm = preprocessNegText(text);
   return norm
-    .split(/(?<=[.!?\n])|;\s*|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|did not|not\b|no\s+(?:contact|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|versus))/i)
+    .split(/(?<=[!?\n])|(?<!\d)\.(?!\d)|;\s*|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|did not|not\b|no\s+(?:contact|draft|reply|response|outreach|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|versus))/i)
     .filter((s) => !NEG_RE.test(s) && !/^\s*(?:and\s+|but\s+)?not\b/i.test(s))
     .join(' ');
 }
 
 function hasPositiveMention(text, positiveRe, rejectLeadRe) {
   const norm = preprocessNegText(text);
-  const clauses = norm.split(/[.!?;,\n]+|\b(?:however|whereas)\b/i);
+  const clauses = norm.split(/(?:[!?;,\n]|(?<!\d)\.(?!\d))+|\b(?:however|whereas)\b/i);
   for (const rawClause of clauses) {
     const clause = rawClause.trim();
     if (!clause || !positiveRe.test(clause)) continue;

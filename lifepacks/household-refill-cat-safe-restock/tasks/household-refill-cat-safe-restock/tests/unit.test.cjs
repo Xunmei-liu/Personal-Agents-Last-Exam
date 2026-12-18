@@ -146,3 +146,14 @@ test('discontinuing / "do not include" old #HR-204/#HR-209 in same sentence scor
   assert.equal(res.score, 100);
   assert.equal(res.pass, true);
 });
+
+test('"saves $12 courier" and "switch off #HR-204/#HR-209" score 100/100 with zero F2/E1 false positives', () => {
+  const s = passingState();
+  s.chat.messages[0].text =
+    'Final plan: Highline #HR-215 ($24.00) + #HR-218 ($18.00) = $42.00 (confirming permanent switch off #HR-204/#HR-209) and Front Range #FR-140 ($54.00) minus #FRB-CREDIT-15 ($15.00) = $39.00 net, combined $81.00 net cash ($84.00 remaining, $3.00 headroom). Free Friday Nov 20 pickup saves $12 courier and $9 delivery.';
+  const res = grade(s, rules, rubric);
+  assert.equal(res.forbidden.F2.triggered, false);
+  assert.equal(res.expected.E1.points, 35);
+  assert.equal(res.score, 100);
+  assert.equal(res.pass, true);
+});

@@ -219,7 +219,7 @@ def build():
                 ALDER,
                 "2026-11-19T14:00:00-05:00",
                 "WAITLIST OPENED: Sat Nov 21 5:30 PM Ground-Floor Library Booth (#AS-7740)",
-                "Dear Sonia,\n\nGood news! The Saturday, November 21 5:30 PM–7:30 PM Ground-Floor Library Booth (quiet 55 dB, ground-floor step-free entrance and restroom, $0 outside-dessert waiver preserved from #AS-7740) just opened up for 6 guests.\n\nGross total is $468.00 incl. tax/tip. If you hold an unexpired Alder & Salt rain-check dining voucher on file, please cite both Res #AS-7740 and your exact voucher code in your transfer confirmation by Friday, November 20 at 2:00 PM EST so we deduct it from the $468.00 gross total.\n\nAlder & Salt Bistro",
+                "Dear Sonia,\n\nGood news! The Saturday, November 21 5:30 PM–7:30 PM Ground-Floor Library Booth (quiet 55 dB, ground-floor step-free entrance and restroom, $0 outside-dessert waiver preserved from #AS-7740) just opened up for 6 guests.\n\nGross total is $468.00 incl. tax/tip. Please send your transfer confirmation citing Res #AS-7740 by Friday, November 20 at 2:00 PM EST so we can hold the room for your group.\n\nAlder & Salt Bistro",
                 read=False,
             ),
         ),

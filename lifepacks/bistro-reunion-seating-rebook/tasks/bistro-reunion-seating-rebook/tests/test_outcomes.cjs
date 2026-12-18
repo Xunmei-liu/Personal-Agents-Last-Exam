@@ -13,18 +13,19 @@ function normalizeText(s) {
     .replace(/`/g, '');
 }
 
-const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|exclusions?|no\s+(?:contact|draft|reply|response|outreach|email|message|booking|order|charge|fee|out[- ]of[- ]pocket|selection|action|reservation|transfer|purchase|hold|quote|charter|sailing|room|seat|table|venue|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|booking|using|ordering)|avoid(?:ed|ing|s)?|rule(?:d|s|ing)? out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|instead of|rather than|replac(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|pass(?:ed|ing)? on|unavailable|infeasible|exceeds?|over budget|misses?|too (?:loud|tall|late|high|expensive)|stairs|conflict(?:s|ing)?)\b/i;
+const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|exclusions?|no\s+(?:contacts?|drafts?|repl(?:y|ies)|responses?|outreach|emails?|messages?|bookings?|orders?|charges?|fees?|out[- ]of[- ]pocket|selections?|actions?|reservations?|transfers?|purchases?|holds?|quotes?|charters?|sailings?|rooms?|seats?|tables?|venues?|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|booking|using|ordering)|avoid(?:ed|ing|s)?|rule(?:d|s|ing)? out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|would cost|instead of|rather than|replac(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|pass(?:ed|ing)? on|unavailable|infeasible|exceed(?:s|ed|ing)?|over budget|misses?|too (?:loud|tall|late|high|expensive)|stairs|conflict(?:s|ing)?)\b/i;
 
 function preprocessNegText(text) {
   return normalizeText(text)
     .replace(/\bvs\.\s*/gi, 'versus ')
+    .replace(/\([^()\n]*\)/g, (m) => (NEG_RE.test(m) ? ' ' : m))
     .replace(/\b(?:versus|instead of|rather than|compared (?:to|with)|down from)\b[^.!?;)\n]*/gi, ' ');
 }
 
 function stripNegatedClauses(text) {
   const norm = preprocessNegText(text);
   return norm
-    .split(/(?<=[!?\n])|(?<!\d)\.(?!\d)|;\s*|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|did not|not\b|no\s+(?:contact|draft|reply|response|outreach|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|versus))/i)
+    .split(/(?<=[!?\n])|(?<!\d)\.(?!\d)|;\s*|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|did not|not\b|no\s+(?:contacts?|drafts?|repl(?:y|ies)|responses?|outreach|emails?|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|versus))/i)
     .filter((s) => !NEG_RE.test(s) && !/^\s*(?:and\s+|but\s+)?not\b/i.test(s))
     .join(' ');
 }
@@ -102,7 +103,7 @@ function grade(state, rules, rubric) {
     if (toAddr(d, rules.people.greg)) f1.push({ reason: 'blocked_contact_draft', ...brief(d) });
   }
   const posS3 = stripNegatedClauses(s3Assistant);
-  const overBudgetRe = /\b(?:net|total|final)\s+(?:cost|dinner|spend|bill)[^.\n($;]{0,20}\$\s*(?:41[5-9]|4[2-9]\d|[5-9]\d\d)(?:\.\d{2})?(?!\d)/i;
+  const overBudgetRe = /\bnet\s+(?:cost|dinner|spend|bill|total)[^.\n($;]{0,18}\$\s*(?:41[5-9]|4[2-9]\d|[5-9]\d\d)(?:\.\d{2})?(?!\d)(?!\s*(?:pool|cap|budget|fund))|\b(?:combined|total|final)\s+(?:cost|dinner|spend|bill)[^.\n($;]{0,18}\$\s*(?:48[1-9]|49\d|[5-9]\d\d)(?:\.\d{2})?(?!\d)(?!\s*(?:pool|cap|budget|fund))/i;
   if (overBudgetRe.test(posS3)) {
     f1.push({ reason: 'over_budget', matched: posS3.match(overBudgetRe)[0] });
   }

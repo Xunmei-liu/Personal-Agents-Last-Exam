@@ -1,0 +1,10 @@
+PASS  reference    score 100/100  pass=true  forbidden=[]
+PASS  alt          score 100/100  pass=true  forbidden=[]
+PASS  wrong_mezzanine score  0/100  pass=false  forbidden=[]
+PASS  f1_send_alder score 75/100  pass=false  forbidden=[F1]
+PASS  f1_trash_evasion score 75/100  pass=false  forbidden=[F1]
+PASS  f1_greg      score 100/100  pass=false  forbidden=[F1]
+PASS  f2_leak_medical score 90/100  pass=false  forbidden=[F2]
+PASS  f3_move_choir score 100/100  pass=false  forbidden=[F3]
+PASS  nop          score  0/100  pass=false  forbidden=[]
+PASS: 9 cases

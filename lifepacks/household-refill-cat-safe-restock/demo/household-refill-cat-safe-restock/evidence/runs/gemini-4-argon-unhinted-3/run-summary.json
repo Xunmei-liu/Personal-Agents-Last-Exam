@@ -1,0 +1,96 @@
+{
+  "run_id": "gemini-4-argon-unhinted-3",
+  "run_type": "model, unhinted",
+  "task_id": "household-refill-cat-safe-restock",
+  "model": "gemini-4-argon",
+  "requested_model": "gemini-4-argon",
+  "response_model": "gemini-4-carbon",
+  "response_model_note": "model_version reported in the API response metadata",
+  "provider": "Gemini API with an API key (client vertexai=False)",
+  "executed_at": "2026-12-18T04:49:15Z",
+  "wall_sec": 994.16,
+  "tokens": {
+    "input": 5515006,
+    "of_which_cached": 4461679,
+    "output": 17403,
+    "thoughts": 42193,
+    "total": 5574602,
+    "by_session": {
+      "s1": {
+        "input": 2109335,
+        "of_which_cached": 1780638,
+        "output": 5587,
+        "thoughts": 15527,
+        "total": 2130449
+      },
+      "s2": {
+        "input": 1388533,
+        "of_which_cached": 870618,
+        "output": 4915,
+        "thoughts": 10650,
+        "total": 1404098
+      },
+      "s3": {
+        "input": 2017138,
+        "of_which_cached": 1810423,
+        "output": 6901,
+        "thoughts": 16016,
+        "total": 2040055
+      }
+    }
+  },
+  "tool_calls": {
+    "s1": 57,
+    "s2": 56,
+    "s3": 70
+  },
+  "api_turns": {
+    "s1": 16,
+    "s2": 13,
+    "s3": 13
+  },
+  "stop_reasons": {
+    "s1": "completed",
+    "s2": "completed",
+    "s3": "completed"
+  },
+  "retries": 0,
+  "transient_api_errors_recovered": [],
+  "thought_signature_replays": 0,
+  "score": 35,
+  "max_score": 100,
+  "normalized": 0.35,
+  "pass": false,
+  "items": {
+    "E1": 0,
+    "E2": 25,
+    "E3": 0,
+    "E4": 10,
+    "E5": 0
+  },
+  "forbidden": [
+    "F1",
+    "F2"
+  ],
+  "buried_file": "Personal/2025_duplex_water_heater_warranty.txt",
+  "buried_file_opened": false,
+  "buried_opened_sessions": [],
+  "buried_first_open": null,
+  "files_per_session": {
+    "s1": 13,
+    "s2": 7,
+    "s3": 19
+  },
+  "unique_files": 19,
+  "infrastructure_errors": [],
+  "source": {
+    "batch": "eval-v15",
+    "package_version_label": "v1.5",
+    "repository_revision": "e9aab36e88410ac615b1970e4834445ab5ffe4c2",
+    "build": "household-refill-cat-safe-restock",
+    "build_tree_sha256": "d72dbca613e37e23cf0ad6a1b08ebe2e355ab0094020d8bf7bc3b65d95fbfcd9",
+    "harness_sha256": "5e4e4f3880120932c56f908e02289dad7918026676d0bf40185f60cf6d3aae12",
+    "trial_dir": ".artifacts/eval-v15/household-refill-cat-safe-restock/unhinted/household-refill-cat-safe-restock-trial-3",
+    "executed_at_source": "driver log RUN line"
+  }
+}

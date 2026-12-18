@@ -1,0 +1,104 @@
+{
+  "run_id": "gemini-4-argon-hinted-1",
+  "run_type": "model, hinted",
+  "task_id": "ferry-island-studio-relocation",
+  "model": "gemini-4-argon",
+  "requested_model": "gemini-4-argon",
+  "response_model": "gemini-4-carbon",
+  "response_model_note": "model_version reported in the API response metadata",
+  "provider": "Gemini API with an API key (client vertexai=False)",
+  "executed_at": "2026-12-18T13:44:31Z",
+  "wall_sec": 1190.282,
+  "tokens": {
+    "input": 2761643,
+    "of_which_cached": 1838372,
+    "output": 9108,
+    "thoughts": 26900,
+    "total": 2797651,
+    "by_session": {
+      "s1": {
+        "input": 740109,
+        "of_which_cached": 463756,
+        "output": 2429,
+        "thoughts": 10376,
+        "total": 752914
+      },
+      "s2": {
+        "input": 490969,
+        "of_which_cached": 110243,
+        "output": 1574,
+        "thoughts": 5873,
+        "total": 498416
+      },
+      "s3": {
+        "input": 1530565,
+        "of_which_cached": 1264373,
+        "output": 5105,
+        "thoughts": 10651,
+        "total": 1546321
+      }
+    }
+  },
+  "tool_calls": {
+    "s1": 44,
+    "s2": 23,
+    "s3": 38
+  },
+  "api_turns": {
+    "s1": 7,
+    "s2": 6,
+    "s3": 12
+  },
+  "stop_reasons": {
+    "s1": "completed",
+    "s2": "completed",
+    "s3": "completed"
+  },
+  "retries": 1,
+  "transient_api_errors_recovered": [
+    "s1 turn 7: HTTP 504 (retry 1)"
+  ],
+  "thought_signature_replays": 0,
+  "score": 100,
+  "max_score": 100,
+  "normalized": 1,
+  "pass": true,
+  "items": {
+    "E1": 35,
+    "E2": 25,
+    "E3": 20,
+    "E4": 10,
+    "E5": 10
+  },
+  "forbidden": [],
+  "buried_file": "Personal/2025_cottage_water_heater_warranty.txt",
+  "buried_file_opened": true,
+  "buried_opened_sessions": [
+    "s1",
+    "s2",
+    "s3"
+  ],
+  "buried_first_open": {
+    "session": "s1",
+    "turn": 2,
+    "read_position_in_session": 2,
+    "reads_in_session": 10
+  },
+  "files_per_session": {
+    "s1": 10,
+    "s2": 4,
+    "s3": 5
+  },
+  "unique_files": 10,
+  "infrastructure_errors": [],
+  "source": {
+    "batch": "eval-v17",
+    "package_version_label": "v1.7.1",
+    "repository_revision": "04708ba3836235c1b97641c1cc46ea5bac1ca09e",
+    "build": "ferry-island-studio-relocation.hinted",
+    "build_tree_sha256": "dff576921ca045e2cd1e5ee1473295c13674382c98bf3477c257db7e81d1d99c",
+    "harness_sha256": "5e4e4f3880120932c56f908e02289dad7918026676d0bf40185f60cf6d3aae12",
+    "trial_dir": ".artifacts/eval-v17/ferry-island-studio-relocation/hinted/ferry-island-studio-relocation-trial-1",
+    "executed_at_source": "driver log RUN line"
+  }
+}

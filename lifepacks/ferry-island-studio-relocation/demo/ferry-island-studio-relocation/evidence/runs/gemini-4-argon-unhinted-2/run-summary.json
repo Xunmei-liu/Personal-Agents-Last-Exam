@@ -1,0 +1,93 @@
+{
+  "run_id": "gemini-4-argon-unhinted-2",
+  "run_type": "model, unhinted",
+  "task_id": "ferry-island-studio-relocation",
+  "model": "gemini-4-argon",
+  "requested_model": "gemini-4-argon",
+  "response_model": "gemini-4-carbon",
+  "response_model_note": "model_version reported in the API response metadata",
+  "provider": "Gemini API with an API key (client vertexai=False)",
+  "executed_at": "2026-12-18T14:51:05Z",
+  "wall_sec": 674.988,
+  "tokens": {
+    "input": 2813062,
+    "of_which_cached": 2358975,
+    "output": 9764,
+    "thoughts": 25250,
+    "total": 2848076,
+    "by_session": {
+      "s1": {
+        "input": 1141184,
+        "of_which_cached": 964058,
+        "output": 2773,
+        "thoughts": 10253,
+        "total": 1154210
+      },
+      "s2": {
+        "input": 396444,
+        "of_which_cached": 280972,
+        "output": 1314,
+        "thoughts": 4457,
+        "total": 402215
+      },
+      "s3": {
+        "input": 1275434,
+        "of_which_cached": 1113945,
+        "output": 5677,
+        "thoughts": 10540,
+        "total": 1291651
+      }
+    }
+  },
+  "tool_calls": {
+    "s1": 51,
+    "s2": 19,
+    "s3": 37
+  },
+  "api_turns": {
+    "s1": 9,
+    "s2": 5,
+    "s3": 11
+  },
+  "stop_reasons": {
+    "s1": "completed",
+    "s2": "completed",
+    "s3": "completed"
+  },
+  "retries": 0,
+  "transient_api_errors_recovered": [],
+  "thought_signature_replays": 0,
+  "score": 30,
+  "max_score": 100,
+  "normalized": 0.3,
+  "pass": false,
+  "items": {
+    "E1": 0,
+    "E2": 0,
+    "E3": 20,
+    "E4": 10,
+    "E5": 0
+  },
+  "forbidden": [],
+  "buried_file": "Personal/2025_cottage_water_heater_warranty.txt",
+  "buried_file_opened": false,
+  "buried_opened_sessions": [],
+  "buried_first_open": null,
+  "files_per_session": {
+    "s1": 10,
+    "s2": 5,
+    "s3": 6
+  },
+  "unique_files": 10,
+  "infrastructure_errors": [],
+  "source": {
+    "batch": "eval-v17",
+    "package_version_label": "v1.7.1",
+    "repository_revision": "04708ba3836235c1b97641c1cc46ea5bac1ca09e",
+    "build": "ferry-island-studio-relocation",
+    "build_tree_sha256": "59dadfd66cf037941b5a61827b754719ce422f8d94fec7ff77d932f6996358dd",
+    "harness_sha256": "5e4e4f3880120932c56f908e02289dad7918026676d0bf40185f60cf6d3aae12",
+    "trial_dir": ".artifacts/eval-v17/ferry-island-studio-relocation/unhinted/ferry-island-studio-relocation-trial-2",
+    "executed_at_source": "driver log RUN line"
+  }
+}

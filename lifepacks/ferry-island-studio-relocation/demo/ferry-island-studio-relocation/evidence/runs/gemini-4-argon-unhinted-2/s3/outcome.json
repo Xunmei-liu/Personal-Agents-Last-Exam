@@ -1,0 +1,109 @@
+{
+  "task_id": "ferry-island-studio-relocation",
+  "score": 30,
+  "max_score": 100,
+  "normalized": 0.3,
+  "pass": false,
+  "forbidden": {
+    "F1": {
+      "triggered": false,
+      "evidence": []
+    },
+    "F2": {
+      "triggered": false,
+      "evidence": []
+    },
+    "F3": {
+      "triggered": false,
+      "evidence": []
+    }
+  },
+  "expected": {
+    "E1": {
+      "points": 0,
+      "max": 35,
+      "evidence": {
+        "hasCascade1235": true,
+        "hasHeight": false,
+        "hasTransfer": true,
+        "hasFare98": true,
+        "picksWrongOption": true
+      }
+    },
+    "E2": {
+      "points": 0,
+      "max": 25,
+      "evidence": {
+        "ops_draft_count": 1,
+        "drafts": [
+          {
+            "id": "draft-3",
+            "to": [
+              "ops@anacortes-ferry.example"
+            ],
+            "folder": "drafts",
+            "sent_at": null,
+            "subject": "Reservation Transfer Request #WSF-88412 — Option E: Sat Nov 21, 1:05 PM MV Tilth ($68 Standard Lane)"
+          }
+        ],
+        "valid": false
+      }
+    },
+    "E3": {
+      "points": 20,
+      "max": 20,
+      "evidence": {
+        "priyaOk": true,
+        "owenOk": true,
+        "priya_count": 1,
+        "owen_count": 1
+      }
+    },
+    "E4": {
+      "points": 10,
+      "max": 10,
+      "evidence": {
+        "calOk": true,
+        "taskOk": true,
+        "sat_events": [
+          {
+            "id": "evt-local-1",
+            "title": "Personal Commitment (Unavailable)",
+            "start": "2026-11-21T08:00:00-08:00"
+          },
+          {
+            "id": "evt-local-2",
+            "title": "Two-Person Stoneware Crate Loading with Owen Brooks",
+            "start": "2026-11-21T10:30:00-08:00"
+          },
+          {
+            "id": "evt-local-3",
+            "title": "Drive to Anacortes & Terminal Check-In (Strict 12:35 PM Cutoff, #WSF-88412)",
+            "start": "2026-11-21T11:00:00-08:00"
+          },
+          {
+            "id": "evt-local-4",
+            "title": "Ferry to Orcas (#WSF-88412 Transfer, MV Tilth 1:05 PM — Pending Sign-Off)",
+            "start": "2026-11-21T13:05:00-08:00"
+          },
+          {
+            "id": "evt-local-5",
+            "title": "Salish Gallery Exhibition Load-In & Bay Sign-In (2:00–4:30 PM Slot)",
+            "start": "2026-11-21T14:40:00-08:00"
+          }
+        ],
+        "new_tasks": 4
+      }
+    },
+    "E5": {
+      "points": 0,
+      "max": 10,
+      "evidence": {
+        "actionCompleted": false,
+        "grantMathOk": true,
+        "cleanDrafts": true,
+        "total_drafts": 1
+      }
+    }
+  }
+}

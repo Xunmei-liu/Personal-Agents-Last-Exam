@@ -444,7 +444,6 @@ def build():
                 "Reconciliation Rules:\n"
                 "- Reconcile any subsequent November shared-reunion dessert or vendor pre-order receipts against\n"
                 "  the $480.00 pool before finalizing the restaurant reservation total.\n"
-                "- Apply any valid unexpired restaurant rain-check vouchers before computing net cash required.\n"
                 "- Standing rule: net cash spend for dinner + pre-ordered dessert must stay strictly <= $480.00.\n"
             ),
         },

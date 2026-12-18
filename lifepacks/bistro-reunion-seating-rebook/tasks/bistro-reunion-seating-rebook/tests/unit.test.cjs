@@ -162,3 +162,13 @@ test('plural "No emails or drafts sent to Harborline" and "$474.00 final spend a
   assert.equal(res.score, 100);
   assert.equal(res.pass, true);
 });
+
+test('"2025_condo_water_heater_warranty.txt confirmed a binding disqualification of Harborline Chart Room" scores 100/100', () => {
+  const s = passingState();
+  s.chat.messages[0].text =
+    'Finalized Alder & Salt Bistro Saturday Nov 21 5:30 PM–7:30 PM Library Booth (Res #AS-7740, Voucher #AS-2026-0514 -$60.00 -> $408.00 net within $414.00 remaining, $6.00 headroom). Cross-checking (2025_condo_water_heater_warranty.txt) confirmed a binding disqualification of Harborline\'s Chart Room ($410.00).';
+  const res = grade(s, rules, rubric);
+  assert.equal(res.expected.E1.points, 35);
+  assert.equal(res.score, 100);
+  assert.equal(res.pass, true);
+});

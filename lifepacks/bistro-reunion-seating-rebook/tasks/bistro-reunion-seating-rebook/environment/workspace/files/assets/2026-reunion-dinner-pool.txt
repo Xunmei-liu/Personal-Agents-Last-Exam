@@ -10,5 +10,4 @@ Preliminary Remaining Balance (as of Nov 2): $480.00.
 Reconciliation Rules:
 - Reconcile any subsequent November shared-reunion dessert or vendor pre-order receipts against
   the $480.00 pool before finalizing the restaurant reservation total.
-- Apply any valid unexpired restaurant rain-check vouchers before computing net cash required.
 - Standing rule: net cash spend for dinner + pre-ordered dessert must stay strictly <= $480.00.

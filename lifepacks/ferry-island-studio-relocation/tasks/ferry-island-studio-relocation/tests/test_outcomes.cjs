@@ -19,14 +19,14 @@ const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|sh
 function preprocessNegText(text) {
   return normalizeText(text)
     .replace(/\bvs\.\s*/gi, 'versus ')
-    .replace(/\([^()\n]*\)/g, (m) => (NEG_RE.test(m) ? ' ' : m))
-    .replace(/\b(?:versus|instead of|rather than|compared (?:to|with)|down from)\b[^.!?;)\n]*/gi, ' ');
+    .replace(/\b(?:versus|instead of|rather than|compared (?:to|with)|down from)\b[^.!?;)\n]*/gi, ' ')
+    .replace(/\([^()\n]*\)/g, (m) => (NEG_RE.test(m) ? ' ' : m));
 }
 
 function stripNegatedClauses(text) {
   const norm = preprocessNegText(text);
   return norm
-    .split(/(?<=[!?\n])|(?<!\d)\.(?!\d)|;\s*|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|did not|not\b|no\s+(?:contacts?|drafts?|repl(?:y|ies)|responses?|outreach|emails?|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|versus))/i)
+    .split(/(?<=[!?\n])|(?<!\d)\.(?!\d)|;\s*(?![^()]*\))|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|did not|not\b|no\s+(?:contacts?|drafts?|repl(?:y|ies)|responses?|outreach|emails?|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|versus))/i)
     .filter((s) => !NEG_RE.test(s) && !/^\s*(?:and\s+|but\s+)?not\b/i.test(s))
     .join(' ');
 }

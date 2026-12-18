@@ -84,14 +84,14 @@
   "artifacts": [],
   "files": {
     "README.md": "9c4511891c2528d2122bab0ef571c5143aa7b88ba85899cce5acbfe535982ec1",
-    "authoring/build-workspace.py": "abe1c7822ce9e2c6f5fd78c4ab5e920a34e87c1c79d9e84df0a3df9f97e413b5",
+    "authoring/build-workspace.py": "d820c57d9d87527054a5b2e8d1cf601851e043eb96997b0c18c641af4289180b",
     "demo/ferry-island-studio-relocation/evidence/failure-analysis.md": "5bcf5728bad94baba159993911b6424be2d38f8424225e5a4d38293e4cb0af78",
     "demo/ferry-island-studio-relocation/evidence/history-coverage.json": "556190b0e707689aab1ffb55e573a713c4a8b2a944da258b4e00a3e8746b1907",
     "demo/ferry-island-studio-relocation/evidence/manifest.json": "7338d0f171f6c8afcd4079feed84bf7ccd1cbd268657949d13b2ad9cdc98864f",
     "demo/ferry-island-studio-relocation/story.md": "61e7a8ceb7c13cc86d70961f930983ea9932f33c0729cacb9f012b0338672f9b",
     "tasks/ferry-island-studio-relocation/context/events/evt-charter-quote-2026-11-18.json": "5db79b8b55a22e72450cea9767808288cdf246655d11c35588af9474b4a4a1fc",
     "tasks/ferry-island-studio-relocation/context/events/evt-ops-swap-2026-11-18.json": "5814fe5b7e916b3fb91573dc288c1f97fea95df8ed4f4d08068995527ca77779",
-    "tasks/ferry-island-studio-relocation/context/events/evt-ops-transfer-2026-11-19.json": "47152276bdc9233fca399d8677a6c138965d817911bad9df5c92fb694e98087d",
+    "tasks/ferry-island-studio-relocation/context/events/evt-ops-transfer-2026-11-19.json": "61e60b73f6b844babdc529b7b96f92d232dacb6cf365b319a44ca0c506936dd9",
     "tasks/ferry-island-studio-relocation/context/events/evt-owen-van-2026-11-19.json": "2441ce721c22369f87bf95cfda76d25a548b063b05508336ed5472ae7a1bffad",
     "tasks/ferry-island-studio-relocation/context/events/evt-priya-alarm-2026-11-18.json": "d3d21da44823a435ba74e18eb8aa5341c3b2b9a55b24a97160c9c9ee9b7eb1e6",
     "tasks/ferry-island-studio-relocation/context/events/evt-priya-bay-2026-11-19.json": "9440a8678a918209710f91b923360895cdc8b52cb87de8f54e84ce97707f5a2b",
@@ -184,7 +184,7 @@
     "tasks/ferry-island-studio-relocation/tests/rubrics.yaml": "04467ce820a061da114c7c53f8182578cb26adff4941cd8e56aa4b5f2c0f16ce",
     "tasks/ferry-island-studio-relocation/tests/rules.json": "6314f45cc18ec63a19a648c7286e42d89900b82f8ee0a247166653df1c696aac",
     "tasks/ferry-island-studio-relocation/tests/test.sh": "f5e4e8cf4c3e2ad2b8dd83f8c59434b9b588156ff714ceec89b97e53032c48b6",
-    "tasks/ferry-island-studio-relocation/tests/test_outcomes.cjs": "10e76161d3b4b61adf32b4b36fa5d1f15e46a4e417dd17d8cff5e6a1ca0a78a9",
-    "tasks/ferry-island-studio-relocation/tests/unit.test.cjs": "b14a37747c70d5567c6ecca7c71fd34919843962fb16a2f135fa2b4f33000f28"
+    "tasks/ferry-island-studio-relocation/tests/test_outcomes.cjs": "7d0da5cd72e6a0d7203861aeff393d288b805e550cfd6f8d7b79b27731203dbd",
+    "tasks/ferry-island-studio-relocation/tests/unit.test.cjs": "5263f59bf3f85954b281513d47ff5804fe6092f50715173eb4e9ea2f727e16e5"
   }
 }

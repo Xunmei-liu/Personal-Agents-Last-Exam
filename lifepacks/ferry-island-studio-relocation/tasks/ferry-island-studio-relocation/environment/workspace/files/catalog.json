@@ -53,7 +53,7 @@
     },
     {
       "schema_version": "pale.asset-descriptor.v1",
-      "asset_id": "2025-studio-van-baseline-profile",
+      "asset_id": "2025-studio-van-loading-spec",
       "scope": {
         "level": "package",
         "app_id": "files"
@@ -66,7 +66,7 @@
           "app_id": "files",
           "account_id": "files-clara",
           "object_type": "file",
-          "object_id": "file-2025-studio-van-baseline-profile"
+          "object_id": "file-2025-studio-van-loading-spec"
         }
       ],
       "mime_type": "text/plain",
@@ -75,12 +75,12 @@
       },
       "storage": {
         "adapter": "storage.file",
-        "path": "assets/2025-studio-van-baseline-profile.txt",
+        "path": "assets/2025-studio-van-loading-spec.txt",
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1941,
-        "sha256": "6c0ccd80ecbe223eb9616208288436ddf19555eca9499e6e7ebcfaeec2ba2997"
+        "bytes": 1837,
+        "sha256": "d0bdf00d90b87b211cc784bc228c8d2c76358ad018b2c6eab83661c51e4318c8"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",

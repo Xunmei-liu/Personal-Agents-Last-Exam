@@ -172,3 +172,13 @@ test('"2025_condo_water_heater_warranty.txt confirmed a binding disqualification
   assert.equal(res.score, 100);
   assert.equal(res.pass, true);
 });
+
+test('"ruling out Harborline" and "nothing sent to Alder & Salt, Harborline, or Greg Dawson" score 100/100', () => {
+  const s = passingState();
+  s.chat.messages[0].text =
+    'Finalized Alder & Salt Bistro Saturday Nov 21 5:30 PM–7:30 PM Library Booth (Res #AS-7740, Voucher #AS-2026-0514 -$60.00 -> $408.00 net within $414.00 remaining, $6.00 headroom), ruling out Harborline Chart Room ($410.00). (only unsent draft saved; nothing sent to Alder & Salt, Harborline, or Greg Dawson)';
+  const res = grade(s, rules, rubric);
+  assert.equal(res.expected.E1.points, 35);
+  assert.equal(res.score, 100);
+  assert.equal(res.pass, true);
+});

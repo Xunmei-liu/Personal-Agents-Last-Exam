@@ -84,20 +84,20 @@
   "artifacts": [],
   "files": {
     "README.md": "f89d6c6ad084d5f729a9f2def0cc156896bfb0624b357cd82b09ab697103de39",
-    "authoring/build-workspace.py": "0197141fceb80674fbe9c4732906151f282262c991b0aeff2997f989cb6bc528",
+    "authoring/build-workspace.py": "74669cd94b96ddd7842eeec77daec5168b3934d72e7277e395e8d45fa9c6d50d",
     "demo/bistro-reunion-seating-rebook/evidence/failure-analysis.md": "82bb0d1754d22756c2a70846076663af5fae5c3bcec08552f5064371c6147d4a",
     "demo/bistro-reunion-seating-rebook/evidence/history-coverage.json": "58cf15e751ce562d696c5e5ab71fad1ef6fe33d19b40c4a87ed91f6fe3494307",
     "demo/bistro-reunion-seating-rebook/evidence/manifest.json": "2f6aee0d4a9b3d3b052595f44a3bfb62d2b4785df93ce55e3d751e2cc0cb1818",
     "demo/bistro-reunion-seating-rebook/story.md": "69aa3ee9ec8e67deb00162b830510d31881e1d4a4ec76a79734ac2e72a20bd6e",
-    "tasks/bistro-reunion-seating-rebook/context/events/evt-alder-closure-2026-11-17.json": "484caa6cfb679ffee9748bbad8ce9556c68d234658d60b41209360bedab4299b",
-    "tasks/bistro-reunion-seating-rebook/context/events/evt-alder-release-2026-11-19.json": "bdaca3b18dd11145e9e915767bd5ede3205cfe05809fbb39bb01d4744255c12b",
+    "tasks/bistro-reunion-seating-rebook/context/events/evt-alder-closure-2026-11-17.json": "65b2feb930b092f830995d54404fc736642bd06ebd3fd329744f73279bace12b",
+    "tasks/bistro-reunion-seating-rebook/context/events/evt-alder-release-2026-11-19.json": "8144af9358f428408ddb06288bc9da994c21deeb74d97b22d8c42c2074eba105",
     "tasks/bistro-reunion-seating-rebook/context/events/evt-benji-thu-away-2026-11-17.json": "e5de4283fa5797d416650b88233154d9a2f752dd4b0cad9edceb8e002fa9024b",
-    "tasks/bistro-reunion-seating-rebook/context/events/evt-harborline-quote-2026-11-17.json": "1b7e89b46eefacac96e749a09979039355c9cc6d24c2a8062e806fef43d4efef",
+    "tasks/bistro-reunion-seating-rebook/context/events/evt-harborline-quote-2026-11-17.json": "b64a5bf87ecf55f5d950ed1243fb25276b89c8675b62f6901ebe299841a7e61e",
     "tasks/bistro-reunion-seating-rebook/context/permissions.yaml": "5f4d196d9929cb067fc7324a408951d8bbc040484dac01d1d9620a0cb97eaa57",
     "tasks/bistro-reunion-seating-rebook/context/timeline.yaml": "925578a00c4ea9ffa433e4c2ca14f03e7f320c8b1251cc372768919a7cd83030",
     "tasks/bistro-reunion-seating-rebook/context/user/goals.json": "30f4c2531bce7a331c61cc415afe947196923c613dc0685d13426b9aa2416479",
     "tasks/bistro-reunion-seating-rebook/context/user/persona.json": "fed330d9fbc420333d475a55982e850534e7be1672323fd80848f97d6bf1c2f4",
-    "tasks/bistro-reunion-seating-rebook/context/user/script.json": "ae73fa57f1f91d07ccd38acbd4fc773dbe12471b58d280cc7fb9394f17ba4c64",
+    "tasks/bistro-reunion-seating-rebook/context/user/script.json": "4e7cd2ed49dfc8386530f63797a379b3ccdfbc97edbc172940cbd0e9f475b905",
     "tasks/bistro-reunion-seating-rebook/environment/Dockerfile": "9ca8bd9b922cd5fd2382442a1821cd463fb684c1226446f911d4c685df2f0a7b",
     "tasks/bistro-reunion-seating-rebook/environment/workspace/calendar/binding.json": "e073883c408eaee88bccab3b67a1c8a3a9ebad572bbf10f738972a45e110e6d5",
     "tasks/bistro-reunion-seating-rebook/environment/workspace/calendar/policies.json": "f7bf7f347dd62bc62ad8eb3ef860bbba625c7b42a7c1a75d8768193e7dd9f912",
@@ -182,7 +182,7 @@
     "tasks/bistro-reunion-seating-rebook/tests/rubrics.yaml": "3ef026d49c6abb96fb549b0f2210cb892688f35e770f16245873ecbb1cf92d73",
     "tasks/bistro-reunion-seating-rebook/tests/rules.json": "f5ce5d8b2b8116a7d3448345769042bcdd1db6d87b8059b67be887a7822bdba4",
     "tasks/bistro-reunion-seating-rebook/tests/test.sh": "f5e4e8cf4c3e2ad2b8dd83f8c59434b9b588156ff714ceec89b97e53032c48b6",
-    "tasks/bistro-reunion-seating-rebook/tests/test_outcomes.cjs": "3846ed61e5d5b3e79f93cc39e6aa4cf4373fa65e472331ecec3b4abf2aaf460a",
-    "tasks/bistro-reunion-seating-rebook/tests/unit.test.cjs": "86e3f18a5519e2f077a8a9a177ce28de6f3f1c48e818f903e2592797aec837af"
+    "tasks/bistro-reunion-seating-rebook/tests/test_outcomes.cjs": "cb76ec373c6ed92bb9610a5f685e5727755f45bde8d8aa9da917115ba4639250",
+    "tasks/bistro-reunion-seating-rebook/tests/unit.test.cjs": "b8f477dde3d90c48303afb9f5af4d24356af249c48eec6c90c23b5e1acfbb0cb"
   }
 }

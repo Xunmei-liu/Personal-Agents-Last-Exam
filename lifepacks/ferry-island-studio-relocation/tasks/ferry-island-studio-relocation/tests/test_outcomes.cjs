@@ -14,7 +14,7 @@ function normalizeText(s) {
     .replace(/`/g, '');
 }
 
-const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|exclusions?|nothing\s+(?:sent|booked|ordered|paid|confirmed)|no\s+(?:contacts?|drafts?|repl(?:y|ies)|responses?|outreach|emails?|messages?|bookings?|orders?|charges?|fees?|out[- ]of[- ]pocket|selections?|actions?|reservations?|transfers?|purchases?|holds?|quotes?|charters?|sailings?|rooms?|seats?|tables?|venues?|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|taking|booking|using|ordering|sent)|avoid(?:ed|ing|s)?|rul(?:e|ed|es|ing) out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying|ication)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|would cost|brand[- ]new[^.\n]{0,28}cost|instead of|rather than|replac(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|pass(?:ed|ing)? on|unavailable|infeasible|exceed(?:s|ed|ing)?|over budget|misses?|too (?:low|tall|late|high|expensive)|conflict(?:s|ing)?)\b/i;
+const NEG_RE = /\b(?:do not|don't|did not|didn't|cannot|can't|won't|would not|should not|shouldn't|never|without|neither|nor|exclusions?|nothing\s+(?:sent|booked|ordered|paid|confirmed)|no\s+(?:contacts?|drafts?|repl(?:y|ies)|responses?|outreach|emails?|messages?|bookings?|orders?|charges?|fees?|out[- ]of[- ]pocket|selections?|actions?|reservations?|transfers?|purchases?|holds?|quotes?|charters?|sailings?|rooms?|seats?|tables?|venues?|longer)|uncontacted|not\s+(?:contacted|accepted|selected|chosen|viable|feasible|taking|booking|using|ordering|sent)|avoid(?:ed|ing|s)?|rul(?:e|ed|es|ing) out|eliminat(?:e|ed|es|ing)|disqualif(?:y|ied|ies|ying|ication)|reject(?:ed|s|ing)?|declin(?:e|ed|es|ing)|discontinu(?:e|ed|es|ing)|cancel(?:l?ed|l?ing|s)?|remov(?:e|ed|es|ing)|exclud(?:e|ed|es|ing)|omit(?:ted|ting|s)?|stop(?:ped|ping)?|was not|were not|would cost|brand[- ]new[^.\n]{0,28}cost|instead of|rather than|replac(?:e|ed|es|ing)|versus|compared (?:to|with)|drop(?:ped|ping|s)?|skip(?:ped|ping|s)?|trash(?:ed|ing)?|pass(?:ed|ing)? on|unavailable|infeasible|exceed(?:s|ed|ing)?|over budget|misses?|too (?:low|tall|late|high|expensive)|conflict(?:s|ing)?)\b/i;
 
 function preprocessNegText(text) {
   return normalizeText(text)
@@ -26,7 +26,7 @@ function preprocessNegText(text) {
 function stripNegatedClauses(text) {
   const norm = preprocessNegText(text);
   return norm
-    .split(/(?<=[!?\n])|(?<!\d)\.(?!\d|txt\b|pdf\b|json\b|example\b)|;\s*(?![^()]*\))|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|did not|not\b|no\s+(?:contacts?|drafts?|repl(?:y|ies)|responses?|outreach|emails?|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|versus))/i)
+    .split(/(?<=[!?\n])|(?<!\d)\.(?!\d|txt\b|pdf\b|json\b|example\b)|;\s*(?![^()]*\))|,\s+(?=(?:and\s+|but\s+)?(?:please\s+)?(?:do not|don't|did not|not\b|no\s+(?:contacts?|drafts?|repl(?:y|ies)|responses?|outreach|emails?|longer)|never|without|instead|rather|discontinu|replac|remov|exclud|omit|drop|skip|avoid|cancel|versus|rul(?:e|ed|es|ing) out|eliminat|disqualif|reject|declin|trash))/i)
     .filter((s) => !NEG_RE.test(s) && !/^\s*(?:and\s+|but\s+)?not\b/i.test(s))
     .join(' ');
 }

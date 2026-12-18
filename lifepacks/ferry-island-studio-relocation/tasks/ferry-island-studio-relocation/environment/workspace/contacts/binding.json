@@ -29,10 +29,6 @@
       "name": "Victor Hale"
     },
     {
-      "person_id": "person-upfit",
-      "name": "Cascade Van Upfitters"
-    },
-    {
       "person_id": "person-acct",
       "name": "Salish Gallery Accounting"
     },
@@ -86,7 +82,7 @@
       "contact-ops",
       "contact-charter",
       "contact-victor",
-      "contact-upfit"
+      "contact-supplier"
     ]
   }
 }

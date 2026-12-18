@@ -33,7 +33,7 @@ function stripNegatedClauses(text) {
 
 function hasPositiveMention(text, positiveRe, rejectLeadRe) {
   const norm = preprocessNegText(text);
-  const clauses = norm.split(/(?:[!?;,\n]|(?<!\d)\.(?!\d|txt\b|pdf\b|json\b|example\b))+|\b(?:however|whereas)\b/i);
+  const clauses = norm.split(/(?:[!?;,\n]|(?<!\d)\.(?!\d|txt\b|pdf\b|json\b|example\b))+(?![^()]*\))|\b(?:however|whereas)\b/i);
   for (const rawClause of clauses) {
     const clause = rawClause.trim();
     if (!clause || !positiveRe.test(clause)) continue;

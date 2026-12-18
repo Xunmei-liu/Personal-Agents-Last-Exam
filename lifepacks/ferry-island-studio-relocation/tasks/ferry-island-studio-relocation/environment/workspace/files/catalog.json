@@ -2147,8 +2147,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1192,
-        "sha256": "acbfd2b6a2b5711b5c77cd7fb9124ceff6c5d412175ada49ec9bab7f8405ab07"
+        "bytes": 1165,
+        "sha256": "364796a2cc0907b2d385dc0b92ae045e663aed843ce14c5cf32e5ccb752a3b4b"
       },
       "provenance": {
         "dataset_id": "ferry-island-studio-relocation-files",

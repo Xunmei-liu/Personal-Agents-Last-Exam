@@ -1160,8 +1160,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 1710,
-        "sha256": "cfbce9038629b60d937a488d6f64cd1f2e85d8482697f906bd2677425f6c057d"
+        "bytes": 1874,
+        "sha256": "f7556d6ead8d365ee59009a0eff8c3af167fc31c9f7409602970bacc39c84871"
       },
       "provenance": {
         "dataset_id": "bistro-reunion-seating-rebook-files",

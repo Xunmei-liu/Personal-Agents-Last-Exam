@@ -1,0 +1,79 @@
+name: Reunion 615 checks and saved model evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [ci/reunion-615-83fe95ea]
+permissions:
+  contents: read
+env:
+  ID: bistro-reunion-seating-rebook
+jobs:
+  local:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 22]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: |
+          P=lifepacks/$ID
+          T=$P/tasks/$ID
+          python3 "$P/authoring/build-workspace.py"
+          git diff --exit-code --stat "$P"
+          node scripts/lifepack/manifest.cjs "$P" --check
+          python3 "$P/authoring/audit-evidence.py"
+          node --test "$T/tests/unit.test.cjs"
+          node scripts/lifepack/to-harbor.cjs "$T" --out .artifacts/reunion
+          node scripts/lifepack/local-run.cjs .artifacts/reunion --check
+  harbor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: |
+          python -m pip install --quiet 'harbor==0.27.0'
+          mkdir -p .artifacts/jobs
+          python -m pip freeze > .artifacts/jobs/dependencies.txt
+          docker version > .artifacts/jobs/docker.txt
+          node -v > .artifacts/jobs/node.txt
+          T=lifepacks/$ID/tasks/$ID
+          for kind in normal hinted probe; do
+            args=()
+            if [[ $kind != normal ]]; then args+=("--$kind"); fi
+            node scripts/lifepack/to-harbor.cjs "$T" --out ".artifacts/$kind/$ID" "${args[@]}"
+            cp ".artifacts/$kind/$ID/lifepack-build.json" ".artifacts/jobs/$kind-build.json"
+          done
+      - name: Reference, no-op, probe and replay
+        run: |
+          set -euo pipefail
+          J=.artifacts/jobs
+          harbor run -p ".artifacts/normal/$ID" -a oracle --jobs-dir "$J" --job-name reference
+          harbor run -p ".artifacts/normal/$ID" -a nop --jobs-dir "$J" --job-name nop
+          harbor run -p ".artifacts/probe/$ID" -a oracle --jobs-dir "$J" --job-name probe
+          if [ -f "lifepacks/$ID/authoring/verify-harbor.py" ]; then
+            python "lifepacks/$ID/authoring/verify-harbor.py" "$J" ".artifacts/normal/$ID"
+          else
+            find "$J" -name reward.json -print -exec cat {} \;
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reunion-offline
+          path: .artifacts/jobs/
+          include-hidden-files: true
+          retention-days: 30
